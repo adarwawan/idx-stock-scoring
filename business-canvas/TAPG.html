@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Business Canvas TAPG</title>
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#3d8fa6}.s3{background:#6b7a88}.s4{background:#9aa6b1}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas TAPG</h1>
+  <p class="sub"><b>PT Triputra Agro Persada Tbk (IDX: TAPG)</b>, perkebunan dan pengolahan kelapa sawit (CPO dan inti sawit) dengan segmen kecil karet, di Kalimantan dan Sumatera. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi (diaudit KAP Purwanto, Susanti dan Surja, member EY). Satuan: Rupiah. Informasi non-keuangan dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Union Sampoerna Triputra Persada (USTP): ventura bersama, kepemilikan 50% (catatan 14)</li>
+      <li>Pelanggan pengolah CPO: PT Kutai Refinery Nusantara, PT Sinar Alam Permai, PT Sinar Mas Agro Resources and Technology Tbk</li>
+      <li>PT ATP Bio Indonesia: usaha patungan dengan Aisin Takaoka untuk pabrik biokokas (pemberitaan)</li>
+      <li>Petani plasma dan pemasok TBS eksternal (pemberitaan)</li>
+      <li>Bank pemberi pinjaman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Menanam dan merawat sawit serta karet</li><li>Memanen TBS dan mengolah di pabrik kelapa sawit milik entitas anak</li><li>Mengangkut produk ke pembeli (beban angkut USD tercatat di beban penjualan)</li><li>Replanting dan pengembangan kebun</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Lahan tertanam sawit 82.682 ha dan karet 1.434 ha per 31 Des 2025 (tidak diaudit)</li><li>Entitas anak berkebun dan berpabrik sawit di Kalimantan dan Sumatera</li><li>Hak guna usaha (HGU), sebagian masih izin lokasi</li><li>Total aset Rp 14.696,6 miliar, ekuitas Rp 11.687,5 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pasokan CPO dan inti sawit dari kebun dan pabrik terintegrasi</li>
+      <li>Seluruh penjualan di pasar lokal (catatan 27)</li>
+      <li>Produk sampingan: cangkang sawit, biogas dan biokokas (pemberitaan)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Penjualan ke pengolah dan pedagang dalam negeri, terkonsentrasi di beberapa pembeli</li><li>Kemitraan plasma satu atap dengan petani (pemberitaan)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung ke pabrik refinery dan pedagang di dalam negeri</li><li>Detail kontrak dan skema harga: belum ditemukan</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pengolah minyak sawit dan refinery lokal. Tiga pembeli terbesar 52,3% penjualan FY2025</li>
+      <li>Segmen karet: penjualan kecil, Rp 23,5 miliar (0,2%)</li>
+      <li>Pembeli akhir dan jumlah pelanggan total: belum ditemukan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku, bahan pembantu dan biaya pengolahan: 64% dari beban pokok</li><li>Tenaga kerja dan overhead kebun/pabrik</li><li>Penyusutan Rp 688,7 miliar di beban pokok</li><li>Angkut dan pemasaran Rp 289,3 miliar</li><li>Gaji dan tunjangan G&A Rp 382,4 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 Rp 11.402,2 miliar (naik 17,9% dari Rp 9.671,5 miliar). Laba tahun berjalan Rp 3.845,3 miliar (naik 18,7%), diatribusikan ke pemilik Rp 3.702,3 miliar</li>
+      <li>Produk kelapa sawit dan turunannya Rp 11.378,6 miliar (99,8%)</li>
+      <li>Produk karet dan turunannya Rp 23,5 miliar (0,2%)</li>
+      <li>Bagian laba ventura bersama dan asosiasi Rp 1.066,9 miliar (di luar pendapatan)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp 11.402,2 miliar, per produk (catatan 27)</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per produk: kelapa sawit 99,8 persen, karet 0,2 persen">
+      <i class="s1" style="width:99.8%">99,8%</i><i class="s3" style="width:.2%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Produk kelapa sawit dan turunannya <em>Rp 11.378,6 miliar</em> (2024: Rp 9.640,8 miliar, naik 18,0% hasil hitung)</li>
+      <li><b class="k s3"></b>Produk karet dan turunannya <em>Rp 23,5 miliar</em> (2024: Rp 30,7 miliar)</li>
+    </ul>
+
+    <h2>Revenue stream per pelanggan <span>pembeli di atas 10% (catatan 27)</span></h2>
+    <div class="bar" role="img" aria-label="Pelanggan: Kutai Refinery 21,9 persen, Sinar Alam Permai 21,1, Sinar Mas Agro 9,3, lainnya 47,7">
+      <i class="s1" style="width:21.93%">22%</i><i class="s2" style="width:21.09%">21%</i><i class="s3" style="width:9.3%">9%</i><i class="s4" style="width:47.68%">48%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>PT Kutai Refinery Nusantara <em>Rp 2.500,4 miliar</em> (21,93%; 2024: 23,32%)</li>
+      <li><b class="k s2"></b>PT Sinar Alam Permai <em>Rp 2.404,3 miliar</em> (21,09%; 2024: 25,50%)</li>
+      <li><b class="k s3"></b>PT Sinar Mas Agro Resources and Technology Tbk <em>Rp 1.060,8 miliar</em> (9,30%; 2024: 12,46%)</li>
+      <li><b class="k s4"></b>Pelanggan lainnya <em>Rp 5.436,7 miliar</em> (47,68%, hasil hitung)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 60,6 persen, beban penjualan 2,5, umum dan administrasi 4,7, beban lain neto 1,2, laba usaha 31,1 persen">
+      <i class="c1" style="width:60.56%">60,6%</i><i class="c3" style="width:2.54%"></i><i class="c2" style="width:4.68%">5%</i><i class="c7" style="width:1.15%"></i><i class="c5" style="width:31.07%">31,1%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp 6.904,6 miliar</em> (naik 16,1% dari Rp 5.948,7 miliar). Laba bruto Rp 4.497,6 miliar</li>
+      <li><b class="k c3"></b>Beban penjualan dan pemasaran <em>Rp 289,3 miliar</em>, terbesar angkut Rp 246,4 miliar</li>
+      <li><b class="k c2"></b>Beban umum dan administrasi <em>Rp 533,7 miliar</em> (turun dari Rp 612,6 miliar, gaji turun ke Rp 382,4 miliar)</li>
+      <li><b class="k c7"></b>Beban lain-lain neto <em>Rp 131,3 miliar</em> (hasil hitung): rugi nilai wajar aset biologis Rp 42,6 miliar (2024: untung Rp 208,4 miliar) dan beban operasi lainnya Rp 165,0 miliar dikurangi pendapatan operasi lainnya Rp 76,3 miliar</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 3.543,3 miliar</em> (naik 16,4% dari Rp 3.044,6 miliar). Setelah biaya keuangan Rp 56,9 miliar, pendapatan keuangan Rp 108,0 miliar, bagian laba ventura bersama dan asosiasi Rp 1.066,9 miliar dan pajak Rp 816,0 miliar, laba tahun berjalan Rp 3.845,3 miliar</li>
+    </ul>
+
+    <h2>Rincian beban pokok FY2025 <span>catatan 28, total Rp 6.904,6 miliar (sawit dan karet digabung, hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Beban pokok: bahan baku dan pengolahan 64,3 persen, overhead 12,7, tenaga kerja langsung 10,8, penyusutan 10,0, persediaan dan pembelian barang jadi 2,2">
+      <i class="c1" style="width:64.34%">64,3%</i><i class="c2" style="width:12.68%">12,7%</i><i class="c3" style="width:10.80%">10,8%</i><i class="c4" style="width:9.97%">10,0%</i><i class="c6" style="width:2.20%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pemakaian bahan baku, bahan pembantu dan biaya pengolahan <em>Rp 4.442,5 miliar</em> (sawit Rp 4.439,4 miliar, karet Rp 3,2 miliar; 2024 sawit Rp 3.842,0 miliar)</li>
+      <li><b class="k c2"></b>Beban overhead <em>Rp 875,6 miliar</em></li>
+      <li><b class="k c3"></b>Tenaga kerja langsung <em>Rp 745,9 miliar</em></li>
+      <li><b class="k c4"></b>Penyusutan <em>Rp 688,7 miliar</em></li>
+      <li><b class="k c6"></b>Selisih persediaan barang jadi dan pembelian <em>Rp 151,8 miliar</em> (hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 (diaudit KAP Purwanto, Susanti dan Surja, member EY, laporan 16 Maret 2026; paragraf opini menyatakan penyajian wajar), laba rugi hlm. 4, catatan 14 hlm. 64, catatan 27 hlm. 96, catatan 28 hlm. 97, catatan 29 sampai 31 hlm. 98, catatan 37 hlm. 102 sampai 103. Persentase dan selisih bertanda "hasil hitung" dihitung sendiri dari angka LK. Pembelian dari pemasok di atas 10% penjualan: tidak ada (catatan 28), sehingga pemasok utama belum ditemukan.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Margin laba usaha 31,1% dan laba bruto 39,4% (hasil hitung). Utang bank hanya Rp 1.099,4 miliar (jangka pendek Rp 280,0 miliar, bank jangka panjang Rp 819,4 miliar) terhadap ekuitas Rp 11.687,5 miliar. Bagian laba USTP Rp 1.059,7 miliar menambah laba di luar operasi.</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan terkonsentrasi: tiga pembeli 52,3%, dua terbesar 43,0%. Hampir seluruh pendapatan dari sawit (99,8%), jadi bergantung harga CPO. Beban operasi lainnya naik ke Rp 165,0 miliar dari Rp 40,8 miliar (rugi pelepasan aset Rp 68,0 miliar, penurunan nilai investasi Rp 38,3 miliar). Lahan tertanam sawit turun ke 82.682 ha dari 84.565 ha.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Jumlah dan kapasitas pabrik, luas lahan inti dan plasma, serta volume produksi aktual FY2025 belum ditemukan di LK. Target 2025 di pemberitaan (CPO 937 ribu ton, belum tentu realisasi) berasal dari investortrust.id. LK semester atau kuartal 2026 sudah terbit tetapi tidak dipakai di sini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

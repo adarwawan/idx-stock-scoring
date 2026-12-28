@@ -1,0 +1,126 @@
+<title>Business Canvas JPFA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#8a6d3b}.s5{background:#a85a00}.s6{background:#9a8f5c}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas JPFA</h1>
+  <p class="sub"><b>PT Japfa Comfeed Indonesia Tbk (IDX: JPFA)</b>, perusahaan agri-food terintegrasi: pakan ternak, pembibitan, peternakan ayam, pengolahan daging dan produk konsumen, serta budidaya perairan. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi, laporan auditor No. 00092/2.1505/AU.1/01/0704-5/1/II/2026. Satuan: Rp miliar (LK dalam Rp juta). Informasi non-keuangan dari situs perusahaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok bahan baku pakan (jagung, bungkil kedelai, dll.): tidak ada pemasok pihak ketiga di atas 10% penjualan neto (catatan 28)</li>
+      <li>Pihak berelasi: pembelian 11,73% dari penjualan neto (catatan 28 dan 36)</li>
+      <li>Peternak mitra dan distributor pakan, DOC, dan obat hewan (daftar nama belum ditemukan)</li>
+      <li>Pemberi pinjaman (biaya keuangan Rp 804,9 miliar)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Produksi pakan ternak dan pakan akuakultur</li><li>Pembibitan unggas (DOC)</li><li>Peternakan ayam komersial</li><li>Pemrosesan daging dan produk konsumen</li><li>Budidaya udang dan ikan, peternakan sapi</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Rantai nilai terintegrasi dari pakan sampai produk akhir, beroperasi sejak 1975</li><li>Karyawan konsolidasi 31.609 (2024: 30.575), tidak diaudit</li><li>Merek: Comfeed, Benefeed (pakan), MB202 (DOC broiler)</li><li>Kapasitas pabrik dan farm: belum ditemukan</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Penyedia solusi perunggasan menyeluruh ("Total Poultry Solutions Provider")</li>
+      <li>Pasokan protein hewani (ayam, telur, daging olahan, seafood, daging sapi) dari satu grup</li>
+      <li>Pakan, bibit, dan layanan kesehatan hewan untuk peternak</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan jangka panjang dengan peternak dan distributor (rincian belum ditemukan)</li><li>Penjualan B2B dan B2C lewat JAPFA Food</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Jaringan distribusi nasional</li><li>Toko daging eceran (disebut di segmen Perdagangan dan lain-lain)</li><li>Ekspor: 2,2% dari penjualan neto</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Peternak ayam dan pelaku usaha perunggasan</li>
+      <li>Pembudidaya udang dan ikan</li>
+      <li>Industri makanan, ritel, dan konsumen akhir</li>
+      <li>Tidak ada pembeli pihak ketiga di atas 10% penjualan neto; penjualan ke pihak berelasi 0,74%</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku terpakai (terbesar): Rp 37.926,4 miliar</li><li>Biaya pabrikasi dan tenaga kerja langsung</li><li>Beban penjualan dan pemasaran, umum dan administrasi (gaji, iklan, pengangkutan)</li><li>Biaya keuangan Rp 804,9 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto FY2025 Rp 60.715,8 miliar (naik 8,8% dari Rp 55.800,8 miliar)</li>
+      <li>Laba tahun berjalan Rp 4.281,3 miliar (2024: Rp 3.212,3 miliar), milik pemilik entitas induk Rp 4.004,0 miliar (2024: Rp 3.018,9 miliar). Laba per saham Rp 344 (2024: Rp 260)</li>
+      <li>Enam segmen operasi; semua penjualan diakui pada satu titik waktu</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per segmen <span>sebelum potongan penjualan, total Rp 61.927,5 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per segmen: peternakan komersial 39,6 persen, pakan 25,5, pengolahan dan konsumen 17,2, budidaya perairan 8,3, pembibitan 5,7, perdagangan 3,7">
+      <i class="s1" style="width:39.6%">40%</i><i class="s2" style="width:25.5%">25%</i><i class="s3" style="width:17.2%">17%</i><i class="s4" style="width:8.3%">8%</i><i class="s5" style="width:5.7%">6%</i><i class="s6" style="width:3.7%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Peternakan komersial <em>Rp 24.513,8 miliar</em> (2024: Rp 23.038,5 miliar)</li>
+      <li><b class="k s2"></b>Pakan ternak <em>Rp 15.786,7 miliar</em> (2024: Rp 14.675,1 miliar)</li>
+      <li><b class="k s3"></b>Pengolahan hasil peternakan dan produk konsumen <em>Rp 10.647,8 miliar</em> (2024: Rp 8.897,0 miliar, naik 19,7% hasil hitung)</li>
+      <li><b class="k s4"></b>Budidaya perairan <em>Rp 5.137,2 miliar</em> (2024: Rp 4.774,0 miliar)</li>
+      <li><b class="k s5"></b>Pembibitan unggas <em>Rp 3.541,5 miliar</em> (2024: Rp 3.275,0 miliar)</li>
+      <li><b class="k s6"></b>Perdagangan dan lain-lain <em>Rp 2.300,4 miliar</em> (2024: Rp 2.098,3 miliar)</li>
+      <li>Dikurangi potongan penjualan Rp 1.211,7 miliar (2024: Rp 957,0 miliar), menjadi penjualan neto Rp 60.715,8 miliar. Persentase bar: hasil hitung terhadap total sebelum potongan.</li>
+      <li>Geografis: lokal Rp 59.376,2 miliar (97,8% hasil hitung), ekspor Rp 1.339,6 miliar (2,2% hasil hitung; 2024: Rp 962,5 miliar)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan neto Rp 60.715,8 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 62,5 persen, tenaga kerja langsung 3,8, overhead pabrik 12,0, penjualan dan pemasaran 4,4, umum dan administrasi 7,1, laba usaha 10,2 persen">
+      <i class="c1" style="width:62.47%">62%</i><i class="c4" style="width:3.83%"></i><i class="c2" style="width:11.98%">12%</i><i class="c6" style="width:4.45%"></i><i class="c3" style="width:7.095%">7%</i><i class="c5" style="width:10.18%">10%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku terpakai <em>Rp 37.926,4 miliar</em> (2024: Rp 35.661,6 miliar), catatan 28</li>
+      <li><b class="k c4"></b>Tenaga kerja langsung <em>Rp 2.323,0 miliar</em> (2024: Rp 2.052,1 miliar)</li>
+      <li><b class="k c2"></b>Biaya pabrikasi dan perubahan persediaan <em>Rp 7.275,1 miliar</em> (hasil hitung: beban pokok penjualan Rp 47.524,5 miliar dikurangi bahan baku dan tenaga kerja langsung; biaya pabrikasi saja Rp 7.338,1 miliar)</li>
+      <li><b class="k c6"></b>Beban penjualan dan pemasaran <em>Rp 2.699,9 miliar</em> (2024: Rp 2.251,8 miliar; iklan dan promosi Rp 673,6 miliar, pengangkutan Rp 570,5 miliar), catatan 29</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi, bersih pos lain <em>Rp 4.307,8 miliar</em> (hasil hitung: beban umum dan administrasi Rp 4.341,7 miliar dikurangi pos lain bersih Rp 33,9 miliar yang terdiri dari pendapatan lainnya Rp 287,6 miliar, beban lainnya Rp 251,1 miliar, dan kerugian nilai wajar aset biologis Rp 2,6 miliar), catatan 30 sampai 32</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 6.183,6 miliar</em> (2024: Rp 5.061,9 miliar). Laba bruto Rp 13.191,3 miliar (margin 21,7% hasil hitung). Setelah pendapatan keuangan Rp 66,9 miliar, biaya keuangan Rp 804,9 miliar, bagian laba ventura bersama Rp 38,1 miliar, dan pajak Rp 1.202,3 miliar, laba tahun berjalan Rp 4.281,3 miliar</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Japfa Comfeed Indonesia Tbk dan entitas anaknya, 31 Desember 2025, diaudit (halaman opini dibaca, opini menyatakan penyajian wajar), laba rugi hlm. 4 (dan lanjutannya), catatan 27 dan 28 hlm. 123 dan 124, catatan 29 dan 30 hlm. 125, catatan 39 (segmen) hlm. 135 dan seterusnya, catatan 1d (karyawan). Persentase adalah hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Integrasi dari pakan sampai produk akhir. Tidak ada pelanggan atau pemasok pihak ketiga di atas 10%. Laba usaha naik 22,2% (hasil hitung) pada penjualan naik 8,8%.</div>
+    <div class="b"><h2>Risiko</h2>Bahan baku terpakai sekitar 62% dari penjualan neto, jadi margin sensitif pada harga komoditas pakan. Biaya keuangan Rp 804,9 miliar. Siklus harga ayam dan DOC.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kapasitas produksi, jumlah pabrik dan farm, nama merek konsumen, dan daftar mitra belum ditemukan di sumber yang dibaca (situs perusahaan tidak memuatnya di halaman ringkasan). Cek laporan tahunan 2025. Laporan terbaru yang lebih baru (30 September 2026, belum diaudit) ada tetapi tidak dipakai di sini. Sumber: japfacomfeed.co.id.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

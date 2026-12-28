@@ -1,0 +1,158 @@
+<title>Business Canvas ULTJ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#4a9fb5}.s3{background:#6b7a88}.s4{background:#9aa7b3}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas ULTJ</h1>
+  <p class="sub"><b>PT Ultrajaya Milk Industry &amp; Trading Company Tbk (IDX: ULTJ)</b>, produsen susu UHT, teh dan minuman kemasan aseptik (Ultra Milk, Teh Kotak). Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025 (dari situs perusahaan), satuan Rp juta. Info non-keuangan dari situs perusahaan dan pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok kemasan: PT Tetra Pak Indonesia (14,87% dari beban pokok penjualan), SIG Combibloc (5,17%), PT Anta Tirta Kirana (3,64%)</li>
+      <li>Koperasi Peternakan Bandung Selatan (transaksi pihak berelasi di catatan LK)</li>
+      <li>Agen dan distributor di ibu kota provinsi</li>
+      <li>Peritel modern: minimarket, supermarket, hypermarket</li>
+      <li>PT Kraft Ultrajaya Indonesia (afiliasi, penyewa, penghasilan sewa Rp 7.015 juta)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Produksi dan pengemasan aseptik UHT</li><li>Pembelian bahan baku dan kemasan</li><li>Peternakan sapi perah lewat entitas anak</li><li>Iklan dan promosi merek</li><li>Distribusi nasional dan ekspor</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Aset tetap neto Rp 3.234.963 juta (naik dari Rp 2.460.538 juta)</li>
+      <li>Pabrik Padalarang dan pabrik baru MM2100 Cibitung (beroperasi sejak 8 Des 2025, sumber berita)</li>
+      <li>Merek Ultra Milk, Teh Kotak, Ultra Sari Kacang Ijo, Cap Sapi</li>
+      <li>Armada dan tenaga penjual sendiri</li>
+      <li>Kas dan setara kas Rp 3.163.368 juta</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Susu UHT dan minuman kemasan aseptik yang tahan lama tanpa pendingin</li>
+      <li>Merek terkemuka: situs perusahaan menyebut Ultra Milk pemimpin susu cair dan Teh Kotak pemimpin teh siap minum kemasan karton (klaim perusahaan)</li>
+      <li>Rentang produk: susu, teh, minuman sehat, krimer kental manis</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Penjualan langsung dengan armada dan tenaga penjual sendiri</li><li>Distributor dan agen</li><li>Promosi merek besar-besaran</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Langsung ke toko, toko P&amp;D, kios, pasar tradisional</li><li>Tidak langsung lewat agen/distributor</li><li>Modern trade</li><li>Ekspor ke beberapa negara; toko resmi daring</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Konsumen ritel massal Indonesia, hampir seluruhnya minuman (99,2% penjualan bruto lokal minuman)</li>
+      <li>Tidak ada pembeli tunggal di atas 10% penjualan (catatan 27)</li>
+      <li>Ekspor 0,3% dari penjualan bruto</li>
+      <li>Program MBG: pasokan susu UHT kemasan kecil (sumber berita)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan langsung (terbesar): 57,7% dari penjualan neto, hasil hitung</li><li>Iklan dan promosi</li><li>Angkutan</li><li>Penyusutan pabrik</li><li>Gaji dan upah</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto FY2025 Rp 8.767.854 juta (turun 1,2% dari Rp 8.874.202 juta), laba tahun berjalan Rp 1.377.460 juta (naik 19,4% dari Rp 1.153.916 juta, hasil hitung)</li>
+      <li>Hampir seluruhnya penjualan minuman lokal</li>
+      <li>Makanan dan ekspor porsi sangat kecil</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>penjualan bruto termasuk PPN Rp 9.753.424 juta, catatan 27</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan bruto: minuman lokal 99,15 persen, makanan lokal 0,55, ekspor 0,30">
+      <i class="s1" style="width:99.15%">99%</i><i class="s2" style="width:.55%"></i><i class="s3" style="width:.3%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Minuman lokal <em>Rp 9.670.376 juta</em> (2024: Rp 9.795.820 juta)</li>
+      <li><b class="k s2"></b>Makanan lokal <em>Rp 54.105 juta</em> (2024: Rp 70.924 juta)</li>
+      <li><b class="k s3"></b>Ekspor (minuman Rp 19.816 juta, makanan Rp 9.127 juta) <em>Rp 28.943 juta</em> (2024: Rp 19.042 juta, hasil hitung)</li>
+    </ul>
+
+    <h2>Dari penjualan bruto ke neto <span>sebagai bagian dari penjualan bruto</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan neto 89,9 persen, PPN 9,9 persen, bonus kinerja 0,2 persen">
+      <i class="s1" style="width:89.9%">89,9%</i><i class="s4" style="width:9.88%">9,9%</i><i class="s3" style="width:.22%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Penjualan neto <em>Rp 8.767.854 juta</em> (2024: Rp 8.874.202 juta)</li>
+      <li><b class="k s4"></b>PPN <em>Rp 963.687 juta</em> (2024: Rp 977.785 juta)</li>
+      <li><b class="k s3"></b>Bonus kinerja <em>Rp 21.883 juta</em> (2024: Rp 33.799 juta)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan neto Rp 8.767.854 juta (hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 67,3 persen, beban penjualan 11,5, umum dan administrasi 3,0, laba usaha 19,2 persen">
+      <i class="c1" style="width:67.27%">67%</i><i class="c2" style="width:11.53%">12%</i><i class="c3" style="width:2.98%"></i><i class="c5" style="width:18.21%">18%</i><i class="c6" style="width:1.01%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp 5.898.543 juta</em> (2024: Rp 5.852.425 juta). Laba bruto Rp 2.869.311 juta, margin 32,7% (2024: 34,1%, hasil hitung)</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp 1.011.159 juta</em> (turun 25% dari Rp 1.347.339 juta)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp 261.414 juta</em> (2024: Rp 275.431 juta)</li>
+      <li><b class="k c5"></b>Laba usaha sebelum pendapatan lain-lain <em>Rp 1.596.738 juta</em> (hasil hitung)</li>
+      <li><b class="k c6"></b>Pendapatan lain-lain neto <em>Rp 88.577 juta</em> (laba selisih kurs Rp 77.931 juta, lain-lain neto Rp 8.177 juta, penjualan aset tetap Rp 727 juta, nilai wajar ternak Rp 1.742 juta). Laba dari usaha Rp 1.685.315 juta (2024: Rp 1.448.325 juta), 19,2% penjualan</li>
+      <li>Di bawah laba usaha: pendapatan keuangan Rp 38.979 juta, bagian laba entitas asosiasi Rp 22.922 juta, beban keuangan Rp 128 juta, laba sebelum pajak Rp 1.747.088 juta, pajak Rp 369.628 juta, laba tahun berjalan Rp 1.377.460 juta (15,7% penjualan, hasil hitung)</li>
+    </ul>
+
+    <h2>Rincian beban pokok penjualan FY2025 <span>catatan 28, total Rp 5.898.543 juta</span></h2>
+    <div class="bar" role="img" aria-label="Beban pokok: bahan langsung 85,7 persen, overhead pabrik 11,4, upah langsung 1,2, penurunan persediaan barang jadi 1,8">
+      <i class="c1" style="width:85.7%">86%</i><i class="c2" style="width:11.36%">11%</i><i class="c3" style="width:1.17%"></i><i class="c4" style="width:1.77%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pemakaian bahan langsung <em>Rp 5.055.211 juta</em> (2024: Rp 5.133.881 juta)</li>
+      <li><b class="k c2"></b>Beban produksi tidak langsung <em>Rp 669.993 juta</em> (penyusutan Rp 129.445 juta, listrik dan energi Rp 150.946 juta, pemeliharaan Rp 134.095 juta)</li>
+      <li><b class="k c3"></b>Upah langsung <em>Rp 69.003 juta</em></li>
+      <li><b class="k c4"></b>Penurunan persediaan barang jadi <em>Rp 104.336 juta</em> (persediaan awal Rp 426.745 juta dikurangi akhir Rp 322.409 juta, hasil hitung)</li>
+    </ul>
+
+    <h2>Rincian beban penjualan FY2025 <span>catatan 29, total Rp 1.011.159 juta</span></h2>
+    <div class="bar" role="img" aria-label="Beban penjualan: iklan dan promosi 48 persen, angkutan 28, gaji 11, lainnya 13">
+      <i class="c1" style="width:48.3%">48%</i><i class="c2" style="width:28.3%">28%</i><i class="c3" style="width:10.5%">11%</i><i class="c4" style="width:12.9%">13%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Iklan dan promosi <em>Rp 488.516 juta</em> (turun 40% dari Rp 812.102 juta)</li>
+      <li><b class="k c2"></b>Angkutan pihak ketiga <em>Rp 286.098 juta</em> (2024: Rp 309.814 juta)</li>
+      <li><b class="k c3"></b>Gaji dan upah <em>Rp 106.343 juta</em> (2024: Rp 97.920 juta)</li>
+      <li><b class="k c4"></b>Lainnya (sewa, amortisasi, bahan bakar, dll) <em>Rp 130.202 juta</em> (hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 (halaman PDF 7 laba rugi, 66 catatan 27, 67 catatan 28, 68 catatan 29, 79 catatan 36 segmen). Laporan auditor memuat opini wajar tanpa modifikasi atas laporan ini (teks halaman opini dibaca). Persentase dan selisih dihitung sendiri dari angka LK. Neraca: total aset Rp 9.253.470 juta, liabilitas Rp 937.010 juta, ekuitas Rp 8.316.460 juta, utang bank Rp 1.622 juta.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Neraca nyaris tanpa utang berbunga (utang bank Rp 1.622 juta, kas Rp 3.163.368 juta). Tidak ada pelanggan di atas 10% penjualan. Laba usaha naik 16,4% walau penjualan turun 1,2% (hasil hitung).</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada pemasok kemasan (Tetra Pak Indonesia 14,87% beban pokok). Kenaikan laba terutama dari pemangkasan iklan dan promosi sebesar Rp 323.586 juta (hasil hitung) sementara penjualan tidak tumbuh dan margin bruto turun. Laba selisih kurs Rp 77.931 juta bisa tidak berulang. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Pertumbuhan laba bersih: LK memberi 19,4% (hasil hitung), media menulis 19,06% dan 19,46%. Luas pabrik Padalarang 20 ha (Kontan) atau 23 ha (Stockbit); kapasitas terpasang tidak ada di LK dan angkanya berbeda antarsumber. Kapasitas Cibitung 400 kt per tahun (200 kt tahap I) hanya dari Fortune IDN. Cek ke laporan tahunan FY2025.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

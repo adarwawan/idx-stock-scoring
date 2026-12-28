@@ -1,0 +1,132 @@
+<title>Business Canvas ESSA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c8{background:#7a5c8a}.c9{background:#b0704a}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas ESSA</h1>
+  <p class="sub"><b>PT ESSA Industries Indonesia Tbk (IDX: ESSA)</b>, produsen amonia dan elpiji berbasis gas bumi (via PT Panca Amara Utama, Sulawesi). Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian 31 Desember 2025 dan 2024 (dalam USD). Informasi non-keuangan dari catatan LK; kapasitas pabrik belum diverifikasi.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Genesis Corporation (Jepang): pembeli seluruh amonia, FOB, perjanjian hingga 3 Des 2027</li>
+      <li>JOB Pertamina Medco Tomori Sulawesi: pemasok gas, DCQ 62 MMSCFD, hingga 2027</li>
+      <li>PT Pertamina Patra Niaga: pembeli elpiji (efektif 1 Agu 2024 sampai 31 Jul 2027)</li>
+      <li>Pemberi pinjaman (utang bank)</li><li>PT Tripatra Engineers (FEED proyek SAF)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Mengoperasikan pabrik amonia (PT Panca Amara Utama)</li><li>Mengolah gas menjadi elpiji</li><li>Mengamankan pasokan gas</li><li>Pengembangan proyek baru, mis. fasilitas Sustainable Aviation Fuel</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Pabrik amonia dan fasilitas elpiji</li><li>Kontrak gas jangka panjang</li><li>Kapasitas produksi: belum ditemukan di LK, perlu dicek ke laporan tahunan</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Amonia untuk pembeli industri dengan harga terkait indeks regional (amandemen 26 Jan 2023)</li>
+      <li>Elpiji untuk pasar domestik melalui Pertamina</li>
+      <li>Pasokan terjamin lewat kontrak off-take</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak off-take jangka panjang</li><li>Pembeli tunggal amonia di bawah kendali yang sama (pihak berelasi)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung B2B</li><li>Pengiriman amonia dasar FOB</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Genesis Corporation: 86,6% dari pendapatan 2025 (USD 255,4 juta)</li>
+      <li>PT Pertamina Patra Niaga: 12,2% (USD 36,1 juta)</li>
+      <li>Jasa pengolahan: 1,2%</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku (gas) USD 116,3 juta, terbesar</li><li>Penyusutan pabrik USD 45,5 juta</li><li>Beban umum dan administrasi USD 27,7 juta (termasuk jasa manajemen USD 8,9 juta)</li><li>Tenaga kerja langsung, pemeliharaan, asuransi</li><li>Bunga bank turun tajam setelah pelunasan pinjaman</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 USD 295,0 juta (2024: USD 301,4 juta), laba bersih tahun berjalan USD 55,07 juta (2024: USD 60,49 juta)</li>
+      <li>Laba bersih untuk pemilik entitas induk USD 40,29 juta (2024: USD 45,18 juta)</li>
+      <li>Penjualan amonia, penjualan elpiji, jasa pengolahan</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>USD 295,0 juta, catatan 26</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: amonia 86,6 persen, elpiji 12,2, jasa pengolahan 1,2 persen"><i class="s1" style="width:86.6%">87%</i><i class="s3" style="width:12.2%">12%</i><i class="c6" style="width:1.2%"></i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Penjualan amonia (pihak berelasi, Genesis) <em>USD 255,4 juta</em> (2024: USD 256,3 juta)</li>
+      <li><b class="k s3"></b>Penjualan elpiji (Pertamina Patra Niaga) <em>USD 36,1 juta</em> (2024: USD 41,5 juta)</li>
+      <li><b class="k c6"></b>Jasa pengolahan <em>USD 3,5 juta</em> (2024: USD 3,6 juta)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 39 persen, penyusutan 15, G&A 9, produksi lain 9, tenaga kerja langsung 3, pajak 5, laba bersih 19 persen"><i class="c1" style="width:39.4%">39%</i><i class="c4" style="width:3.0%"></i><i class="c2" style="width:15.4%">15%</i><i class="c3" style="width:8.6%">9%</i><i class="c7" style="width:0.1%"></i><i class="c6" style="width:9.4%">9%</i><i class="c8" style="width:0.1%"></i><i class="c9" style="width:5.3%">5%</i><i class="c5" style="width:18.7%">19%</i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku digunakan <em>USD 116,3 juta</em> (2024: USD 116,7 juta), catatan 27</li>
+      <li><b class="k c4"></b>Tenaga kerja langsung <em>USD 8,9 juta</em> (2024: USD 7,8 juta)</li>
+      <li><b class="k c2"></b>Penyusutan di biaya pabrikasi <em>USD 45,5 juta</em> (2024: USD 45,0 juta)</li>
+      <li><b class="k c3"></b>Biaya pabrikasi lain dan perubahan persediaan barang jadi <em>USD 25,5 juta</em> (hasil hitung: USD 22,3 juta biaya pabrikasi di luar penyusutan ditambah USD 3,1 juta penurunan persediaan)</li>
+      <li><b class="k c7"></b>Beban penjualan <em>USD 0,3 juta</em></li>
+      <li><b class="k c6"></b>Beban umum dan administrasi <em>USD 27,7 juta</em> (2024: USD 25,6 juta), catatan 28</li>
+      <li><b class="k c8"></b>Beban keuangan neto dan lain-lain <em>USD 0,2 juta</em> (hasil hitung: beban keuangan USD 3,64 juta dikurangi penghasilan keuangan USD 3,52 juta, ditambah kerugian lain-lain USD 0,05 juta). Beban keuangan turun dari USD 10,1 juta (2024)</li>
+      <li><b class="k c9"></b>Beban pajak <em>USD 15,5 juta</em> (2024: USD 16,2 juta)</li>
+      <li><b class="k c5"></b>Laba bersih tahun berjalan <em>USD 55,1 juta</em> (2024: USD 60,5 juta). Laba kotor USD 98,9 juta, laba sebelum pajak USD 70,6 juta</li>
+    </ul>
+
+    <h2>Rincian biaya pabrikasi FY2025 <span>catatan 27, total USD 67,8 juta</span></h2>
+    <div class="bar" role="img" aria-label="Biaya pabrikasi: penyusutan 67 persen, tenaga kerja tidak langsung 8, suku cadang 7, asuransi 4, perbaikan 6, lainnya">
+      <i class="c1" style="width:67.1%">67%</i><i class="c2" style="width:7.5%">8%</i><i class="c3" style="width:7.3%">7%</i><i class="c4" style="width:6.0%">6%</i><i class="c6" style="width:4.5%">4%</i><i class="c7" style="width:7.7%">8%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Penyusutan <em>USD 45,5 juta</em></li>
+      <li><b class="k c2"></b>Tenaga kerja tidak langsung <em>USD 5,1 juta</em> (2024: USD 3,0 juta)</li>
+      <li><b class="k c3"></b>Suku cadang dan perlengkapan <em>USD 4,9 juta</em></li>
+      <li><b class="k c4"></b>Perbaikan dan pemeliharaan <em>USD 4,1 juta</em></li>
+      <li><b class="k c6"></b>Asuransi <em>USD 3,0 juta</em> (2024: USD 5,3 juta)</li>
+      <li><b class="k c7"></b>Lainnya (jasa penasehat, transportasi, kantor, legal, lain-lain) <em>USD 5,2 juta</em></li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT ESSA Industries Indonesia Tbk dan Entitas Anak, 31 Desember 2025 dan 2024 (versi unduhan indopremier.com; opini auditor tidak dibaca). Laba rugi hlm. 3, catatan 26 sampai 28 hlm. 76 sampai 78, catatan 33 hlm. 85. Pemasok gas terbesar: JOB Pertamina Medco Tomori Sulawesi USD 101,1 juta (2024: USD 99,9 juta). Persentase adalah hasil hitung dari pendapatan.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Kontrak off-take amonia dan gas jangka panjang. Beban keuangan turun dari USD 10,1 juta ke USD 3,6 juta. Proyek SAF 5.000 BPSD masuk tahap FEED (Des 2025).</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan amonia 86,6% dari satu pembeli berelasi. Kontrak gas, amonia, dan elpiji berakhir 2027. Harga amonia terkait indeks regional.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kapasitas produksi dan jumlah pelanggan tidak ada di LK dan belum diverifikasi dari sumber lain. Pos penyebab penurunan laba belum dianalisis lebih jauh. Bukan saran investasi.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

@@ -1,0 +1,115 @@
+<title>Business Canvas KKGI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas KKGI</h1>
+  <p class="sub"><b>PT Resource Alam Indonesia Tbk (IDX: KKGI)</b>, penambang batu bara di Kalimantan Timur lewat PT Insani Baraperkasa (IBP) dan PT Loa Haur, dengan pembangkit minihidro di Sukabumi. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025 (opini auditor: wajar dalam semua hal yang material). Satuan LK: USD penuh, ditampilkan dalam USD juta.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>PT Bukit Makmur Mandiri Utama (BUMA): kontraktor, transaksi USD 42,7 juta (27,9% pendapatan)</li><li>World Resources Private Ltd: pembeli terbesar</li><li>PLN: pembeli listrik minihidro jangka panjang</li><li>Pemerintah: PKP2B dan royalti</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Menambang dan menjual batu bara</li><li>Mengoperasikan PLTM Cicatih</li><li>Mengembangkan proyek minihidro lain</li><li>Jasa pertambangan dan sewa alat (ABM)</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>Konsesi IBP 24.478 hektar; cadangan terkira 139,3 juta ton (tidak diaudit)</li><li>Tambang Loa Haur (60%), mulai komersial 2025</li><li>PLTM Cicatih 6,4 MW</li><li>Kas USD 42,3 juta, hampir tanpa utang bank</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Pasokan batu bara termal untuk pembeli Asia dan domestik</li><li>Cadangan besar dibanding tingkat produksi saat ini</li><li>Listrik energi terbarukan dengan kontrak jangka panjang</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Tiga pelanggan menyumbang 71,7% pendapatan</li><li>Kontrak jual beli listrik jangka panjang dengan PLN</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Penjualan ekspor lewat pedagang batu bara</li><li>Penjualan domestik langsung</li><li>Jaringan PLN untuk listrik</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Domestik: 50,8% pendapatan</li><li>China 19,3%, India 16,1%</li><li>Bangladesh, Thailand, Filipina, Vietnam</li><li>PLN</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Beban pokok pendapatan USD 127,0 juta (83,0%)</li><li>Biaya penambangan USD 72,2 juta</li><li>Royalti USD 20,4 juta</li><li>Beban umum dan administrasi USD 12,7 juta, hanya turun 12,9%</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Pendapatan usaha USD 153,1 juta (turun 53,1%)</li><li>Batu bara 98,1%, listrik 1,5%</li><li>Laba bersih USD 2,0 juta (2024: USD 40,1 juta); bagian pemilik induk USD 2,4 juta</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>USD 153,1 juta (catatan 31)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025: Batu bara, ekspor 49,2 persen, Batu bara, domestik 48,9 persen, Listrik 1,5 persen, Lain-lain 0,4 persen"><i class="s1" style="width:49.21%">49%</i><i class="s2" style="width:48.90%">49%</i><i class="s3" style="width:1.48%"></i><i class="s4" style="width:0.41%"></i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Batu bara, ekspor <em>USD 75,4 juta</em>, 49,2% (2024: USD 224,0 juta). Turun 66,4%</li>
+      <li><b class="k s2"></b>Batu bara, domestik <em>USD 74,9 juta</em>, 48,9% (2024: USD 98,7 juta). Turun 24,2%</li>
+      <li><b class="k s3"></b>Listrik <em>USD 2,3 juta</em>, 1,5% (2024: USD 2,0 juta)</li>
+      <li><b class="k s4"></b>Lain-lain <em>USD 0,6 juta</em>, 0,4% (2024: USD 2,1 juta). Sewa dan produk laminasi</li>
+    </ul>
+    <h2>Pendapatan menurut pelanggan <span>di atas 10%, catatan 31</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan menurut pelanggan: World Resources Private Ltd 47,3 persen, PT Batubara Global Energy 12,2 persen, PT Kaltaqa Carbon Asia 12,2 persen, Pelanggan lain 28,3 persen"><i class="s1" style="width:47.27%">47%</i><i class="s2" style="width:12.24%">12%</i><i class="s3" style="width:12.18%">12%</i><i class="s4" style="width:28.32%">28%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>World Resources Private Ltd <em>USD 72,4 juta</em>, 47,3% (2024: USD 213,7 juta)</li>
+      <li><b class="k s2"></b>PT Batubara Global Energy <em>USD 18,7 juta</em>, 12,2%. Tidak di atas 10% pada 2024</li>
+      <li><b class="k s3"></b>PT Kaltaqa Carbon Asia <em>USD 18,6 juta</em>, 12,2%. Tidak di atas 10% pada 2024</li>
+      <li><b class="k s4"></b>Pelanggan lain <em>USD 43,4 juta</em>, 28,3%</li>
+    </ul>
+    <h2>Pendapatan menurut negara <span>catatan 31</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan menurut negara: Indonesia 50,8 persen, China 19,3 persen, India 16,1 persen, Bangladesh 5,2 persen, Negara lain 8,6 persen"><i class="s1" style="width:50.79%">51%</i><i class="s2" style="width:19.27%">19%</i><i class="s3" style="width:16.13%">16%</i><i class="s4" style="width:5.18%">5%</i><i class="s5" style="width:8.63%">9%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Indonesia <em>USD 77,8 juta</em>, 50,8% (2024: USD 102,8 juta)</li>
+      <li><b class="k s2"></b>China <em>USD 29,5 juta</em>, 19,3% (2024: USD 113,7 juta). Turun 74,1%</li>
+      <li><b class="k s3"></b>India <em>USD 24,7 juta</em>, 16,1% (2024: USD 35,9 juta)</li>
+      <li><b class="k s4"></b>Bangladesh <em>USD 7,9 juta</em>, 5,2% (2024: USD 22,0 juta)</li>
+      <li><b class="k s5"></b>Negara lain <em>USD 13,2 juta</em>, 8,6% (2024: USD 52,4 juta). Termasuk Korea Selatan: USD 24,2 juta pada 2024, nihil pada 2025</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan, catatan 32 sampai 34</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Penambangan 47,2 persen, Royalti 13,4 persen, Bahan bakar 10,3 persen, Kompensasi lahan 4,7 persen, Beban pokok lainnya 7,4 persen, Beban penjualan 5,0 persen, Beban umum dan administrasi 8,3 persen, Laba usaha 3,8 persen"><i class="c1" style="width:47.16%">47%</i><i class="c2" style="width:13.35%">13%</i><i class="c3" style="width:10.31%">10%</i><i class="c4" style="width:4.72%">5%</i><i class="c6" style="width:7.42%">7%</i><i class="c7" style="width:4.98%">5%</i><i class="c8" style="width:8.29%">8%</i><i class="c5" style="width:3.76%"></i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Penambangan <em>USD 72,2 juta</em>, 47,2% (2024: USD 132,4 juta)</li>
+      <li><b class="k c2"></b>Royalti <em>USD 20,4 juta</em>, 13,4% (2024: USD 43,0 juta)</li>
+      <li><b class="k c3"></b>Bahan bakar <em>USD 15,8 juta</em>, 10,3% (2024: USD 17,5 juta)</li>
+      <li><b class="k c4"></b>Kompensasi lahan <em>USD 7,2 juta</em>, 4,7% (2024: USD 9,1 juta)</li>
+      <li><b class="k c6"></b>Beban pokok lainnya <em>USD 11,4 juta</em>, 7,4% (2024: USD 21,5 juta). Termasuk gaji, penyusutan, dan perubahan persediaan</li>
+      <li><b class="k c7"></b>Beban penjualan <em>USD 7,6 juta</em>, 5,0% (2024: USD 23,7 juta)</li>
+      <li><b class="k c8"></b>Beban umum dan administrasi <em>USD 12,7 juta</em>, 8,3% (2024: USD 14,6 juta)</li>
+      <li><b class="k c5"></b>Laba usaha <em>USD 5,8 juta</em>, 3,8% (2024: USD 64,8 juta)</li>
+      <li>Setelah laba usaha: pendapatan lain 2,7, beban lain 3,5, pendapatan keuangan 0,9, beban keuangan 0,1, pajak final 0,1, pajak penghasilan 3,5. Laba bersih USD 2,0 juta</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025 dan 2024: opini auditor, laba rugi hlm. 4, catatan 1 (hlm. 11 sampai 13), catatan 31 sampai 36 (hlm. 77 sampai 81). Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>LK catatan 1 (tidak diaudit), Kontan dan IQPlus</span></h2><ul class="legend"><li>Produksi IBP 3,54 juta ton pada 2025, terutama Tani Bakti 2,28 dan Loajanan 1,14</li><li>PLTM Cicatih 37,7 juta kWh, naik 17,2% dan tertinggi sejak 2019</li><li>Izin produksi IBP 2026: 2,25 juta ton dari 4,0 juta ton yang diajukan</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Kas USD 42,3 juta melebihi total liabilitas USD 30,6 juta. Cadangan IBP setara sekitar 39 tahun produksi 2025 (hasil hitung).</div>
+    <div class="b"><h2>Risiko</h2><b>Kuota 2026 lebih rendah lagi:</b> 2,25 juta ton, sekitar 36% di bawah produksi 2025. Manajemen memperkirakan pendapatan lebih dari 20% di bawah rencana awal. Margin laba usaha turun dari 19,8% ke 3,8%.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Tarif pajak efektif sekitar 63% (hasil hitung) menekan laba bersih; penyebabnya belum ditelusuri. Volume penjualan 2025 dan produksi Loa Haur belum ditemukan. Cadangan IBP mengacu pada penilaian lama, sebagian dari 2017 dan 2018.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

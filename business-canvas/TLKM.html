@@ -1,0 +1,150 @@
+<title>Business Canvas TLKM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#3a8f7a}.s3{background:#6b7a88}.s4{background:#8a6d3b}.s5{background:#b5a0a0}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas TLKM</h1>
+  <p class="sub"><b>PT Telekomunikasi Indonesia (Persero) Tbk (IDX: TLKM)</b>, grup telekomunikasi dan digital terbesar di Indonesia (seluler Telkomsel, IndiHome, menara Mitratel, pusat data NeutraDC). Angka dari Laporan Keuangan Konsolidasian <b>9 bulan s.d. 30 September 2026 (belum diaudit)</b>, dalam miliar Rupiah. Informasi non-keuangan dari pemberitaan dan isi catatan LK.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Anak usaha: Telkomsel, Mitratel, NeutraDC, InfraNexia (wholesale fiber, dipisahkan per 30 Sep 2026 menurut pemberitaan)</li>
+      <li>Pemasok perangkat dan jaringan</li><li>Operator lain (interkoneksi Rp5,7 triliun)</li><li>Pemerintah: izin frekuensi, konsesi, USO</li><li>Pemberi pinjaman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Mengoperasikan jaringan seluler dan fixed broadband</li><li>Pemeliharaan jaringan (beban O&amp;M Rp19,0 triliun)</li><li>Layanan digital, ICT, dan pusat data</li><li>Menyewakan menara</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Aset tetap dan tak berwujud non-lancar Rp168,5 triliun (30 Sep 2026)</li><li>Spektrum frekuensi</li><li>Jaringan serat optik, menara, pusat data</li><li>Merek Telkomsel dan IndiHome</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Konektivitas seluler dan rumah dengan cakupan nasional</li>
+      <li>Layanan terintegrasi untuk korporasi: ICT, pusat data, jaringan</li>
+      <li>Infrastruktur pasif (menara) dan konektivitas internasional untuk operator lain</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Langganan dan prabayar</li><li>Kontrak korporasi dan pemerintah</li><li>Layanan pelanggan dan call center</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Aplikasi digital dan gerai</li><li>Distributor dan reseller pulsa/voucher</li><li>Tim penjualan B2B</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>B2C: individu dan rumah tangga, 71,9% pendapatan</li>
+      <li>B2B ICT: korporasi dan institusi, 9,8%</li>
+      <li>International: operator luar negeri, 7,8%</li>
+      <li>B2B Infra: operator dan penyewa menara/serat/pusat data, 6,2%</li>
+      <li>Tidak ada pelanggan di atas 10% pendapatan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Operasi, pemeliharaan, dan layanan telekomunikasi (terbesar)</li><li>Penyusutan dan amortisasi</li><li>Pegawai</li><li>Interkoneksi</li><li>Bunga utang Rp3,5 triliun</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan 9M 2026 Rp113,5 triliun (naik 3,5% dari Rp109,6 triliun); laba periode berjalan Rp19,5 triliun, atribusi pemilik induk Rp14,4 triliun (turun 3,9% dari Rp15,0 triliun)</li>
+      <li>Data seluler dan internet Rp56,6 triliun; IndiHome Rp19,1 triliun</li>
+      <li>Interkoneksi, telepon/SMS, jaringan, sewa menara</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream per segmen 9M 2026 <span>Rp113.502 miliar, catatan 23</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per segmen: B2C 72 persen, B2B ICT 10, International 8, B2B Infra 6, Lainnya 4">
+      <i class="s1" style="width:71.85%">72%</i><i class="s2" style="width:9.83%">10%</i><i class="s3" style="width:7.83%">8%</i><i class="s4" style="width:6.24%">6%</i><i class="s5" style="width:4.25%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>B2C <em>Rp81.552 miliar</em> (2025: Rp78.802 miliar)</li>
+      <li><b class="k s2"></b>B2B ICT <em>Rp11.154 miliar</em> (2025: Rp10.823 miliar)</li>
+      <li><b class="k s3"></b>International <em>Rp8.883 miliar</em> (2025: Rp8.394 miliar)</li>
+      <li><b class="k s4"></b>B2B Infra <em>Rp7.079 miliar</em> (2025: Rp6.708 miliar)</li>
+      <li><b class="k s5"></b>Lainnya <em>Rp4.834 miliar</em> (2025: Rp4.890 miliar)</li>
+    </ul>
+
+    <h2>Revenue stream per lini produk 9M 2026 <span>catatan 23</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per produk: data internet dan TI 63 persen, IndiHome 17, interkoneksi 6, telepon 5, jaringan 3, layanan lain 5, sewa 2">
+      <i class="s1" style="width:63.04%">63%</i><i class="s2" style="width:16.85%">17%</i><i class="s3" style="width:5.92%">6%</i><i class="s4" style="width:4.69%">5%</i><i class="c3" style="width:2.92%"></i><i class="s5" style="width:4.58%"></i><i class="c4" style="width:2%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Data, internet, dan layanan TI <em>Rp71.547 miliar</em> (2025: Rp66.066 miliar), termasuk data seluler Rp56.575 miliar (2025: Rp52.111 miliar)</li>
+      <li><b class="k s2"></b>IndiHome <em>Rp19.129 miliar</em> (2025: Rp19.731 miliar)</li>
+      <li><b class="k s3"></b>Interkoneksi <em>Rp6.720 miliar</em> (2025: Rp7.107 miliar)</li>
+      <li><b class="k s4"></b>Telepon (seluler, tetap, SMS) <em>Rp5.319 miliar</em> (2025: Rp6.708 miliar)</li>
+      <li><b class="k c3"></b>Jaringan <em>Rp3.311 miliar</em> (2025: Rp2.707 miliar)</li>
+      <li><b class="k s5"></b>Layanan lain <em>Rp5.206 miliar</em> (2025: Rp5.128 miliar)</li>
+      <li><b class="k c4"></b>Sewa (lessor) <em>Rp2.270 miliar</em> (2025: Rp2.170 miliar)</li>
+    </ul>
+
+    <h2>Cost stream 9M 2026 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: operasi dan pemeliharaan 28 persen, penyusutan 23, pegawai 10, G&A 5, interkoneksi 5, pemasaran 2, lainnya 2, laba usaha 25 persen">
+      <i class="c1" style="width:28.27%">28%</i><i class="c2" style="width:22.7%">23%</i><i class="c3" style="width:10.29%">10%</i><i class="c4" style="width:5.25%">5%</i><i class="c6" style="width:5.06%">5%</i><i class="c7" style="width:2.24%"></i><i class="s4" style="width:1.52%"></i><i class="c5" style="width:24.67%">25%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Operasi, pemeliharaan, dan layanan telekomunikasi <em>Rp32.088 miliar</em> (2025: Rp30.284 miliar)</li>
+      <li><b class="k c2"></b>Penyusutan dan amortisasi <em>Rp25.770 miliar</em> (2025: Rp25.996 miliar)</li>
+      <li><b class="k c3"></b>Pegawai <em>Rp11.681 miliar</em> (2025: Rp11.903 miliar)</li>
+      <li><b class="k c4"></b>Umum dan administrasi <em>Rp5.961 miliar</em> (2025: Rp5.003 miliar), termasuk CKPN piutang Rp1.931 miliar (2025: Rp1.448 miliar)</li>
+      <li><b class="k c6"></b>Interkoneksi <em>Rp5.742 miliar</em> (2025: Rp5.661 miliar)</li>
+      <li><b class="k c7"></b>Pemasaran <em>Rp2.543 miliar</em> (2025: Rp2.378 miliar)</li>
+      <li><b class="k s4"></b>Rugi belum terealisasi nilai wajar investasi <em>Rp1.663 miliar</em> (2025: Rp360 miliar) ditambah beban lain-lain bersih Rp347 miliar dikurangi laba selisih kurs Rp292 miliar (hasil hitung: lainnya bersih Rp55 miliar, digabung di bar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp27.999 miliar</em> (2025: Rp28.244 miliar). Lalu pendapatan keuangan neto Rp1.189 miliar, beban keuangan Rp3.461 miliar, pajak Rp6.264 miliar, laba periode berjalan Rp19.462 miliar</li>
+    </ul>
+
+    <h2>Rincian beban operasi dan pemeliharaan <span>catatan 25, total Rp32.088 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Operasi dan pemeliharaan 59 persen, frekuensi 19, sewa jalur 9, konsesi 7, lainnya 6">
+      <i class="c1" style="width:59.2%">59%</i><i class="c2" style="width:18.8%">19%</i><i class="c3" style="width:8.5%">9%</i><i class="c4" style="width:7.4%">7%</i><i class="c7" style="width:6.1%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Operasi dan pemeliharaan <em>Rp18.996 miliar</em> (2025: Rp17.680 miliar)</li>
+      <li><b class="k c2"></b>Biaya hak penggunaan frekuensi <em>Rp6.048 miliar</em> (2025: Rp5.795 miliar)</li>
+      <li><b class="k c3"></b>Sewa jalur dan CPE <em>Rp2.741 miliar</em> (2025: Rp2.733 miliar)</li>
+      <li><b class="k c4"></b>Konsesi dan USO <em>Rp2.386 miliar</em> (2025: Rp2.160 miliar)</li>
+      <li><b class="k c7"></b>Lainnya (listrik, SIM/voucher, proyek, asuransi, dll) <em>Rp1.917 miliar</em> (hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian Telkom 9 bulan s.d. 30 September 2026 (belum diaudit), laba rugi hlm. 2, catatan 23 hlm. 68-69, catatan 24 hlm. 69, catatan 25 dan 26 hlm. 70, catatan 33 hlm. 93-94. Satuan miliar Rupiah. Persentase hasil hitung dari pendapatan Rp113.502 miliar; total beban plus laba usaha sama dengan pendapatan. Pembanding 2025 adalah periode 9 bulan yang sama.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Skala pendapatan Rp113,5 triliun dan segmen B2C 72% dari pendapatan. Arus pendapatan data seluler naik 8,6% (Rp56,6 triliun dari Rp52,1 triliun). Laba usaha tetap Rp28,0 triliun (margin 24,7%).</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan telepon turun dari Rp6,7 triliun ke Rp5,3 triliun dan IndiHome turun 3,1%. Beban umum dan administrasi naik 19,1%, CKPN naik 33%. Rugi nilai wajar investasi Rp1,7 triliun. Total beban naik 5,0% (hasil hitung), lebih cepat dari pendapatan (3,5%).</div>
+    <div class="b"><h2>Yang perlu dicek</h2>LK kuartalan belum diaudit. Jumlah pelanggan, kepemilikan saham di anak usaha, dan kapasitas jaringan belum ditemukan dari sumber resmi di sesi ini. Segmen disajikan ulang sejak 2025 (basis pilar bisnis), jadi tidak sebanding dengan laporan lama. Pemisahan wholesale fiber ke InfraNexia hanya dari pemberitaan.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

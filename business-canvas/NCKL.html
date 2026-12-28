@@ -1,0 +1,105 @@
+<title>Business Canvas NCKL</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas NCKL</h1>
+  <p class="sub"><b>PT Trimegah Bangun Persada Tbk (IDX: NCKL)</b>, dikenal sebagai Harita Nickel: tambang nikel dan pengolahan nikel terintegrasi di Pulau Obi, Maluku Utara. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025. Satuan LK: Rp juta, ditampilkan dalam Rp miliar.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>Lygend Resources &amp; Technology dan afiliasinya (China): pelanggan utama</li><li>Glencore International AG (Swiss): 19,0% pendapatan</li><li>Entitas asosiasi pengolahan nikel, termasuk PT ONC (kepemilikan naik dari 20% ke 40% pada Juni 2025, nilai Rp4,2 triliun)</li><li>Bank pemberi pinjaman (utang bank jangka panjang Rp9.380,5 miliar termasuk bagian lancar, hasil hitung)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Menambang bijih nikel saprolit dan limonit</li><li>Mengolah saprolit menjadi feronikel (RKEF)</li><li>Mengolah limonit menjadi MHP dan nikel sulfat (HPAL)</li><li>Membangun lini RKEF ketiga (KPS) dan pabrik kapur tohor (CKM)</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>Cadangan dan sumber daya bijih nikel 310,8 juta wmt (limonit 215,1; saprolit 95,7)</li><li>Kapasitas RKEF sekitar 240.000 ton nikel per tahun</li><li>Kapasitas HPAL 120.000 ton logam nikel-kobalt per tahun</li><li>Aset tetap Rp22.549,0 miliar; investasi asosiasi Rp23.679,0 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Rantai nikel terintegrasi dari tambang sampai produk olahan di satu lokasi</li><li>Dua jalur produk: feronikel untuk baja nirkarat, MHP dan nikel sulfat untuk bahan baterai</li><li>Kepatuhan pasar global: audit IRMA dan sertifikasi RMAP</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Kontrak penjualan dengan sedikit pembeli besar: tiga pelanggan menyumbang 70,8% pendapatan</li><li>Pembayaran 1 sampai 35 hari setelah penyerahan (catatan 29)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Penjualan langsung ke pembeli industri dan pedagang komoditas</li><li>Pengapalan dari kawasan industri Obi</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Pengolah dan pedagang nikel di China (Lygend, Ningbo Lygend Wisdom)</li><li>Pedagang komoditas global (Glencore)</li><li>Smelter afiliasi yang membeli bijih nikel</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Beban pokok penjualan Rp19.941,4 miliar (67,3% pendapatan)</li><li>Bahan baku dan bahan bakar: Rp10.245,6 miliar</li><li>Royalti termasuk penyesuaian tahun lalu: Rp1.510,5 miliar, naik 80,3%</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Pendapatan Rp29.632,8 miliar (naik 9,9%)</li><li>Pengolahan nikel 75,8%, penambangan nikel 24,2%</li><li>Laba tahun berjalan Rp10.970,3 miliar; bagian pemilik induk Rp8.951,5 miliar (naik 40,3%)</li><li>Bagian laba entitas asosiasi Rp4.090,7 miliar, di luar pendapatan</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp29.632,8 miliar (catatan 29)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025: Pengolahan nikel 75,8 persen, Penambangan nikel 24,2 persen"><i class="s1" style="width:75.78%">76%</i><i class="s2" style="width:24.22%">24%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pengolahan nikel <em>Rp22.454,7 miliar</em>, 75,8% (2024: Rp23.164,0 miliar)</li>
+      <li><b class="k s2"></b>Penambangan nikel <em>Rp7.178,1 miliar</em>, 24,2% (2024: Rp3.801,2 miliar). Naik 88,8%</li>
+    </ul>
+    <h2>Pendapatan menurut pelanggan <span>di atas 10% pada salah satu tahun, catatan 29</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan menurut pelanggan: Lygend Resources &amp; Technology, China 44,8 persen, Glencore International AG, Swiss 19,0 persen, Ningbo Lygend Wisdom, China 6,9 persen, Pelanggan lain 29,2 persen"><i class="s1" style="width:44.84%">45%</i><i class="s2" style="width:19.02%">19%</i><i class="s3" style="width:6.92%">7%</i><i class="s4" style="width:29.22%">29%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Lygend Resources &amp; Technology, China <em>Rp13.287,5 miliar</em>, 44,8% (2024: Rp14.052,2 miliar)</li>
+      <li><b class="k s2"></b>Glencore International AG, Swiss <em>Rp5.637,3 miliar</em>, 19,0% (2024: Rp3.039,9 miliar)</li>
+      <li><b class="k s3"></b>Ningbo Lygend Wisdom, China <em>Rp2.050,4 miliar</em>, 6,9% (2024: Rp6.072,0 miliar)</li>
+      <li><b class="k s4"></b>Pelanggan lain <em>Rp8.657,6 miliar</em>, 29,2% (2024: Rp3.801,2 miliar)</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan, catatan 30 sampai 32</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Bahan baku 17,6 persen, Bahan bakar 17,0 persen, Tenaga kerja langsung 7,7 persen, Pertambangan 6,4 persen, Penyusutan pabrik dan tambang 6,0 persen, Royalti 5,1 persen, Beban pokok lainnya 7,5 persen, Beban penjualan, umum, administrasi, dan operasi lain neto 4,4 persen, Laba usaha 28,3 persen"><i class="c1" style="width:17.58%">18%</i><i class="c2" style="width:17.00%">17%</i><i class="c3" style="width:7.73%">8%</i><i class="c4" style="width:6.38%">6%</i><i class="c6" style="width:6.01%">6%</i><i class="c7" style="width:5.10%">5%</i><i class="c8" style="width:7.51%">8%</i><i class="c9" style="width:4.41%">4%</i><i class="c5" style="width:28.30%">28%</i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku <em>Rp5.209,4 miliar</em>, 17,6% (2024: Rp5.053,3 miliar)</li>
+      <li><b class="k c2"></b>Bahan bakar <em>Rp5.036,2 miliar</em>, 17,0% (2024: Rp5.295,0 miliar)</li>
+      <li><b class="k c3"></b>Tenaga kerja langsung <em>Rp2.289,2 miliar</em>, 7,7% (2024: Rp2.207,6 miliar)</li>
+      <li><b class="k c4"></b>Pertambangan <em>Rp1.890,2 miliar</em>, 6,4% (2024: Rp1.326,8 miliar)</li>
+      <li><b class="k c6"></b>Penyusutan pabrik dan tambang <em>Rp1.780,2 miliar</em>, 6,0% (2024: Rp1.648,4 miliar)</li>
+      <li><b class="k c7"></b>Royalti <em>Rp1.510,5 miliar</em>, 5,1% (2024: Rp837,9 miliar). Termasuk penyesuaian tahun lalu Rp173,0 miliar</li>
+      <li><b class="k c8"></b>Beban pokok lainnya <em>Rp2.225,9 miliar</em>, 7,5% (2024: Rp2.149,0 miliar). Termasuk perubahan persediaan</li>
+      <li><b class="k c9"></b>Beban penjualan, umum, administrasi, dan operasi lain neto <em>Rp1.306,8 miliar</em>, 4,4%. 2024: beban Rp1.589,9 miliar, dengan penghasilan operasi lain neto Rp309,0 miliar</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp8.384,6 miliar</em>, 28,3% (2024: Rp7.166,4 miliar)</li>
+      <li>Setelah laba usaha: bagian laba asosiasi 4.090,7, penghasilan keuangan 260,2, beban keuangan 580,7, pajak 1.184,6. Laba tahun berjalan Rp10.970,3 miliar (2024: Rp7.712,4 miliar)</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025 (KAP Purwanto Susanti dan Surja, anggota jaringan EY), dimuat dalam Laporan Tahunan 2025: laba rugi hlm. 4, catatan 29 sampai 32 (hlm. 107 sampai 110). Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>laporan tahunan 2025 dan paparan analis 29 Mei 2026, bukan LK</span></h2><ul class="legend"><li>Penjualan bijih nikel 30,59 juta wmt (2024: 23,75), naik 29%</li><li>Penjualan feronikel 188.581 ton nikel (2024: 126.344), naik 49%</li><li>Penjualan MHP dan nikel sulfat 130.551 ton nikel (2024: 102.054), naik 28%</li><li>Fase 3 KPS menambah 65.000 ton nikel per tahun, target selesai semester I 2026</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Laba usaha 28,3% dari pendapatan. Volume ketiga lini naik 28% sampai 49%. Cadangan dan sumber daya 310,8 juta wmt.</div>
+    <div class="b"><h2>Risiko</h2>Tiga pelanggan menyumbang 70,8% pendapatan. Menurut paparan perusahaan, royalti bijih nikel naik dari 10% ke 14% dan kuota RKAB menjadi tahunan. Laba bergantung pada asosiasi: Rp4,1 triliun dari laba sebelum pajak Rp12,2 triliun.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Volume HPAL dan RKEF mencakup entitas asosiasi, jadi tidak bisa langsung dibagi dengan pendapatan konsolidasi. LK 9M26 sudah terbit di situs perusahaan tetapi belum dipakai di sini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

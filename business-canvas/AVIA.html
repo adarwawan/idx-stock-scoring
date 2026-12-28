@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Business Canvas AVIA</title>
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;margin:0;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#4a8fa6}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas AVIA</h1>
+  <p class="sub"><b>PT Avia Avian Tbk (IDX: AVIA)</b>, produsen cat dekoratif dan pelapis (merek Avian, Avitex, No Drop) plus barang dagang pendukung. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi dalam jutaan Rupiah. Kapasitas, jaringan distribusi, dan merek dari situs perusahaan dan pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Avia Avian Industri Pipa: pemasok dengan pembelian di atas 10% dari penjualan (Rp 1.159,5 miliar; 2024: Rp 1.053,5 miliar)</li>
+      <li>Pemasok bahan baku cat</li>
+      <li>PGN: bank garansi dipakai untuk pembayaran pembelian gas (catatan 18)</li>
+      <li>Distributor pihak ketiga</li>
+      <li>Bank: Bank Mandiri dan OCBC NISP (fasilitas kredit, belum ditarik per akhir 2025)</li>
+      <li>PT Dextone Lemindo (produsen lem), saham 16,67% sejak Maret 2025 (sumber perusahaan)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi cat dan bahan bangunan</li><li>Distribusi lewat anak usaha (PT TKTW) dan PT TKBI</li><li>Pemasaran dan promosi merek</li><li>Mengadakan barang dagang (rol, kuas, pipa PVC, dll.)</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Merek Avian, Avitex, No Drop, Lenkote, Giant Mortar (sumber: Frost and Sullivan, perusahaan)</li>
+      <li>Pabrik di Sidoarjo dan Serang, pabrik ketiga di Cirebon tahap commissioning 2026 (sumber sekunder)</li>
+      <li>Jaringan pusat distribusi milik sendiri</li>
+      <li>Kas dan investasi: total aset Rp 11.084,4 miliar, ekuitas Rp 9.540,2 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Rangkaian cat dekoratif, kayu dan besi, dan pelapis anti bocor dalam satu merek</li>
+      <li>Ketersediaan produk lewat jaringan distribusi luas</li>
+      <li>Klaim pangsa pasar cat dekoratif sekitar 24% (Frost and Sullivan, bukan dari LK)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan lewat distributor dan toko cat</li><li>Promosi dan program insentif (liabilitas kontrak Rp 157,8 miliar di beban akrual pemasaran dan promosi)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Distributor sendiri (PT TKTW dan PT TKBI): 90% penjualan</li>
+      <li>Distributor pihak ketiga: 9,6%</li>
+      <li>Penjualan langsung ke pelanggan proyek: 0,2%</li>
+      <li>Lebih dari 60.000 toko ritel (sumber sekunder)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Toko cat dan ritel bahan bangunan di seluruh Indonesia, dilayani lewat distributor</li>
+      <li>Pelanggan proyek (non-ritel), porsi sangat kecil</li>
+      <li>Seluruh pelanggan lokal. Tidak ada pelanggan tunggal di atas 10% penjualan (catatan 26)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp 4.545,4 miliar (55,9% penjualan), terbesar bahan baku Rp 2.040,6 miliar</li>
+      <li>Beban penjualan Rp 1.378,3 miliar: gaji, angkut, penyusutan, pemasaran</li>
+      <li>Beban umum dan administrasi Rp 277,7 miliar</li>
+      <li>Pajak penghasilan Rp 431,8 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto FY2025 Rp 8.123,7 miliar (naik 8,7% dari Rp 7.471,4 miliar). Laba tahun berjalan Rp 1.744,0 miliar (naik 4,8% dari Rp 1.663,7 miliar)</li>
+      <li>Penjualan cat dan bahan bangunan, diakui saat barang berpindah ke pelanggan</li>
+      <li>Pendapatan keuangan Rp 239,9 miliar (bunga obligasi negara dan deposito), turun dari Rp 285,1 miliar</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>per jaringan distribusi, Rp 8.123,7 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per jaringan distribusi: distributor sendiri 90 persen, distributor pihak ketiga 10 persen, penjualan langsung 0,2 persen">
+      <i class="s1" style="width:90.25%">90%</i><i class="s2" style="width:9.56%">10%</i><i class="s3" style="width:.19%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Distributor sendiri <em>Rp 7.331,7 miliar</em> (2024: Rp 6.695,4 miliar)</li>
+      <li><b class="k s2"></b>Distributor pihak ketiga <em>Rp 776,9 miliar</em> (2024: Rp 735,5 miliar)</li>
+      <li><b class="k s3"></b>Penjualan langsung <em>Rp 15,1 miliar</em> (2024: Rp 40,5 miliar, turun 63%, hasil hitung)</li>
+      <li>Per kategori pelanggan: pihak ketiga Rp 8.073,4 miliar (99,4%), pihak berelasi Rp 50,3 miliar (0,6%, 2024: Rp 60,1 miliar)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan neto</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 25 persen, upah langsung 1, overhead pabrik 3, pos beban pokok lain 27, beban penjualan 17, beban umum 3, laba usaha 24 persen">
+      <i class="c1" style="width:25.12%">25%</i><i class="c4" style="width:.84%"></i><i class="c3" style="width:2.76%"></i><i class="c2" style="width:27.23%">27%</i><i class="c6" style="width:16.97%">17%</i><i class="c7" style="width:3.42%"></i><i class="c5" style="width:23.66%">24%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pemakaian bahan baku <em>Rp 2.040,6 miliar</em> (2024: Rp 1.925,4 miliar), catatan 27</li>
+      <li><b class="k c4"></b>Upah langsung <em>Rp 68,3 miliar</em> (2024: Rp 77,8 miliar)</li>
+      <li><b class="k c3"></b>Beban pabrikasi <em>Rp 223,9 miliar</em> (hasil hitung dari rincian catatan 27: upah tak langsung Rp 120,1 miliar, penyusutan Rp 38,2 miliar, listrik air gas Rp 18,5 miliar, lainnya)</li>
+      <li><b class="k c2"></b>Pos beban pokok lain <em>Rp 2.212,6 miliar</em> (hasil hitung: sisa beban pokok setelah tiga pos di atas, memuat pembelian barang jadi Rp 1.800,3 miliar, pemakaian barang promosi Rp 482,4 miliar, dan perubahan persediaan)</li>
+      <li><b class="k c6"></b>Beban penjualan <em>Rp 1.378,3 miliar</em> (2024: Rp 1.318,4 miliar)</li>
+      <li><b class="k c7"></b>Beban umum dan administrasi <em>Rp 277,7 miliar</em> (2024: Rp 253,2 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 1.922,3 miliar</em> (2024: Rp 1.769,1 miliar). Ditambah pendapatan keuangan Rp 239,9 miliar dan pendapatan lain-lain neto Rp 17,1 miliar, dikurangi beban keuangan Rp 2,5 miliar, laba sebelum pajak Rp 2.175,8 miliar, pajak Rp 431,8 miliar, laba tahun berjalan Rp 1.744,0 miliar (Rp 1.747,5 miliar untuk pemilik entitas induk)</li>
+      <li>Margin (hasil hitung): laba bruto 44,0%, laba usaha 23,7%, laba bersih 21,5%</li>
+    </ul>
+
+    <h2>Rincian beban penjualan FY2025 <span>catatan 28, total Rp 1.378,3 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Beban penjualan: gaji 42 persen, ongkos angkut 18, penyusutan 13, pemasaran dan promosi 11, komisi 6, lainnya 11 persen">
+      <i class="c1" style="width:41.7%">42%</i><i class="c2" style="width:18.03%">18%</i><i class="c3" style="width:13.05%">13%</i><i class="c4" style="width:10.53%">11%</i><i class="c6" style="width:5.93%">6%</i><i class="c7" style="width:10.75%">11%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Gaji, upah, dan kesejahteraan <em>Rp 574,8 miliar</em> (2024: Rp 534,9 miliar)</li>
+      <li><b class="k c2"></b>Biaya angkut penjualan <em>Rp 248,5 miliar</em> (2024: Rp 210,7 miliar, naik 18%, hasil hitung)</li>
+      <li><b class="k c3"></b>Penyusutan <em>Rp 179,9 miliar</em> (2024: Rp 165,1 miliar)</li>
+      <li><b class="k c4"></b>Pemasaran dan promosi <em>Rp 145,2 miliar</em> (2024: Rp 185,5 miliar, turun 22%, hasil hitung)</li>
+      <li><b class="k c6"></b>Komisi penjualan <em>Rp 81,7 miliar</em> (2024: Rp 69,8 miliar)</li>
+      <li><b class="k c7"></b>Lainnya <em>Rp 148,1 miliar</em> (hasil hitung: perjalanan dinas, bahan bakar, pemeliharaan, percetakan, lain-lain)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 dan laporan auditor independen yang menyertainya (halaman opini auditor tidak dibaca untuk halaman ini, jadi jenis opini tidak dinyatakan). Laporan laba rugi hlm. 4 (PDF hlm. 14 dan 15), catatan 26 penjualan neto hlm. 86, catatan 27 beban pokok penjualan hlm. 87, catatan 28 beban usaha hlm. 88. Persentase dihitung dari penjualan neto Rp 8.123.685 juta dan berjumlah 100%.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Margin laba usaha 23,7% dan laba bersih Rp 1.744,0 miliar. Tidak ada pelanggan di atas 10% penjualan. Pinjaman bank jangka pendek hanya Rp 7,2 miliar, sementara aset Rp 11.084,4 miliar dan ekuitas Rp 9.540,2 miliar.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada satu pemasok besar (Rp 1.159,5 miliar, 14,3% penjualan, hasil hitung). Biaya angkut naik 18%. Pendapatan keuangan turun 15,8% (hasil hitung), sehingga laba bersih tumbuh 4,8% di bawah pertumbuhan laba usaha 8,7%. Rugi selisih kurs Rp 11,8 miliar. Pembelian kembali saham Rp 645,3 miliar pada 2025.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kapasitas: 286.416 MT dua pabrik (CEO ke Coatings World) versus 200.000.000 kg per tahun (profil Coatings World lain) versus sekitar 200.000 MT per tahun hanya untuk pabrik Cirebon (Kontan). Pusat distribusi: 146 milik sendiri plus 38 pihak ketiga (Januari 2026) versus 132 plus 16 mini plus 36 pihak ketiga (akhir semester I 2026). Apakah PT Avia Avian Industri Pipa pihak berelasi belum diperiksa. Ada LK interim 30 Juni 2026 yang lebih baru, belum dipakai di halaman ini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

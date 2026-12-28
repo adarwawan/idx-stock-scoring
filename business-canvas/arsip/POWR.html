@@ -1,0 +1,128 @@
+<title>Business Canvas POWR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas POWR</h1>
+  <p class="sub"><b>PT Cikarang Listrindo Tbk (IDX: POWR)</b>, produsen listrik swasta untuk kawasan industri Cikarang. Angka keuangan 9M2026 (sembilan bulan sampai 30 September 2026) dari Laporan Keuangan Konsolidasian Interim resmi, <b>tidak diaudit</b>. Kapasitas dan jumlah pelanggan dari presentasi investor dan pemberitaan (belum diperbarui ke 2026).</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok gas: PGN dan Pertamina EP (masing-masing di atas 10% dari penjualan)</li><li>Pemasok batubara: PT Kideco Jaya Agung dan PT Adaro Indonesia (catatan 12)</li><li>PLN</li>
+      <li>Pengembang kawasan industri</li><li>Pemasok turbin dan mesin</li><li>Pemegang Senior Notes 2035 (USD 350 juta, bunga 5,65%)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Membangkitkan listrik</li><li>Menjaga keandalan pasokan</li><li>Memelihara dan mengembangkan jaringan</li><li>Mengamankan bahan bakar</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Pembangkit 1.144 MW (gas 864 MW, PLTU 280 MW) plus PLTS sekitar 46 sampai 50 MWp (sumber sekunder)</li><li>Jaringan transmisi dan distribusi</li><li>Izin wilayah usaha</li><li>Tim operasi dan teknis</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Listrik andal dengan sedikit gangguan, produksi pabrik tidak berhenti</li>
+      <li>Kualitas daya tinggi untuk manufaktur presisi</li>
+      <li>Layanan teknis dan pasokan alternatif</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak jangka panjang</li><li>Account manager khusus</li><li>Switching cost tinggi</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung B2B</li><li>Jaringan listrik milik sendiri</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pelanggan industri di Cikarang, 90,9% penjualan neto 9M2026 (LK). Lebih dari 2.500 pelanggan, otomotif dan elektronik (sumber sekunder)</li>
+      <li>Pusat data: daya tersambung 227 MVA per akhir 2025 (sumber sekunder)</li>
+      <li>PLN: 9,2% penjualan neto 9M2026 (LK)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan bakar (terbesar, 49% dari penjualan)</li><li>Penyusutan pembangkit</li><li>Pegawai</li><li>Perbaikan dan pemeliharaan</li><li>Bunga Senior Notes USD 350 juta</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto 9M2026 USD 427,9 juta (naik 3,7% dari USD 412,5 juta). Laba periode berjalan USD 70,92 juta (naik 23,8% dari USD 57,31 juta, hasil hitung), karena beban bunga turun dan bahan bakar stabil</li>
+      <li>Penjualan listrik ke pelanggan industri, tarif terkait USD</li>
+      <li>Penjualan ke PLN, porsi kecil dan menurun</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream 9M2026 <span>USD 427,9 juta</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan neto: pelanggan industri 91 persen, PLN 9 persen">
+      <i class="s1" style="width:90.8%">91%</i><i class="s3" style="width:9.2%">9%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pelanggan industri <em>USD 388,7 juta</em> (9M2025: USD 363,3 juta)</li>
+      <li><b class="k s3"></b>Penjualan ke PLN <em>USD 39,2 juta</em> (turun 20% dari USD 49,2 juta yang 12% penjualan di 9M2025, hasil hitung)</li>
+    </ul>
+
+    <h2>Cost stream 9M2026 <span>sebagai bagian dari penjualan neto (hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan bakar 49 persen, penyusutan 11, pegawai 9, perbaikan 3, usaha lain 3, laba usaha 25 persen">
+      <i class="c1" style="width:49.2%">49%</i><i class="c2" style="width:11.4%">11%</i><i class="c3" style="width:9%">9%</i><i class="c4" style="width:2.5%"></i><i class="c6" style="width:2.8%"></i><i class="c5" style="width:25.1%">25%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan bakar <em>USD 210,6 juta</em> (9M2025: USD 211,8 juta)</li>
+      <li><b class="k c2"></b>Penyusutan <em>USD 48,6 juta</em> (USD 46,2 juta)</li>
+      <li><b class="k c3"></b>Pegawai <em>USD 38,4 juta</em> (USD 40,0 juta)</li>
+      <li><b class="k c4"></b>Perbaikan dan pemeliharaan <em>USD 10,8 juta</em> (USD 11,4 juta)</li>
+      <li><b class="k c6"></b>Beban usaha lain-lain <em>USD 12,1 juta</em> (USD 12,3 juta)</li>
+      <li><b class="k c5"></b>Laba usaha <em>USD 107,4 juta</em> (naik dari USD 85,9 juta). Pendapatan lain-lain USD 7,8 juta dan beban lain-lain USD 7,8 juta hampir impas (selisih bersih USD 0,05 juta, tidak digambar). Setelah pendapatan bunga USD 10,3 juta, beban pendanaan USD 15,5 juta (turun dari USD 21,5 juta), dan pajak USD 29,5 juta, laba periode berjalan USD 70,92 juta</li>
+    </ul>
+
+    <h2>Bauran bahan bakar 9M2026 <span>catatan 21, total USD 210,6 juta</span></h2>
+    <div class="bar" role="img" aria-label="Bahan bakar: gas bumi 62 persen, batubara 28, biomassa 7, solar 3">
+      <i class="c1" style="width:62.4%">62%</i><i class="c2" style="width:28.2%">28%</i><i class="c3" style="width:6.7%">7%</i><i class="c4" style="width:2.7%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Gas bumi <em>USD 131,5 juta</em> (9M2025: USD 129,7 juta)</li>
+      <li><b class="k c2"></b>Batubara <em>USD 59,5 juta</em> (USD 63,6 juta)</li>
+      <li><b class="k c3"></b>Biomassa <em>USD 14,1 juta</em> (USD 11,0 juta)</li>
+      <li><b class="k c4"></b>Solar <em>USD 5,6 juta</em> (USD 7,5 juta). Pada FY2025 solar sempat melonjak ke USD 26,0 juta, di 9M2026 kembali rendah</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian Interim (tidak diaudit) 30 September 2026 dan periode sembilan bulan, laba rugi hlm. 3, catatan 20 hlm. 62, catatan 21 hlm. 63 (halaman cetak). Pemasok gas: PGN USD 68,6 juta (16% penjualan) dan Pertamina EP USD 63,3 juta (15%). Tidak ada pelanggan di atas 10% penjualan pada 9M2026. Pembanding FY2025 (diaudit EY, dari versi halaman sebelumnya): pendapatan USD 553,5 juta, laba USD 72,06 juta.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Wilayah usaha eksklusif dan switching cost tinggi. Margin usaha naik ke 25,1% dari 20,8% (hasil hitung). Beban bunga turun setelah Senior Notes 2035 (rating S&amp;P BBB- dan Moody's Baa3).</div>
+    <div class="b"><h2>Risiko</h2>Harga dan pasokan gas (dua pemasok gas sekitar 31% dari penjualan), kurs USD/IDR, regulasi tarif, transisi energi dari batubara, porsi PLN yang menyusut.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>LK ini tidak diaudit. Kapasitas tercatat 1.144 MW di presentasi investor tetapi 1.189,7 MW di beranda situs, dan PLTS 45,7 atau 50,5 MWp; angka itu belum diverifikasi ke sumber 2026. Jumlah pelanggan dan daya pusat data juga dari sumber sekunder. Tautan: listrindo.com/investor.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Canvas PSAB</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.c8{background:#7a4f8a}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas PSAB</h1>
+  <p class="sub"><b>PT J Resources Asia Pasifik Tbk (IDX: PSAB)</b>, penambang emas dan perak dengan tambang produksi Bakan (Sulawesi Utara) dan Penjom (Malaysia). Angka keuangan FY2025 diambil dari Laporan Keuangan Konsolidasian resmi (diaudit KAP Mirawati Sensi Idris, Moore; opini wajar). Satuan USD. Konteks bisnis non-keuangan terbatas pada yang tercantum di LK.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Samudera Mulia Abadi: kontraktor jasa penambangan Bakan (kontrak 25 Juli 2022 sampai 24 Juli 2027), transaksi USD 46,5 juta, 16,09% dari penjualan</li>
+      <li>Metalor Technologies Singapore: pembeli utama</li>
+      <li>Great Aims Resources Sdn Bhd (utang usaha)</li>
+      <li>Bank dan pemberi pinjaman, pihak berelasi, pemegang obligasi</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Penambangan dan pengolahan bijih emas dan perak</li><li>Pemurnian (biaya pengilangan)</li><li>Eksplorasi di Kotabunan dan Seruyung</li><li>Reklamasi dan penutupan tambang</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Kontrak Karya Lanut dan Bakan (38.150 ha, berlaku sampai 9 Agustus 2034)</li>
+      <li>Penjom, Malaysia (1.223 ha, izin berlaku 2027 sampai 2030)</li>
+      <li>IUP Kotabunan (4.000 ha) dan Seruyung (3.560 ha), keduanya belum beroperasi komersial</li>
+      <li>Pabrik pengolahan dan aset tetap</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pasokan emas dan perak hasil tambang sendiri ke pemurni internasional</li>
+      <li>Sumber daya dan cadangan terukur yang tercatat di LK (tidak diaudit): Bakan cadangan terbukti 35.459 oz dan terduga 183.455 oz</li>
+      <li>Produk komoditas, harga mengikuti pasar</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Penjualan berulang ke pembeli yang sama (Metalor 89% di 2024, 94% di 2025)</li><li>Detail kontrak penjualan: belum ditemukan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung ke pemurni dan pedagang logam</li><li>Rincian kanal selain pembeli di catatan 28: belum ditemukan</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Metalor Technologies Singapore (pemurni), 94% penjualan</li>
+      <li>Beijing Fuhaihua Import and Export, 5,7%</li>
+      <li>Kewangsa Group dan lainnya: sangat kecil. Antam dan Transamine ada di 2024 saja</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan (pertambangan, penyusutan, amortisasi properti tambang, pengolahan)</li>
+      <li>Royalti (terbesar di beban umum dan administrasi)</li>
+      <li>Bunga dan beban keuangan, pajak</li><li>Gaji dan tunjangan</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan emas dan perak FY2025 USD 288,75 juta (2024: USD 236,01 juta, naik 22,3%, hasil hitung)</li>
+      <li>Laba tahun berjalan USD 52,96 juta (2024: USD 17,68 juta). Atribusi pemilik entitas induk USD 36,30 juta</li>
+      <li>Pemisahan emas versus perak: belum ditemukan</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>per pembeli, USD 288,75 juta, catatan 28</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: Metalor 94,3 persen, Beijing Fuhaihua 5,7 persen">
+      <i class="s1" style="width:94.3%">94%</i><i class="s3" style="width:5.7%">6%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Metalor Technologies Singapore <em>USD 272,3 juta</em> (2024: USD 209,9 juta)</li>
+      <li><b class="k s3"></b>Beijing Fuhaihua Import and Export <em>USD 16,4 juta</em> (2024: USD 9,7 juta)</li>
+      <li>Kewangsa Group <em>USD 0,016 juta</em> (di bawah 0,01%, tidak tampil di bar). 2024 juga ada Antam USD 15,8 juta dan Transamine USD 0,6 juta, tidak ada di 2025</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan (hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 41 persen, royalti 14, umum dan administrasi lain 10, amortisasi 4, bunga 6, lain-lain 3, pajak 4, laba bersih 18 persen">
+      <i class="c1" style="width:41.06%">41%</i><i class="c2" style="width:14.32%">14%</i><i class="c3" style="width:9.67%">10%</i><i class="c4" style="width:3.56%"></i><i class="c6" style="width:5.75%">6%</i><i class="c7" style="width:3.0%"></i><i class="c8" style="width:4.29%"></i><i class="c5" style="width:18.34%">18%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>USD 118,6 juta</em> (2024: USD 122,2 juta). Laba kotor USD 170,2 juta</li>
+      <li><b class="k c2"></b>Royalti <em>USD 41,4 juta</em> (2024: USD 23,9 juta), bagian dari beban umum dan administrasi USD 69,3 juta (2024: USD 52,6 juta)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi selain royalti <em>USD 27,9 juta</em> (hasil hitung), terbesar gaji dan tunjangan USD 11,5 juta</li>
+      <li><b class="k c4"></b>Amortisasi dan penghapusan properti tambang <em>USD 10,3 juta</em> (2024: USD 12,1 juta)</li>
+      <li><b class="k c6"></b>Bunga dan beban keuangan <em>USD 16,6 juta</em> (2024: USD 14,0 juta). Bunga pinjaman bank jangka panjang naik ke USD 7,7 juta dari USD 0,9 juta</li>
+      <li><b class="k c7"></b>Beban lain-lain bersih <em>USD 8,7 juta</em> (hasil hitung): rugi penurunan nilai aset tetap USD 3,75 juta, rugi penjualan dan penghapusan aset tetap USD 4,23 juta, lain-lain bersih USD 0,77 juta, dikurangi pendapatan bunga dan keuntungan nilai wajar USD 0,09 juta</li>
+      <li><b class="k c8"></b>Beban pajak <em>USD 12,4 juta</em> (pajak kini USD 24,0 juta, pajak tangguhan penghasilan USD 11,6 juta)</li>
+      <li><b class="k c5"></b>Laba tahun berjalan <em>USD 53,0 juta</em> (laba sebelum pajak USD 65,4 juta)</li>
+    </ul>
+
+    <h2>Rincian beban pokok penjualan FY2025 <span>catatan 29, total USD 118,6 juta (bar = bagian dari beban pokok, hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Beban pokok: pertambangan 42 persen, penyusutan 19, amortisasi 15, pengolahan 14, perubahan persediaan 7, lainnya 3">
+      <i class="c1" style="width:42.38%">42%</i><i class="c2" style="width:19.0%">19%</i><i class="c3" style="width:14.53%">15%</i><i class="c4" style="width:14.45%">14%</i><i class="c6" style="width:6.86%">7%</i><i class="c7" style="width:2.79%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Biaya pertambangan <em>USD 50,2 juta</em> (2024: USD 61,5 juta)</li>
+      <li><b class="k c2"></b>Penyusutan <em>USD 22,5 juta</em> (2024: USD 17,4 juta)</li>
+      <li><b class="k c3"></b>Amortisasi properti pertambangan <em>USD 17,2 juta</em> (2024: USD 9,9 juta)</li>
+      <li><b class="k c4"></b>Biaya pengolahan <em>USD 17,1 juta</em> (2024: USD 15,7 juta)</li>
+      <li><b class="k c6"></b>Perubahan persediaan (stockpile, barang dalam proses, barang jadi) <em>USD 8,1 juta</em> (hasil hitung dari catatan 29)</li>
+      <li><b class="k c7"></b>Biaya safety USD 1,5 juta, pengilangan USD 1,1 juta, reklamasi USD 0,8 juta <em>total USD 3,3 juta</em></li>
+    </ul>
+    <p class="note">Pemeriksaan: beban pokok + beban umum dan administrasi + amortisasi + bunga + beban lain-lain bersih + pajak + laba bersih = USD 288,75 juta (penjualan). Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 dan 2024 (diaudit, opini wajar pada halaman auditor), laba rugi hlm. 3, catatan 28 hlm. 89, catatan 29 hlm. 90, catatan 30 dan 31 hlm. 91, catatan 32 dan 33, catatan 1d hlm. 13, catatan 41a. Dipublikasikan di jresources.com pada 11 Mei 2026.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Laba kotor naik ke USD 170,2 juta dari USD 113,8 juta, margin kotor 58,9% (2024: 48,2%, hasil hitung). Beban pokok turun walau penjualan naik. Dua tambang berproduksi di dua negara.</div>
+    <div class="b"><h2>Risiko</h2>Konsentrasi pembeli: Metalor 94% penjualan. Royalti naik 73% menjadi USD 41,4 juta. Bunga pinjaman bank jangka panjang naik tajam. Ada rugi penurunan nilai aset tetap USD 3,75 juta. Harga emas dan kurs di luar LK.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Belum ditemukan: volume produksi dan penjualan (oz), harga jual rata-rata, penjualan per tambang, dan pemisahan emas versus perak. Catatan 28 hanya merinci per pembeli. Cadangan dan sumber daya di LK berstatus tidak diaudit. Periode terbaru yang tersedia di situs perusahaan sampai kuartal III 2026, belum dipakai di halaman ini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

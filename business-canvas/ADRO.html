@@ -1,0 +1,163 @@
+<title>Business Canvas ADRO</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas ADRO</h1>
+  <p class="sub"><b>PT Alamtri Resources Indonesia Tbk (IDX: ADRO)</b>, dulu PT Adaro Energy Indonesia Tbk. Kini berfokus pada batu bara metalurgi, jasa pertambangan, pembangkit listrik, smelter aluminium, dan energi terbarukan. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi (diaudit PwC Indonesia, opini wajar). Satuan: ribu USD di LK, ditampilkan dalam USD juta. Data operasional dari Paparan Publik FY25.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pihak berelasi sebagai pelanggan utama: AI dan Adaro International (Singapore) Pte Ltd (AIS), masing-masing di atas 10% pendapatan</li>
+      <li>Pelanggan baja di Indonesia, Jepang, India, China, Korea Selatan</li>
+      <li>Pemegang saham non-pengendali di anak usaha: Alamtri Minerals Indonesia (ADMR), Adaro Power (AP), Kalimantan Aluminium Industry (KAI)</li>
+      <li>Pemberi pinjaman (utang bank USD 745,0 juta)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Menambang dan menjual batu bara metalurgi (Maruwai, Lahai)</li>
+      <li>Jasa pertambangan oleh Saptaindra Sejati</li>
+      <li>Membangun dan mengoperasikan smelter aluminium KAI</li>
+      <li>Pembangkit listrik dan energi terbarukan</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Lima PKP2B di Kalimantan Tengah dan Timur; cadangan 177,2 Mt, sumber daya 982,9 Mt (JORC)</li>
+      <li>Aset tetap USD 2.360,9 juta (naik dari USD 1.529,4 juta)</li>
+      <li>Indonesia Bulk Terminal (Pulau Laut, 11 Mt per tahun) dan rantai tongkang sungai</li>
+      <li>Kas USD 1.044,1 juta</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Batu bara metalurgi biaya rendah dari rantai pasok terintegrasi, alternatif pasokan di pasar yang didominasi Australia, Kanada, AS</li>
+      <li>Kedekatan ke pasar Asia: biaya lebih kompetitif dan waktu angkut lebih singkat</li>
+      <li>Jasa pertambangan: angkut batu bara 66,55 Mt dan pemindahan lapisan penutup 201,01 juta bcm (FY25)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan dalam grup: lebih dari 74% pendapatan dari pihak berelasi</li>
+      <li>Pembeli batu bara metalurgi: produsen baja bonafide</li>
+      <li>Rincian kontrak jangka panjang: belum ditemukan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan ekspor lewat AIS (Singapura)</li>
+      <li>Penjualan domestik langsung</li>
+      <li>Tongkang sungai, tongkang-ke-kapal, dan terminal IBT</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Penjualan batu bara FY25 per negara tujuan: Indonesia 31%, Jepang 28%, India 19%, China 15%, Korea Selatan 7%, Malaysia 0,4%</li>
+      <li>Pihak berelasi (AI, AIS): 74,1% pendapatan</li>
+      <li>Pihak ketiga domestik dan ekspor: 25,9%</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok USD 1.236,9 juta (66,0% dari pendapatan)</li>
+      <li>Penyusutan, perbaikan dan pemeliharaan, pemakaian bahan</li>
+      <li>Pertambangan, pengangkutan, royalti kepada Pemerintah USD 124,6 juta</li>
+      <li>Biaya karyawan, subkontraktor, belanja modal USD 797 juta (FY25)</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 USD 1.873,5 juta (turun 9,9% dari USD 2.078,7 juta); penurunan harga jual rata-rata 25% menurut presentasi perusahaan</li>
+      <li>Penjualan hasil tambang USD 966,3 juta</li>
+      <li>Jasa pertambangan USD 865,3 juta, seluruhnya domestik dan ke pihak berelasi</li>
+      <li>Laba tahun berjalan USD 489,8 juta (FY2024: USD 1.556,1 juta, termasuk operasi dihentikan)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>USD 1.873,5 juta (catatan 27)</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: penjualan hasil tambang 51,6 persen, jasa pertambangan 46,2 persen, lain-lain 2,2 persen">
+      <i class="s1" style="width:51.58%">52%</i><i class="s2" style="width:46.18%">46%</i><i class="s3" style="width:2.24%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Penjualan hasil tambang <em>USD 966,3 juta</em> (pihak ketiga USD 484,9 juta, pihak berelasi USD 481,5 juta; 2024: USD 1.153,3 juta, hasil hitung)</li>
+      <li><b class="k s2"></b>Jasa pertambangan <em>USD 865,3 juta</em> (2024: USD 848,8 juta), semua pihak berelasi, domestik</li>
+      <li><b class="k s3"></b>Lain-lain <em>USD 41,9 juta</em> (2024: USD 76,6 juta, hasil hitung)</li>
+    </ul>
+
+    <h2>Pendapatan menurut pihak <span>catatan 27</span></h2>
+    <div class="bar" role="img" aria-label="Pihak berelasi 74,1 persen, pihak ketiga 25,9 persen">
+      <i class="s1" style="width:74.08%">74%</i><i class="s3" style="width:25.92%">26%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak berelasi <em>USD 1.387,9 juta</em> (2024: USD 1.374,8 juta). Pelanggan di atas 10%: AI USD 720,4 juta (38,5%, hasil hitung) dan AIS USD 477,5 juta (25,5%, hasil hitung)</li>
+      <li><b class="k s3"></b>Pihak ketiga <em>USD 485,6 juta</em> (2024: USD 703,9 juta, turun 31,0%, hasil hitung)</li>
+    </ul>
+
+    <h2>Penjualan hasil tambang: ekspor dan domestik <span>USD 966,3 juta</span></h2>
+    <div class="bar" role="img" aria-label="Ekspor 68,8 persen, domestik 31,2 persen">
+      <i class="s1" style="width:68.76%">69%</i><i class="s3" style="width:31.24%">31%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Ekspor <em>USD 664,4 juta</em> (pihak ketiga 186,9 ditambah AIS 477,5; 2024: USD 785,4 juta, hasil hitung)</li>
+      <li><b class="k s3"></b>Domestik <em>USD 301,9 juta</em> (2024: USD 368,0 juta, hasil hitung)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok jasa pertambangan 35,3 persen, beban pokok penjualan hasil tambang 29,3, beban usaha 5,7, laba usaha 27,6 persen">
+      <i class="c1" style="width:35.33%">35%</i><i class="c2" style="width:29.34%">29%</i><i class="c3" style="width:1.35%"></i><i class="c4" style="width:5.72%">6%</i><i class="c7" style="width:.64%"></i><i class="c5" style="width:27.62%">28%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok jasa pertambangan <em>USD 662,0 juta</em> (2024: USD 641,7 juta). Terbesar: penyusutan 167,8; perbaikan dan pemeliharaan 165,0; pemakaian bahan 134,2; karyawan 103,8</li>
+      <li><b class="k c2"></b>Beban pokok penjualan hasil tambang <em>USD 549,7 juta</em> (2024: USD 544,2 juta). Pertambangan 168,0; pengangkutan dan bongkar muat 145,6; royalti 124,6; pemrosesan 50,1</li>
+      <li><b class="k c3"></b>Beban pokok lain-lain <em>USD 25,3 juta</em> (2024: USD 18,8 juta)</li>
+      <li><b class="k c4"></b>Beban usaha <em>USD 107,1 juta</em> (2024: USD 140,4 juta; karyawan 59,7, kantor 16,7, jasa profesional 9,4, komisi penjualan 5,6)</li>
+      <li><b class="k c7"></b>Beban lain-lain, neto <em>USD 11,9 juta</em> (terutama rugi selisih kurs USD 10,9 juta)</li>
+      <li><b class="k c5"></b>Laba usaha <em>USD 517,6 juta</em> (2024: USD 711,4 juta). Ditambah penghasilan keuangan 97,5 dan bagian laba ventura bersama 15,9, dikurangi biaya keuangan 18,5 dan pajak 122,6 (tarif efektif 20,0%, hasil hitung), laba tahun berjalan USD 489,8 juta. Diatribusikan ke pemilik entitas induk USD 447,7 juta (hasil hitung: 489,8 dikurangi kepentingan non-pengendali 42,2)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 dan 2024 (diaudit KAP Rintis, Jumadi, Rianto &amp; Rekan, PwC; opini wajar tanpa modifikasian yang tercantum di laporan auditor; laporan tertanggal 4 Maret 2026 pada surat pernyataan direksi), laba rugi lampiran 2/1, catatan 26 sampai 31 (hlm. 5/93 sampai 5/97). Pembulatan ke 0,1 juta. Jumlah beban dan laba usaha sama dengan pendapatan USD 1.873,5 juta.</p>
+  </section>
+
+  <section class="flow">
+    <h2>Operasional FY2025 <span>Paparan Publik FY25 (bukan bagian LK)</span></h2>
+    <ul class="legend">
+      <li>Produksi batu bara metalurgi 7,41 Mt (2024: 6,63 Mt); penjualan 6,28 Mt (2024: 5,62 Mt), naik 12%</li>
+      <li>Pemindahan lapisan penutup 26,33 juta bcm; nisbah kupas 3,55x</li>
+      <li>EBITDA USD 799 juta (margin 43%); belanja modal USD 797 juta (naik 45%, terutama smelter aluminium); panduan FY26 USD 400 sampai 420 juta</li>
+      <li>Utang berbunga USD 785 juta, kas USD 1.044 juta, kas bersih USD 259 juta</li>
+      <li>KAI memulai pengujian dan komisioning sebagian smelter pada 4Q25, ditargetkan kapasitas penuh pada 2026</li>
+    </ul>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Posisi kas bersih (kas USD 1.044,1 juta di LK, utang bank USD 745,0 juta). Volume penjualan naik 12% meski pendapatan turun. Operasi terintegrasi dari tambang sampai terminal.</div>
+    <div class="b"><h2>Risiko</h2>Harga batu bara (harga jual rata-rata turun 25% di FY25), konsentrasi pada dua pihak berelasi (64% pendapatan), eksekusi smelter dan belanja modal tinggi, kurs, regulasi royalti.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kapasitas terpasang smelter dan pembangkit belum ditemukan di halaman yang dibaca. Nama lengkap "AI" di catatan 27 tidak dijelaskan di halaman yang dibaca. Laporan 9M26 dan 1H26 sudah terbit (alamtri.com) tetapi tidak dibaca; pemberitaan menyebut angka 1H26 berbeda antar sumber. Tampilan ponsel dan mode gelap belum diperiksa.</div>
+  </div>
+  <p class="note">Bukan saran investasi. Pos "belum ditemukan": kontrak jangka panjang, kapasitas smelter dan pembangkit, jumlah pelanggan.</p>
+</div>

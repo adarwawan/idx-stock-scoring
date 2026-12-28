@@ -17,10 +17,10 @@ $(STAMP): requirements.txt
 	touch $(STAMP)
 
 fetch: $(STAMP) ## Fetch data, reusing caches that are still fresh
-	$(PY) -W ignore fetch_data.py $(ARGS)
+	$(PY) -W ignore -m idx.fetch_data $(ARGS)
 
 refresh: $(STAMP) ## Fetch data, ignoring all caches (~90s)
-	$(PY) -W ignore fetch_data.py --refresh $(ARGS)
+	$(PY) -W ignore -m idx.fetch_data --refresh $(ARGS)
 
 coverage: ## Show per-field data coverage from the last fetch
 	@test -f data/coverage_latest.csv || { echo "No data yet. Run: make fetch"; exit 1; }

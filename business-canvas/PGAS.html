@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Canvas PGAS</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;margin:0;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#2f8f9d}.s3{background:#6b7a88}.s4{background:#8a6d3b}.s5{background:#5f7380}.s6{background:#9a8f5c}.s7{background:#b5a0a0}.s8{background:#7d8b97}.s9{background:#a85a00}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}.c8{background:#6f5a8a}.c9{background:#3f6d8f}.c10{background:#8f4f5f}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas PGAS</h1>
+  <p class="sub"><b>PT Perusahaan Gas Negara Tbk (IDX: PGAS)</b>, subholding gas Pertamina: niaga, transmisi, dan distribusi gas bumi, plus hulu migas, LNG, dan telekomunikasi serat optik. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi (auditor KAP Purwanto, Susanti dan Surja, EY), dalam USD. Volume, pelanggan, dan panjang pipa dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pertamina: pemegang saham 56,97% (per 31 Des 2024), sekaligus pemasok gas (pembelian neto USD 828,8 juta, 25,29% dari pendapatan)</li>
+      <li>PT Medco Energi Internasional Tbk: pemasok gas (pembelian neto USD 684,1 juta, 17,26%)</li>
+      <li>PLN dan entitas anaknya: pelanggan terbesar (USD 671,8 juta, 16,90% dari pendapatan)</li>
+      <li>SKK Migas dan Ditjen Migas (regulator dan pemasok)</li>
+      <li>Pemberi pinjaman: Club Deal, SMBC, BRI; pinjaman penerusan Pemerintah (JBIC, IBRD)</li>
+      <li>CNTIC (pembeli LNG Trading)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Membeli dan menjual gas bumi</li><li>Transmisi dan distribusi gas lewat pipa</li><li>Regasifikasi dan niaga LNG</li>
+      <li>Operasi hulu minyak dan gas (kerja sama operasi)</li><li>Konstruksi dan pemeliharaan jaringan gas</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Jaringan pipa transmisi dan distribusi, lebih dari 33.500 km (pemberitaan); mengelola lebih dari 95% infrastruktur gas bumi nasional</li>
+      <li>Aset tetap neto USD 2.470,0 juta, properti minyak dan gas neto USD 564,1 juta</li>
+      <li>Fasilitas LNG dan regasifikasi</li><li>Jaringan serat optik (PGASKOM)</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pasokan gas bumi lewat pipa untuk industri, komersial, rumah tangga, dan pembangkit</li>
+      <li>Alternatif bahan bakar lebih bersih, volume niaga 836 BBTUD pada 2025 (pemberitaan)</li>
+      <li>Layanan satu paket: pasokan, transportasi, regasifikasi, LNG</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak jual beli gas dan transportasi</li><li>Hubungan langsung dengan pelanggan industri</li><li>Sambungan jaringan gas rumah tangga (jargas)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung B2B</li><li>Jaringan pipa milik sendiri</li><li>LNG dan gas alam terkompresi (CNG) untuk pelanggan di luar jangkauan pipa</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Industri dan komersial: USD 2.718,3 juta, 98% dari penjualan gas (hasil hitung)</li>
+      <li>PLN dan entitas anaknya: 16,90% dari pendapatan</li>
+      <li>Rumah tangga: USD 50,5 juta; SPBG: USD 4,2 juta</li>
+      <li>Pelanggan gas bumi lebih dari 830.300 (pemberitaan)</li>
+      <li>Pembeli LNG (CNTIC), pelanggan telekomunikasi</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Pembelian gas bumi (terbesar, USD 2.115,5 juta)</li><li>Beban niaga dan infrastruktur (penyusutan, pemeliharaan, gaji)</li>
+      <li>Hulu migas: penyusutan, deplesi, biaya produksi</li><li>Pembelian LNG untuk LNG Trading</li><li>Beban umum dan administrasi, bunga utang</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 USD 3.975,9 juta (2024: USD 3.788,6 juta, naik 4,9%, hasil hitung)</li>
+      <li>Laba tahun berjalan USD 346,6 juta (2024: USD 439,6 juta); bagian pemilik entitas induk USD 215,4 juta (2024: USD 339,4 juta)</li>
+      <li>Niaga gas bumi, transmisi gas, regasifikasi, hulu migas, LNG Trading, transportasi minyak, konstruksi, telekomunikasi</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per jenis <span>USD 3.975,9 juta, catatan 27</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: niaga gas 69,7 persen, hulu migas 6,8, transmisi gas 6,3, LNG Trading 4,8, regasifikasi 4,7, transportasi minyak 4,4, konstruksi 2,0, lainnya 1,3">
+      <i class="s1" style="width:69.74%">69,7%</i><i class="s2" style="width:6.78%">6,8%</i><i class="s3" style="width:6.28%">6,3%</i><i class="s4" style="width:4.77%">4,8%</i><i class="s5" style="width:4.70%">4,7%</i><i class="s6" style="width:4.37%">4,4%</i><i class="s7" style="width:2.03%"></i><i class="s8" style="width:0.63%"></i><i class="s9" style="width:0.70%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Niaga gas bumi <em>USD 2.773,0 juta</em> (2024: USD 2.519,8 juta, naik 10,1%)</li>
+      <li><b class="k s2"></b>Penjualan minyak dan gas bumi (hulu) <em>USD 269,6 juta</em> (2024: USD 354,5 juta)</li>
+      <li><b class="k s3"></b>Transmisi gas <em>USD 249,8 juta</em> (2024: USD 250,7 juta)</li>
+      <li><b class="k s4"></b>LNG Trading <em>USD 189,5 juta</em> (2024: USD 221,5 juta)</li>
+      <li><b class="k s5"></b>Jasa regasifikasi <em>USD 186,9 juta</em> (2024: USD 172,4 juta)</li>
+      <li><b class="k s6"></b>Transportasi minyak <em>USD 173,7 juta</em> (2024: USD 154,2 juta)</li>
+      <li><b class="k s7"></b>Jasa konstruksi dan pemeliharaan <em>USD 80,5 juta</em></li>
+      <li><b class="k s8"></b>Pemrosesan gas <em>USD 25,0 juta</em></li>
+      <li><b class="k s9"></b>Jaringan telekomunikasi <em>USD 28,0 juta</em></li>
+    </ul>
+    <p class="note">Tiap jenis adalah penjumlahan pihak berelasi dan pihak ketiga dari catatan 27 (hasil hitung); total sama dengan USD 3.975,9 juta.</p>
+
+    <h2>Revenue stream FY2025 per pihak <span>catatan 27</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: pihak ketiga 66 persen, pihak berelasi 34 persen">
+      <i class="s1" style="width:66.05%">66%</i><i class="s3" style="width:33.95%">34%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak ketiga <em>USD 2.626,1 juta</em> (2024: USD 2.412,5 juta)</li>
+      <li><b class="k s3"></b>Pihak berelasi <em>USD 1.349,8 juta</em> (2024: USD 1.376,1 juta). Termasuk PLN dan entitas anaknya USD 671,8 juta (16,90%; 2024: USD 697,1 juta, 18,40%)</li>
+    </ul>
+
+    <h2>Penjualan gas bumi per pelanggan <span>catatan 27, total USD 2.773,0 juta</span></h2>
+    <div class="bar" role="img" aria-label="Niaga gas: industri dan komersial 98 persen, rumah tangga 1,8, SPBG 0,2">
+      <i class="s1" style="width:98.02%">98%</i><i class="s3" style="width:1.82%"></i><i class="s4" style="width:0.15%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Industri dan komersial <em>USD 2.718,3 juta</em> (2024: USD 2.476,9 juta)</li>
+      <li><b class="k s3"></b>Rumah tangga <em>USD 50,5 juta</em> (2024: USD 38,7 juta)</li>
+      <li><b class="k s4"></b>SPBG <em>USD 4,2 juta</em> (2024: USD 4,2 juta)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: pembelian gas 53,2 persen, beban niaga dan infrastruktur 14,9, hulu 6,1, LNG Trading 4,5, umum dan administrasi 4,2, lainnya 4,0, laba operasi 13,1 persen">
+      <i class="c1" style="width:53.21%">53%</i><i class="c2" style="width:14.90%">15%</i><i class="c3" style="width:6.13%">6%</i><i class="c4" style="width:4.49%">4%</i><i class="c6" style="width:4.22%">4%</i><i class="c7" style="width:1.64%"></i><i class="c8" style="width:1.45%"></i><i class="c9" style="width:0.63%"></i><i class="c10" style="width:0.27%"></i><i class="c5" style="width:13.07%">13%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pembelian gas bumi <em>USD 2.115,5 juta</em> (2024: USD 1.819,6 juta, naik 16,3%). Pihak ketiga USD 1.279,5 juta, pihak berelasi USD 836,0 juta</li>
+      <li><b class="k c2"></b>Beban niaga dan infrastruktur <em>USD 592,2 juta</em> (2024: USD 563,5 juta). Terbesar: penyusutan USD 172,2 juta, pemeliharaan USD 127,4 juta, gaji USD 99,4 juta</li>
+      <li><b class="k c3"></b>Hulu minyak dan gas bumi <em>USD 243,7 juta</em> (2024: USD 305,7 juta)</li>
+      <li><b class="k c4"></b>LNG Trading <em>USD 178,3 juta</em> (2024: USD 208,7 juta)</li>
+      <li><b class="k c6"></b>Beban umum dan administrasi <em>USD 167,9 juta</em> (2024: USD 201,2 juta)</li>
+      <li><b class="k c7"></b>LNG (penyusutan dan beban terkait) <em>USD 65,3 juta</em></li>
+      <li><b class="k c8"></b>Sewa dan jasa lainnya <em>USD 57,7 juta</em> (2024: USD 43,3 juta)</li>
+      <li><b class="k c9"></b>Pemrosesan gas <em>USD 24,9 juta</em></li>
+      <li><b class="k c10"></b>Beban lain-lain neto <em>USD 10,8 juta</em> (beban USD 38,6 juta dikurangi pendapatan USD 27,8 juta; hasil hitung)</li>
+      <li><b class="k c5"></b>Laba operasi <em>USD 519,6 juta</em> (2024: USD 522,7 juta; laba bruto USD 698,3 juta). Di bawahnya: bagian laba ventura bersama USD 76,4 juta, pendapatan keuangan USD 63,9 juta, penurunan nilai properti minyak dan gas USD 99,5 juta, beban keuangan USD 65,0 juta, rugi selisih kurs USD 7,2 juta, pajak USD 141,6 juta, laba tahun berjalan USD 346,6 juta</li>
+    </ul>
+    <p class="note">Total beban pokok pendapatan USD 3.277,6 juta (82,4% dari pendapatan). Beban pokok + beban umum dan administrasi + beban lain-lain neto + laba operasi = pendapatan (diverifikasi, hasil hitung). Penurunan nilai properti minyak dan gas USD 99,5 juta (2024: USD 9,1 juta) adalah penyebab utama laba bersih turun lebih dalam dari laba operasi; sumber ini hanya mencantumkan angkanya di laba rugi, penjelasan asumsi cadangan dari pemberitaan.</p>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Perusahaan Gas Negara Tbk dan entitas anaknya, 31 Desember 2025, laporan auditor independen KAP Purwanto, Susanti dan Surja (EY) tertanggal 4 Maret 2026 (halaman opini tidak dibaca, jenis opini tidak disebut). Laba rugi hlm. 2/1 sampai 2/2; catatan 27 (hlm. 5/154), catatan 28 (5/155 sampai 5/156), catatan 29 sampai 31 (5/156 sampai 5/158). Salinan PDF: indopremier.com/xdir/news/LAPORAN KEUANGAN/2025/q4/PGAS_Q4_2025.pdf.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Menguasai jaringan pipa gas bumi nasional (lebih dari 95% infrastruktur, pemberitaan) dan pendapatan terbesar dari niaga gas (69,7%). Laba operasi USD 519,6 juta tetap stabil dengan pendapatan naik 4,9%.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada pemasok: Pertamina 25,29% dan Medco 17,26% dari pendapatan. PLN 16,90% dari pendapatan. Margin kotor turun (laba bruto USD 698,3 juta dari USD 757,4 juta) karena biaya pembelian gas naik lebih cepat. Penurunan nilai properti migas USD 99,5 juta. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Laba bersih FY2025: USD 346,6 juta (total laba tahun berjalan) vs USD 215,4 juta (pemilik entitas induk); berita memakai angka berbeda. Pelanggan: lebih dari 830.300 (akhir 2025) vs lebih dari 825 ribu (Juni 2026). Panjang pipa lebih dari 33.500 km vs "35 ribu km" di judul berita. Data kuartal III 2026 (laba USD 292,95 juta, pendapatan USD 3,01 miliar) hanya dari berita Bisnis.com, belum dari LK resmi; belum dicek. Kapasitas regasifikasi dan FSRU: belum ditemukan.</div>
+  </div>
+  <p class="note">Bukan saran investasi. Angka berlabel "hasil hitung" dihitung dari LK resmi; pelanggan, volume, dan panjang pipa dari pemberitaan (Bisnis.com, Kontan, Republika, CNBC Indonesia, Investortrust).</p>
+</div>
+</body>
+</html>

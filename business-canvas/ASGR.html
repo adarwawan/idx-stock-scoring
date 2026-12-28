@@ -1,0 +1,109 @@
+<title>Business Canvas ASGR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas ASGR</h1>
+  <p class="sub"><b>PT Astra Graphia Tbk (IDX: ASGR)</b>, anak usaha Astra International: solusi dokumen (perangkat FUJIFILM) dan solusi teknologi informasi lewat AGIT. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025. Satuan LK: Rp juta, ditampilkan dalam Rp miliar.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>FUJIFILM Business Innovation Asia Pacific: pemasok utama, pembelian Rp395,6 miliar (13,2% pendapatan)</li><li>PT Astra International Tbk: pengendali langsung</li><li>Mitra teknologi AGIT, antara lain HPE dan Equinix untuk private cloud (pemberitaan)</li><li>Penyedia jasa alih daya</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Menjual, menyewakan, dan merawat perangkat dokumen</li><li>Implementasi dan pengelolaan sistem TI</li><li>Mengerjakan proyek TI</li><li>Percetakan digital dan perdagangan lewat AXI</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>92 titik layanan di 31 kantor cabang dan lokasi lain di Indonesia</li><li>Status distributor utama FUJIFILM Business Innovation di Indonesia</li><li>Anak usaha AGIT (TI) dan AXI (perdagangan, percetakan)</li><li>Kas Rp1.848,8 miliar, 59% dari total aset</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Satu penyedia untuk perangkat, dokumen digital, dan TI</li><li>Layanan purnajual dengan target henti maksimal 3 jam (situs perusahaan)</li><li>Jangkauan layanan nasional</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Kontrak sewa dan jasa berjalan: 74,8% pendapatan diakui sepanjang waktu</li><li>Kontrak belum selesai Rp623,7 miliar, diakui dalam 1 sampai 2 tahun</li><li>Hubungan dalam grup Astra</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Tenaga penjualan dan kantor cabang</li><li>AGIT untuk pelanggan TI</li><li>AXI untuk perdagangan perlengkapan</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Perusahaan kecil sampai korporasi besar</li><li>Pihak berelasi (grup Astra): 43,7% pendapatan</li><li>Pihak ketiga: 56,3%</li><li>Tidak ada satu pelanggan di atas 10% pendapatan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Beban pokok pendapatan Rp2.266,2 miliar (75,8%)</li><li>Pemakaian persediaan Rp1.398,6 miliar, naik 10,1%</li><li>Jasa alih daya dan karyawan</li><li>Beban umum dan administrasi Rp299,6 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Pendapatan bersih Rp2.990,8 miliar (naik 6,3%)</li><li>Jasa dan sewa 55,7%, penjualan barang 25,2%, proyek 19,1%</li><li>Laba tahun berjalan Rp270,6 miliar (naik 32,2%)</li><li>Penghasilan keuangan Rp70,7 miliar</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp2.990,8 miliar (catatan 15)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025: Jasa dan sewa 55,7 persen, Penjualan barang 25,2 persen, Pendapatan proyek 19,1 persen"><i class="s1" style="width:55.75%">56%</i><i class="s2" style="width:25.18%">25%</i><i class="s3" style="width:19.07%">19%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Jasa dan sewa <em>Rp1.667,3 miliar</em>, 55,7% (2024: Rp1.635,7 miliar)</li>
+      <li><b class="k s2"></b>Penjualan barang <em>Rp753,1 miliar</em>, 25,2% (2024: Rp779,6 miliar)</li>
+      <li><b class="k s3"></b>Pendapatan proyek <em>Rp570,4 miliar</em>, 19,1% (2024: Rp399,0 miliar). Naik 43,0%, pendorong utama pertumbuhan</li>
+    </ul>
+    <h2>Pendapatan menurut pihak <span>catatan 15</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan menurut pihak: Pihak ketiga 56,3 persen, Pihak berelasi 43,7 persen"><i class="s1" style="width:56.27%">56%</i><i class="s2" style="width:43.73%">44%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak ketiga <em>Rp1.682,8 miliar</em>, 56,3% (2024: Rp1.707,5 miliar)</li>
+      <li><b class="k s2"></b>Pihak berelasi <em>Rp1.308,0 miliar</em>, 43,7% (2024: Rp1.106,8 miliar). Naik 18,2%</li>
+    </ul>
+    <h2>Pendapatan per segmen <span>sebelum eliminasi Rp57,1 miliar, informasi segmen</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per segmen: Solusi teknologi informasi 54,2 persen, Solusi dokumen 45,8 persen"><i class="s1" style="width:54.25%">54%</i><i class="s2" style="width:45.75%">46%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Solusi teknologi informasi <em>Rp1.653,4 miliar</em>, 54,2% (2024: Rp1.437,9 miliar). Laba bruto Rp154,5 miliar, margin 9,3%</li>
+      <li><b class="k s2"></b>Solusi dokumen <em>Rp1.394,5 miliar</em>, 45,8% (2024: Rp1.439,0 miliar). Laba bruto Rp570,1 miliar, margin 40,9%</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan, catatan 16</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Pemakaian persediaan 46,8 persen, Jasa alih daya 15,9 persen, Karyawan (beban pokok) 6,3 persen, Penyusutan (beban pokok) 5,6 persen, Beban pokok lainnya, neto 1,3 persen, Beban penjualan 4,7 persen, Beban umum dan administrasi 10,0 persen, Laba usaha 9,5 persen"><i class="c1" style="width:46.76%">47%</i><i class="c2" style="width:15.91%">16%</i><i class="c3" style="width:6.25%">6%</i><i class="c4" style="width:5.59%">6%</i><i class="c6" style="width:1.25%"></i><i class="c7" style="width:4.70%">5%</i><i class="c8" style="width:10.02%">10%</i><i class="c5" style="width:9.51%">10%</i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pemakaian persediaan <em>Rp1.398,6 miliar</em>, 46,8% (2024: Rp1.269,9 miliar)</li>
+      <li><b class="k c2"></b>Jasa alih daya <em>Rp476,0 miliar</em>, 15,9% (2024: Rp458,2 miliar)</li>
+      <li><b class="k c3"></b>Karyawan (beban pokok) <em>Rp186,9 miliar</em>, 6,3% (2024: Rp178,3 miliar)</li>
+      <li><b class="k c4"></b>Penyusutan (beban pokok) <em>Rp167,3 miliar</em>, 5,6% (2024: Rp167,5 miliar)</li>
+      <li><b class="k c6"></b>Beban pokok lainnya, neto <em>Rp37,4 miliar</em>, 1,3% (2024: Rp91,2 miliar). Termasuk pemulihan kerugian proyek dan persediaan</li>
+      <li><b class="k c7"></b>Beban penjualan <em>Rp140,5 miliar</em>, 4,7% (2024: Rp141,5 miliar)</li>
+      <li><b class="k c8"></b>Beban umum dan administrasi <em>Rp299,6 miliar</em>, 10,0% (2024: Rp303,6 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp284,4 miliar</em>, 9,5% (2024: Rp204,1 miliar). Hasil hitung: LK tidak menyajikan baris laba usaha</li>
+      <li>Setelah itu: penghasilan keuangan 70,7, biaya keuangan 4,8, rugi kurs 3,8, beban lain 5,0, pajak 71,1. Laba tahun berjalan Rp270,6 miliar (2024: Rp204,7 miliar)</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025 dan 2024 (situs perusahaan): laba rugi hlm. 2/1, catatan 15 sampai 17 (hlm. 5/43 sampai 5/46). Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>LK catatan 1 dan siaran pers 24 Februari 2026</span></h2><ul class="legend"><li>92 titik layanan, 31 kantor cabang</li><li>Belanja modal Rp18,3 miliar, penyusutan Rp190,6 miliar</li><li>Perusahaan menyebut segmen TI beralih menjadi layanan profesional TI</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Kas Rp1.848,8 miliar dibanding total liabilitas Rp1.026,7 miliar. Pendapatan proyek naik 43,0% dan laba tahun berjalan naik 32,2%.</div>
+    <div class="b"><h2>Risiko</h2>Solusi dokumen, segmen dengan margin tertinggi, turun 3,1%. Bergantung pada satu prinsipal (FUJIFILM). 43,7% pendapatan berasal dari grup sendiri. Barang impor membuat biaya peka terhadap kurs.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kenaikan laba terbantu pos tidak rutin: beban persediaan berbalik dari provisi Rp27,2 miliar menjadi pemulihan Rp12,6 miliar, dan pemulihan kerugian proyek naik ke Rp21,5 miliar. Jenis opini auditor tidak dibaca.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

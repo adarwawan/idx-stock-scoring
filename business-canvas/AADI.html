@@ -1,0 +1,104 @@
+<title>Business Canvas AADI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas AADI</h1>
+  <p class="sub"><b>PT Adaro Andalan Indonesia Tbk (IDX: AADI)</b>, bisnis batu bara termal dan logistik hasil pemisahan dari grup Adaro (kini AlamTri, ADRO). Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025. Satuan LK: ribu USD, ditampilkan dalam USD juta.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>PT Saptaindra Sejati (SIS), pihak berelasi: kontraktor, transaksi USD 860,2 juta (17,5% pendapatan)</li><li>Pemegang saham utama: ASI 41,10%, AlamTri 15,37%, Garibaldi Thohir 5,83%</li><li>Ventura bersama Kestrel, Australia (47,99%), batu bara kokas</li><li>Pemerintah: royalti dan PNBP</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Menambang dan menjual batu bara termal</li><li>Membeli dan memperdagangkan batu bara pihak lain</li><li>Pengangkutan tongkang, terminal, dan pengerukan alur</li><li>Membangun pembangkit listrik (segmen ketenagalistrikan, belum berpendapatan)</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>Tambang Adaro Indonesia (88,47%) dan anak tambang lain</li><li>Izin operasi Adaro Indonesia sampai 1 Oktober 2032, dapat diperpanjang</li><li>Armada tongkang Maritim Barito dan terminal IBT</li><li>Kas USD 925,4 juta; aset tetap USD 1.303,5 juta</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Pasokan batu bara termal skala besar, 71,9 juta ton pada 2025</li><li>Rantai pasok sendiri dari tambang sampai terminal</li><li>Komitmen pengiriman jangka panjang</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Komitmen pengiriman 72 juta ton untuk 2025 sampai 2032 (ringkasan Quartr atas LK)</li><li>Satu pelanggan di atas 10%: TNB Fuel Services, Malaysia</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Ekspor langsung ke pembeli</li><li>Penjualan domestik langsung</li><li>Tongkang sungai dan terminal milik grup</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Pembangkit listrik di Asia; manajemen menyebut China dan India sebagai pasar utama (pemberitaan)</li><li>TNB Fuel Services: 19,2% pendapatan</li><li>Domestik: 18,6% pendapatan dari batu bara</li><li>Pihak luar dan afiliasi pengguna jasa logistik</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Beban pokok pendapatan USD 3.648,6 juta (74,3%)</li><li>Biaya penambangan USD 1.575,8 juta</li><li>Royalti USD 696,7 juta, turun 31,7%</li><li>Beban usaha USD 247,1 juta</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Pendapatan usaha USD 4.910,3 juta (turun 7,7%)</li><li>Batu bara 95,3%, logistik 3,9%</li><li>Laba tahun berjalan USD 849,2 juta; bagian pemilik induk USD 760,2 juta (turun 37,2%)</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>USD 4.910,3 juta (catatan 27)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025: Batu bara, ekspor 76,8 persen, Batu bara, domestik 18,6 persen, Logistik 3,9 persen, Lain-lain 0,7 persen"><i class="s1" style="width:76.78%">77%</i><i class="s2" style="width:18.57%">19%</i><i class="s3" style="width:3.94%"></i><i class="s4" style="width:0.71%"></i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Batu bara, ekspor <em>USD 3.770,2 juta</em>, 76,8% (2024: USD 4.195,6 juta). Turun 10,1%</li>
+      <li><b class="k s2"></b>Batu bara, domestik <em>USD 911,6 juta</em>, 18,6% (2024: USD 913,0 juta)</li>
+      <li><b class="k s3"></b>Logistik <em>USD 193,4 juta</em>, 3,9% (2024: USD 183,7 juta)</li>
+      <li><b class="k s4"></b>Lain-lain <em>USD 35,0 juta</em>, 0,7% (2024: USD 27,3 juta)</li>
+    </ul>
+    <h2>Pendapatan menurut pelanggan <span>di atas 10%, catatan 27</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan menurut pelanggan: TNB Fuel Services Sdn. Bhd., Malaysia 19,2 persen, Pelanggan lain 80,8 persen"><i class="s1" style="width:19.19%">19%</i><i class="s2" style="width:80.81%">81%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>TNB Fuel Services Sdn. Bhd., Malaysia <em>USD 942,4 juta</em>, 19,2% (2024: USD 973,0 juta)</li>
+      <li><b class="k s2"></b>Pelanggan lain <em>USD 3.967,8 juta</em>, 80,8% (2024: USD 4.346,6 juta)</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan, catatan 28 sampai 30</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Penambangan 32,1 persen, Royalti kepada Pemerintah 14,2 persen, Pembelian batu bara 9,7 persen, Pengangkutan dan bongkar muat 9,2 persen, Pemrosesan batu bara 4,0 persen, Beban pokok lainnya 5,0 persen, Beban usaha 5,0 persen, Laba usaha sebelum pendapatan lain-lain 20,7 persen"><i class="c1" style="width:32.09%">32%</i><i class="c2" style="width:14.19%">14%</i><i class="c3" style="width:9.73%">10%</i><i class="c4" style="width:9.24%">9%</i><i class="c6" style="width:4.03%">4%</i><i class="c7" style="width:5.02%">5%</i><i class="c8" style="width:5.03%">5%</i><i class="c5" style="width:20.66%">21%</i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Penambangan <em>USD 1.575,8 juta</em>, 32,1% (2024: USD 1.539,3 juta)</li>
+      <li><b class="k c2"></b>Royalti kepada Pemerintah <em>USD 696,7 juta</em>, 14,2% (2024: USD 1.020,2 juta)</li>
+      <li><b class="k c3"></b>Pembelian batu bara <em>USD 477,5 juta</em>, 9,7% (2024: USD 452,3 juta)</li>
+      <li><b class="k c4"></b>Pengangkutan dan bongkar muat <em>USD 453,9 juta</em>, 9,2% (2024: USD 412,1 juta)</li>
+      <li><b class="k c6"></b>Pemrosesan batu bara <em>USD 198,0 juta</em>, 4,0% (2024: USD 207,2 juta)</li>
+      <li><b class="k c7"></b>Beban pokok lainnya <em>USD 246,7 juta</em>, 5,0% (2024: USD 222,5 juta). Termasuk logistik, amortisasi, penyusutan, dan perubahan persediaan</li>
+      <li><b class="k c8"></b>Beban usaha <em>USD 247,1 juta</em>, 5,0% (2024: USD 315,5 juta)</li>
+      <li><b class="k c5"></b>Laba usaha sebelum pendapatan lain-lain <em>USD 1.014,6 juta</em>, 20,7% (2024: USD 1.150,4 juta). Ditambah pendapatan lain-lain neto USD 28,1 juta, laba usaha resmi USD 1.042,7 juta (2024: USD 1.481,2 juta)</li>
+      <li>Setelah laba usaha: penghasilan keuangan 54,1, biaya keuangan 58,6, bagian laba asosiasi 17,2, pajak 206,2. Laba tahun berjalan USD 849,2 juta (2024: USD 1.326,7 juta)</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025 dan 2024: laba rugi, catatan 27 sampai 30 (lampiran 5/95 sampai 5/97). Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>Maybank Sekuritas via Kontan, 15 Maret 2026, bukan LK</span></h2><ul class="legend"><li>Produksi 68,7 juta ton; penjualan 71,9 juta ton</li><li>Harga jual rata-rata USD 65,1 per ton</li><li>Penjualan kuartal IV 19,3 juta ton (kuartal III: 18,7)</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Penurunan royalti USD 323,5 juta menutup hampir 80% dari penurunan pendapatan USD 409,3 juta. Utang bank USD 378,8 juta, jauh di bawah kas USD 925,4 juta.</div>
+    <div class="b"><h2>Risiko</h2>Harga batu bara dan aturan pemerintah: royalti, kewajiban menyimpan devisa hasil ekspor 100% selama 12 bulan, dan RKAB tahunan. Beban penambangan naik 2,4% saat pendapatan turun.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Laba 2024 memuat keuntungan pelepasan asosiasi USD 322,9 juta. Tanpa pos itu, penurunan laba 2025 jauh lebih kecil. Penyebab turunnya royalti tidak ditelusuri. LK 9M26 belum dipakai.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

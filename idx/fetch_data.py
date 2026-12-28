@@ -6,12 +6,13 @@ Pipeline
      names that could pass the screen.
   3. Yahoo Finance (concurrent, cached): .info, annual statements and dividends,
      reduced to a flat set of fundamentals (the old columns plus derived ones).
+     Companies that report in USD get an exchange rate and a rebuilt EV/EBITDA.
   4. Write data/idx_metrics_<date>.csv, data/latest.csv and a coverage report.
 
 Usage
-  .venv/bin/python fetch_data.py                  # use caches where fresh
-  .venv/bin/python fetch_data.py --refresh        # ignore caches
-  .venv/bin/python fetch_data.py --min-mcap 1e12 --workers 4
+  .venv/bin/python -m idx.fetch_data                  # use caches where fresh
+  .venv/bin/python -m idx.fetch_data --refresh        # ignore caches
+  .venv/bin/python -m idx.fetch_data --min-mcap 1e12 --workers 4
 """
 import argparse
 import json
@@ -29,7 +30,7 @@ import requests
 import yfinance as yf
 
 PASARDANA_URL = 'https://pasardana.id/api/StockSearchResult/GetAll'
-DATA_DIR = Path(__file__).parent / 'data'
+DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
 CACHE_DIR = DATA_DIR / 'cache'
 YF_CACHE_DIR = CACHE_DIR / 'yf'
 
@@ -120,6 +121,20 @@ def _last(series):
     return float(series.iloc[-1]) if len(series) else None
 
 
+def _typical_dividend(divs, today, years=3):
+    """Median dividend per share over the last `years` 12-month windows, so a one-off does not count.
+
+    Years without a payment count as 0, except those before the first dividend ever
+    paid (a recent listing is not penalised for years it could not pay in).
+    """
+    if divs.empty:
+        return 0.0
+    ends = [today - pd.DateOffset(years=k) for k in range(years + 1)]
+    totals = [float(divs[(divs.index > start) & (divs.index <= end)].sum())
+              for end, start in zip(ends, ends[1:]) if end >= divs.index.min()]
+    return float(np.median(totals)) if totals else 0.0
+
+
 def _fetch_one_raw(ticker):
     tk = yf.Ticker(ticker)
     info = tk.info or {}
@@ -149,6 +164,7 @@ def derive_metrics(ticker, raw):
     total_debt = _row(bs, 'Total Debt')
     total_liab = _row(bs, 'Total Liabilities Net Minority Interest')
     total_assets = _row(bs, 'Total Assets')
+    minority = _row(bs, 'Minority Interest')
     ocf = _row(cf, 'Operating Cash Flow', 'Cash Flow From Continuing Operating Activities',
                'Cash Flowsfromusedin Operating Activities Direct')
     fcf = _row(cf, 'Free Cash Flow')
@@ -158,11 +174,12 @@ def derive_metrics(ticker, raw):
     cash_div = _row(cf, 'Cash Dividends Paid', 'Common Stock Dividend Paid').abs()
 
     # Dividends over the last 12 months and how many of the last 5 years paid one.
-    ttm_div, div_years = 0.0, 0  # no dividend history means a non-payer, not missing data
+    ttm_div, typical_div, div_years = 0.0, 0.0, 0  # no dividend history means a non-payer, not missing data
     if divs is not None and len(divs):
         idx = divs.index.tz_localize(None) if divs.index.tz is not None else divs.index
         s = pd.Series(divs.values, index=idx)
         ttm_div = float(s[s.index > pd.Timestamp.today() - pd.DateOffset(years=1)].sum())
+        typical_div = _typical_dividend(s, pd.Timestamp.today())
         div_years = int(len({d.year for d in s.index if d.year >= date.today().year - 5}))
 
     ni, rev = _last(net_income), _last(revenue)
@@ -184,6 +201,11 @@ def derive_metrics(ticker, raw):
         'Operating Margin': info.get('operatingMargins'),
         'Net Margin': info.get('profitMargins'),
         'EV/EBITDA': info.get('enterpriseToEbitda'),
+        # In 'Financial Currency'; convert_currency() rebuilds EV/EBITDA from these.
+        'EBITDA': info.get('ebitda'),
+        'Total Debt': info.get('totalDebt'),
+        'Total Cash': info.get('totalCash'),
+        'Minority Interest': _last(minority),
         'Beta': info.get('beta'),
         'Payout Ratio': info.get('payoutRatio'),
         'Current Ratio': info.get('currentRatio'),
@@ -208,6 +230,7 @@ def derive_metrics(ticker, raw):
             (_last(total_debt) or 0) - (info.get('totalCash') or 0), info.get('ebitda')),
         'Dividend TTM': ttm_div,
         'Dividend Yield Calc': None if not price or ttm_div is None else ttm_div / price * 100,
+        'Dividend Typical 3Y': typical_div,
         'Dividend Years 5Y': div_years,
         'Payout Ratio Calc': _div(_last(cash_div), ni) if ni and ni > 0 else None,
         'Statements Latest FY': str(max(net_income.index).date()) if len(net_income) else None,
@@ -223,7 +246,9 @@ def fetch_ticker(ticker, ttl_days, refresh, retries=5):
     cached = json.loads(path.read_text()) if path.exists() else None
     if cached and not refresh:
         age = (datetime.now() - datetime.fromisoformat(cached['fetched_at'])).days
-        if age < ttl_days:
+        # Rows cached before these fields were stored cannot be scored properly: refetch them.
+        if age < ttl_days and (
+                cached['row'] is None or {'EBITDA', 'Dividend Typical 3Y'} <= cached['row'].keys()):
             return cached['row'], 'cache'
 
     last_err = None
@@ -261,6 +286,45 @@ def fetch_yahoo(tickers, workers, ttl_days, refresh):
     return pd.DataFrame(rows), pd.Series(status, name='status')
 
 
+# ---------------------------------------------------------------- Currency --
+
+def fetch_fx_to_idr(currency, retries=4):
+    """Latest IDR per unit of `currency`. Raises if Yahoo has no rate: a guess would corrupt scores."""
+    if currency == 'IDR':
+        return 1.0
+    last_err = 'no data returned'
+    for attempt in range(retries):
+        _wait_cooldown()
+        try:
+            close = yf.Ticker(f'{currency}IDR=X').history(period='5d')['Close'].dropna()
+            if len(close) and close.iloc[-1] > 0:
+                return float(close.iloc[-1])
+        except Exception as exc:  # network, rate limit
+            last_err = exc
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f'No {currency}/IDR exchange rate from Yahoo ({last_err}). '
+                       'Rerun `make fetch`; tickers already cached are not refetched.')
+
+
+def convert_currency(df, rates):
+    """Add 'FX to IDR' and rebuild EV/EBITDA for companies that do not report in IDR.
+
+    Market cap is always IDR, but statements are in 'Financial Currency'. Yahoo's
+    enterpriseToEbitda divides one by the other, giving multiples around 50,000x for USD
+    reporters. Statement columns (FCF, Net Income TTM, ...) stay in the reporting currency.
+    """
+    out = df.copy()
+    out['FX to IDR'] = out['Financial Currency'].map(rates)
+    foreign = out['Financial Currency'].notna() & out['Financial Currency'].ne('IDR')
+    num = {c: pd.to_numeric(out[c], errors='coerce')
+           for c in ('Market Cap', 'EBITDA', 'Total Debt', 'Total Cash', 'Minority Interest')}
+    ev = (num['Market Cap'] / out['FX to IDR'] + num['Total Debt'].fillna(0)
+          + num['Minority Interest'].fillna(0) - num['Total Cash'].fillna(0))
+    rebuilt = ev / num['EBITDA'].where(num['EBITDA'] != 0)
+    out['EV/EBITDA'] = pd.to_numeric(out['EV/EBITDA'], errors='coerce').where(~foreign, rebuilt)
+    return out
+
+
 # ------------------------------------------------------------------ Output --
 
 def coverage_report(df, cols):
@@ -291,6 +355,10 @@ def main():
 
     yf_df, status = fetch_yahoo(shortlist['Ticker'].tolist(), args.workers, args.ttl_days, args.refresh)
     log.info('yahoo status: %s', status.str.split(':').str[0].value_counts().to_dict())
+
+    rates = {c: fetch_fx_to_idr(c) for c in yf_df['Financial Currency'].dropna().unique()}
+    log.info('exchange rates to IDR: %s', rates)
+    yf_df = convert_currency(yf_df, rates)
 
     # Left-join onto the shortlist so names Yahoo lacks stay visible (with NaNs).
     out = shortlist.merge(yf_df, on='Ticker', how='left')

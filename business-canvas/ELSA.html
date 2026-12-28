@@ -1,0 +1,124 @@
+<title>Business Canvas ELSA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas ELSA</h1>
+  <p class="sub"><b>PT Elnusa Tbk (IDX: ELSA)</b>, penyedia jasa hulu migas terintegrasi, distribusi dan logistik energi, serta jasa penunjang migas, dengan Pertamina Group sebagai pelanggan utama. Angka keuangan FY2025 (31 Desember 2025, Rp) dari laporan keuangan konsolidasian yang dipublikasikan di IDX, dikutip lewat pemberitaan karena PDF-nya tidak bisa diunduh. Rincian non-keuangan dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pertamina Group (pelanggan sekaligus mitra utama, 78% pendapatan)</li><li>Operator hulu migas lain</li><li>Pemasok produk BBM dan pelumas untuk distribusi</li><li>Pemberi pinjaman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Jasa hulu migas terintegrasi (seismik, pengeboran, sumur)</li><li>Distribusi dan logistik energi (via Elnusa Petrofin)</li><li>Jasa penunjang: pengolahan data, transportasi maritim</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Peralatan dan armada operasi (capex 2025 Rp565 miliar)</li><li>Kas akhir 2025 sekitar Rp2,7 triliun</li><li>Tenaga teknis dan rekam jejak di migas</li><li>Peringkat Pefindo AA+ (naik dari AA, Agustus 2025)</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Layanan hulu migas terintegrasi dalam satu grup</li>
+      <li>Distribusi dan logistik energi berskala nasional</li>
+      <li>Fokus menjadi operator biaya rendah (target efisiensi operasi hingga 25% menurut Bisnis.com)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak jangka menengah dan panjang</li><li>Order book Rp22 triliun masuk 2026</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Kontrak langsung dan tender B2B</li><li>Jaringan distribusi dan logistik energi</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pertamina Group: pihak berelasi Rp11,37 triliun (sekitar 78%)</li>
+      <li>Pihak ketiga: Rp3,12 triliun (sekitar 22%)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok pendapatan Rp13,05 triliun (sekitar 90% pendapatan)</li><li>Beban umum dan administrasi Rp596,29 miliar</li><li>Beban keuangan Rp96,88 miliar</li><li>Rincian beban pokok (bahan, SDM, penyusutan) belum ditemukan</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 Rp14,49 triliun (naik 8,25% dari Rp13,39 triliun)</li>
+      <li>Laba diatribusikan ke pemilik induk Rp718,40 miliar (naik 0,66% dari Rp713,66 miliar)</li>
+      <li>Kontrak baru 2025: hulu migas Rp3,5 T, penunjang Rp2,1 T, distribusi dan logistik Rp8 T</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream per segmen FY2025 <span>Rp14,49 triliun</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per segmen: distribusi dan logistik energi 60 persen, hulu migas terintegrasi 29, penunjang 12">
+      <i class="c1" style="width:59.9%">60%</i><i class="s1" style="width:28.6%">29%</i><i class="s3" style="width:11.5%">12%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Penjualan barang serta jasa distribusi dan logistik energi <em>Rp8,68 triliun</em></li>
+      <li><b class="k s1"></b>Jasa hulu migas terintegrasi <em>Rp4,14 triliun</em></li>
+      <li><b class="k s3"></b>Jasa penunjang migas <em>Rp1,67 triliun</em></li>
+    </ul>
+
+    <h2>Revenue stream per pelanggan FY2025 <span>Rp14,49 triliun</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: pihak berelasi 78 persen, pihak ketiga 22 persen">
+      <i class="s1" style="width:78.5%">78%</i><i class="s3" style="width:21.5%">22%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak berelasi (Pertamina Group) <em>Rp11,37 triliun</em></li>
+      <li><b class="k s3"></b>Pihak ketiga <em>Rp3,12 triliun</em></li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 90 persen, umum dan administrasi 4, beban keuangan 1, laba bersih 5 persen">
+      <i class="c1" style="width:90.06%">90%</i><i class="c2" style="width:4.11%">4%</i><i class="c3" style="width:0.67%"></i><i class="c4" style="width:0.2%"></i><i class="c5" style="width:4.96%">5%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok pendapatan <em>Rp13,05 triliun</em> (2024: Rp12,06 triliun, naik 8,14%)</li>
+      <li><b class="k c2"></b>Beban umum dan administrasi <em>Rp596,29 miliar</em> (2024: Rp515 miliar, naik 15,78%)</li>
+      <li><b class="k c3"></b>Beban keuangan <em>Rp96,88 miliar</em> (2024: Rp124,59 miliar, turun 22,23%)</li>
+      <li><b class="k c4"></b>Pajak, kepentingan nonpengendali, dan pos lain bersih <em>Rp28 miliar</em> (hasil hitung, sisa dari pendapatan dikurangi pos di atas dan laba bersih)</li>
+      <li><b class="k c5"></b>Laba bersih (induk) <em>Rp718,40 miliar</em>. Laba kotor Rp1,44 triliun, laba sebelum pajak Rp912,75 miliar. Laba usaha belum ditemukan</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Elnusa Tbk 31 Desember 2025 (dipublikasikan di IDX, 5 Maret 2026; status audit dan nomor halaman/catatan belum diperiksa karena PDF tidak terbaca). Angka dikutip dari Medcom, StockWatch, EmitenNews, dan Kontan. Pos beban lain-lain dan pajak tidak tersedia terpisah.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Order book Rp22 triliun masuk 2026 (hulu migas Rp11,9 T, penunjang Rp2,8 T, distribusi dan logistik Rp7,2 T). Beban keuangan turun 22%, peringkat Pefindo naik ke AA+.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada Pertamina Group (sekitar 78% pendapatan). Margin laba kotor tipis, sekitar 10%. Beban umum dan administrasi naik 15,78%, lebih cepat dari pendapatan.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Total aset 2025 tertulis Rp11,08 triliun (StockWatch) dan Rp10,96 triliun (hasil pencarian lain). Laba kotor Rp1,44 T versus Rp1,45 T di agregator. Laba sebelum pajak Rp912,75 miliar (StockWatch) versus Rp888,37 miliar yang disebut EmitenNews. Verifikasi ke PDF IDX.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

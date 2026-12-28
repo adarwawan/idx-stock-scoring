@@ -1,0 +1,103 @@
+<title>Business Canvas BSSR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas BSSR</h1>
+  <p class="sub"><b>PT Baramulti Suksessarana Tbk (IDX: BSSR)</b>, penambang batu bara termal di Kalimantan Timur dan, lewat PT Antang Gunung Meratus (AGM), Kalimantan Selatan. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025. Satuan LK: USD penuh, ditampilkan dalam USD juta.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>PT Wahana Sentosa Cemerlang: induk, 50,0%</li><li>Tata Power International: 26,0%, sekaligus pembeli dan agen pemasaran (komisi 3%)</li><li>GS Energy 9,74% dan GS Global Resources 5,0%</li><li>Kontraktor tambang, antara lain PT Bina Sarana Sukses (USD 37,7 juta)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Menambang batu bara di dua wilayah</li><li>Mengangkut dan memuat ke kapal</li><li>Memasarkan ekspor dan domestik</li><li>Eksplorasi untuk menambah cadangan</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>Cadangan 32,3 juta ton per 31 Desember 2025</li><li>Tambang sendiri di Kutai Kartanegara dan tambang AGM (99,99%)</li><li>724 karyawan tetap (2024: 698, tidak diaudit)</li><li>Kas USD 44,2 juta; aset tetap USD 61,4 juta</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Pasokan batu bara termal bagi pembangkit di Asia</li><li>Kontrak penjualan sepanjang umur tambang untuk pemegang saham strategis</li><li>Biaya bank kecil: hampir tanpa utang</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Kontrak jangka panjang dengan Tata Power (sejak 2012) dan GS Global (sejak 2017)</li><li>Tidak ada pelanggan di atas 10% penjualan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Penjualan langsung</li><li>Tata Power sebagai agen pemasaran; penjualan ke pihak berelasi Brooklyn Enterprise</li><li>Alih muat kapal (transhipment)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Luar negeri: 72,2% penjualan</li><li>Indonesia: 27,8%</li><li>China, India, Korea Selatan, Filipina, Thailand (paparan publik)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Beban pokok penjualan USD 495,2 juta (70,4%)</li><li>Pengupasan tanah USD 208,3 juta, turun 30,9%</li><li>Royalti USD 79,4 juta</li><li>Beban penjualan dan distribusi USD 94,8 juta</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Penjualan USD 703,8 juta (turun 25,7%)</li><li>Seluruhnya dari batu bara</li><li>Laba tahun berjalan USD 84,0 juta (turun 36,2%)</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 per pasar <span>USD 703,8 juta (informasi segmen)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025 per pasar: Luar negeri 72,2 persen, Indonesia 27,8 persen"><i class="s1" style="width:72.24%">72%</i><i class="s2" style="width:27.76%">28%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Luar negeri <em>USD 508,4 juta</em>, 72,2% (2024: USD 740,9 juta). Turun 31,4%</li>
+      <li><b class="k s2"></b>Indonesia <em>USD 195,4 juta</em>, 27,8% (2024: USD 206,8 juta)</li>
+    </ul>
+    <h2>Penjualan menurut pihak <span>catatan 25</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan menurut pihak: Pihak ketiga 90,5 persen, Pihak berelasi 9,5 persen"><i class="s1" style="width:90.53%">91%</i><i class="s2" style="width:9.47%">9%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak ketiga <em>USD 637,1 juta</em>, 90,5% (2024: USD 828,9 juta)</li>
+      <li><b class="k s2"></b>Pihak berelasi <em>USD 66,6 juta</em>, 9,5% (2024: USD 118,9 juta). Brooklyn Enterprise USD 58,9 juta, Tata International Singapore USD 7,7 juta</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan, catatan 26 dan 27</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Pengupasan tanah 29,6 persen, Royalti kepada Pemerintah 11,3 persen, Pengangkutan tambang 8,3 persen, Amortisasi properti pertambangan 6,8 persen, Penanganan dan pemuatan 3,3 persen, Beban pokok lainnya 11,1 persen, Beban penjualan dan distribusi 13,5 persen, Beban umum, administrasi, dan operasi lain neto 1,5 persen, Laba usaha 14,6 persen"><i class="c1" style="width:29.59%">30%</i><i class="c2" style="width:11.28%">11%</i><i class="c3" style="width:8.32%">8%</i><i class="c4" style="width:6.79%">7%</i><i class="c6" style="width:3.30%"></i><i class="c7" style="width:11.08%">11%</i><i class="c8" style="width:13.47%">13%</i><i class="c9" style="width:1.53%"></i><i class="c5" style="width:14.64%">15%</i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pengupasan tanah <em>USD 208,3 juta</em>, 29,6% (2024: USD 301,3 juta)</li>
+      <li><b class="k c2"></b>Royalti kepada Pemerintah <em>USD 79,4 juta</em>, 11,3% (2024: USD 106,5 juta)</li>
+      <li><b class="k c3"></b>Pengangkutan tambang <em>USD 58,6 juta</em>, 8,3% (2024: USD 75,1 juta)</li>
+      <li><b class="k c4"></b>Amortisasi properti pertambangan <em>USD 47,8 juta</em>, 6,8% (2024: USD 31,1 juta). Naik 53,7%</li>
+      <li><b class="k c6"></b>Penanganan dan pemuatan <em>USD 23,2 juta</em>, 3,3% (2024: USD 33,9 juta)</li>
+      <li><b class="k c7"></b>Beban pokok lainnya <em>USD 77,9 juta</em>, 11,1% (2024: USD 90,8 juta). Termasuk penggalian, tenaga kerja, penyusutan, dan perubahan persediaan</li>
+      <li><b class="k c8"></b>Beban penjualan dan distribusi <em>USD 94,8 juta</em>, 13,5% (2024: USD 121,0 juta). Alih muat 73,9, pemasaran 21,0</li>
+      <li><b class="k c9"></b>Beban umum, administrasi, dan operasi lain neto <em>USD 10,7 juta</em>, 1,5% (2024: USD 18,4 juta)</li>
+      <li><b class="k c5"></b>Laba usaha <em>USD 103,0 juta</em>, 14,6% (2024: USD 169,7 juta)</li>
+      <li>Setelah laba usaha: penghasilan keuangan 1,8, beban keuangan 0,1, pajak 20,7. Laba tahun berjalan USD 84,0 juta (2024: USD 131,6 juta)</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025: laba rugi hlm. 3, catatan 1, 21, 25 sampai 28 (hlm. 79 sampai 81), informasi segmen hlm. 102, perjanjian penting catatan 31. Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>LK catatan 1 untuk produksi dan cadangan; paparan publik 15 Juni 2026 via Stockwatch untuk penjualan</span></h2><ul class="legend"><li>Produksi 17,84 juta ton (2024: 21,35), turun 16,4%</li><li>Penjualan 17,58 juta ton</li><li>Produksi per tambang: AGM 12,50 juta ton, Kutai Kartanegara 5,35 juta ton</li><li>Manajemen menyebut penurunan produksi 2025 disengaja karena harga rendah</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Hampir tanpa utang bank: USD 1,1 juta pinjaman jangka pendek. Margin laba usaha tetap 14,6% saat penjualan turun 25,7%.</div>
+    <div class="b"><h2>Risiko</h2><b>Umur cadangan pendek.</b> Dengan produksi 2025, cadangan 32,3 juta ton cukup untuk sekitar 1,8 tahun (hasil hitung). Cadangan turun dari 50,2 juta ton setahun sebelumnya. Kelanjutan usaha bergantung pada penambahan cadangan.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Angka cadangan berasal dari laporan teknis 2022 dikurangi produksi; eksplorasi blok 5, 6, dan 7 belum tercermin. Berita menyebut China 36,85% (5,31 juta ton) dan Indonesia 30,41% (6,36 juta ton): persen dan tonase tidak cocok, kemungkinan tertukar. Porsi Indonesia menurut nilai di LK 27,8%.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

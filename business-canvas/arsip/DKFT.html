@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Business Canvas DKFT</title>
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#3a8fa8}.s3{background:#6b7a88}.s4{background:#8a9aa6}.s5{background:#a85a00}.s6{background:#8a6d3b}.s7{background:#9a8f5c}.s8{background:#b5a0a0}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}.c8{background:#6f5a7a}.c9{background:#4f7d9a}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas DKFT</h1>
+  <p class="sub"><b>PT Central Omega Resources Tbk (IDX: DKFT)</b>, penambang bijih nikel (dan batu kapur sejak 2024) di Morowali Utara (Sulawesi Tengah) dan Konawe Utara (Sulawesi Tenggara). Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi, dalam Rupiah (ditampilkan Rp juta/miliar), diaudit KAP Mirawati Sensi Idris (Moore). Informasi non-keuangan dari situs perusahaan dan pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Jinsheng Mining, pemegang saham pengendali (61,63% per LK)</li>
+      <li>Pembeli bijih nikel: PT Sino Indo Nickel (40% penjualan) dan PT Megah Surya Pertiwi (22%)</li>
+      <li>Kontraktor jasa penambangan (beban akrual jasa penambangan Rp 20,9 miliar)</li>
+      <li>Bank pemberi pinjaman dan penjamin reklamasi (CCB Indonesia, BPD Sulteng, BRI, BTN, dll.)</li>
+      <li>Fujian Xingda Import &amp; Export Trading (pemasok, utang usaha Rp 22,9 miliar dalam RMB)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Menambang dan menjual bijih nikel</li><li>Menambang batu kapur (produksi sejak 2024)</li><li>Eksplorasi dan pengeboran cadangan</li><li>Reklamasi dan penutupan tambang</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>IUP nikel di Morowali Utara dan Konawe Utara (diperoleh 2008 sampai 2012), IUP batu kapur Morowali Utara (2022 dan 2023)</li>
+      <li>Sumber daya nikel 183 juta wmt, cadangan 93 juta wmt (per 31 Des 2024, situs perusahaan)</li>
+      <li>Smelter feronikel/NPI (PT COR Industri Indonesia), operasi ditangguhkan sejak awal 2022</li>
+      <li>Kas dan setara kas Rp 723,9 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pasokan bijih nikel domestik untuk smelter nikel (pembeli lokal)</li>
+      <li>Produksi 2,92 juta ton dan penjualan 3,03 juta ton bijih nikel di 2025 (pemberitaan Petromindo)</li>
+      <li>Produk tambahan batu kapur, dijual 252.734 ton (pemberitaan)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan dagang dengan segelintir pembeli besar</li><li>Uang muka pelanggan Rp 184,4 miliar (catatan 21), tanda pembayaran di muka</li><li>Detail kontrak: belum ditemukan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung ke smelter dan pedagang di dalam negeri</li><li>Pendapatan sewa jetty dan stockpile Rp 30,7 miliar (catatan LK, pos lain-lain)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Semua penjualan 2025 ke pihak ketiga lokal (catatan 30)</li>
+      <li>Smelter/pengolah nikel: Sino Indo Nickel, Megah Surya Pertiwi, Five Star General Resources, Halmahera Jaya Feronikel</li>
+      <li>Pedagang mineral: Vantama Arja Sejahtera, Longsen Metal Trading, Bumi Mineral Sentosa</li>
+      <li>Pembeli batu kapur: belum ditemukan rinciannya</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp 792,6 miliar (50% dari penjualan), terbesar beban produksi tidak langsung Rp 641,5 miliar</li>
+      <li>Biaya reklamasi dan penutupan tambang Rp 107,9 miliar</li>
+      <li>Penyusutan Rp 107,3 miliar dan pengangkutan penjualan Rp 55,9 miliar</li>
+      <li>Upah langsung Rp 38,1 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan FY2025 Rp 1.576,2 miliar (2024: Rp 1.461,2 miliar, naik 7,9%)</li>
+      <li>Laba tahun berjalan Rp 573,3 miliar (2024: Rp 412,0 miliar)</li>
+      <li>Bijih nikel Rp 1.519,7 miliar (96%), batu kapur Rp 56,5 miliar (4%)</li>
+      <li>Di luar penjualan: pendapatan bunga Rp 72,4 miliar dan sewa jetty/stockpile Rp 30,7 miliar</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per komoditas <span>Rp 1.576,2 miliar, catatan 30a</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per komoditas: bijih nikel 96 persen, batu kapur 4 persen">
+      <i class="s1" style="width:96.41%">96%</i><i class="s3" style="width:3.59%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Bijih nikel <em>Rp 1.519,7 miliar</em> (2024: Rp 1.438,8 miliar)</li>
+      <li><b class="k s3"></b>Batu kapur <em>Rp 56,5 miliar</em> (2024: Rp 22,4 miliar, hasil hitung naik sekitar 2,5 kali)</li>
+    </ul>
+
+    <h2>Revenue stream FY2025 per pelanggan <span>catatan 30b, semua pihak ketiga lokal</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per pelanggan: Sino Indo Nickel 40 persen, Megah Surya Pertiwi 22, Five Star 8, Vantama 8, Longsen 4, Bumi Mineral 3, Halmahera 3, lainnya 11 persen">
+      <i class="s1" style="width:40.47%">40%</i><i class="s2" style="width:22.38%">22%</i><i class="s5" style="width:7.91%">8%</i><i class="s6" style="width:7.53%">8%</i><i class="s7" style="width:4.17%"></i><i class="s8" style="width:3.24%"></i><i class="c8" style="width:3.05%"></i><i class="s3" style="width:11.25%">11%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>PT Sino Indo Nickel <em>Rp 637,9 miliar</em> (2024: Rp 643,1 miliar, 44%)</li>
+      <li><b class="k s2"></b>PT Megah Surya Pertiwi <em>Rp 352,7 miliar</em> (2024: Rp 242,2 miliar, 17%)</li>
+      <li><b class="k s5"></b>PT Five Star General Resources <em>Rp 124,7 miliar</em> (2024: tidak ada)</li>
+      <li><b class="k s6"></b>PT Vantama Arja Sejahtera <em>Rp 118,7 miliar</em> (2024: Rp 9,3 miliar)</li>
+      <li><b class="k s7"></b>PT Longsen Metal Trading <em>Rp 65,7 miliar</em></li>
+      <li><b class="k s8"></b>PT Bumi Mineral Sentosa <em>Rp 51,0 miliar</em></li>
+      <li><b class="k c8"></b>PT Halmahera Jaya Feronikel <em>Rp 48,0 miliar</em> (2024: Rp 106,5 miliar)</li>
+      <li><b class="k s3"></b>Lain-lain, masing-masing di bawah Rp 50 miliar <em>Rp 177,4 miliar</em> (PT Cahaya Smelter Indonesia, 11% di 2024, tidak lagi muncul sebagai pembeli di 2025)</li>
+    </ul>
+    <p class="note">Dua pelanggan di atas 10% penjualan: Sino Indo Nickel 40% dan Megah Surya Pertiwi 22%, total 63% (persentase dari LK).</p>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban produksi tidak langsung 40,7 persen, reklamasi 6,9, penyusutan 6,8, penjualan 3,6, upah langsung 2,4, administrasi lain 2,8, gaji 1,6, persediaan 0,3, laba usaha 34,9 persen">
+      <i class="c1" style="width:40.7%">41%</i><i class="c2" style="width:6.85%">7%</i><i class="c3" style="width:6.81%">7%</i><i class="c4" style="width:3.55%"></i><i class="c6" style="width:2.42%"></i><i class="c7" style="width:2.83%"></i><i class="c9" style="width:1.63%"></i><i class="c8" style="width:0.31%"></i><i class="c5" style="width:34.9%">35%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban produksi tidak langsung <em>Rp 641,5 miliar</em> (2024: Rp 638,6 miliar). Rincian di dalamnya: belum ditemukan di catatan</li>
+      <li><b class="k c2"></b>Biaya reklamasi dan penutupan tambang (dalam HPP) <em>Rp 107,9 miliar</em> (2024: Rp 176,6 miliar)</li>
+      <li><b class="k c3"></b>Penyusutan (beban umum dan administrasi) <em>Rp 107,3 miliar</em> (catatan 12 dan 32)</li>
+      <li><b class="k c4"></b>Pengangkutan penjualan <em>Rp 55,9 miliar</em> (2024: Rp 60,7 miliar)</li>
+      <li><b class="k c6"></b>Upah langsung <em>Rp 38,1 miliar</em> (2024: Rp 16,3 miliar, hasil hitung naik sekitar 2,3 kali)</li>
+      <li><b class="k c7"></b>Beban umum dan administrasi lain, kecuali penyusutan dan gaji <em>Rp 44,7 miliar</em> (hasil hitung)</li>
+      <li><b class="k c9"></b>Gaji dan kesejahteraan karyawan (administrasi) <em>Rp 25,7 miliar</em> (2024: Rp 35,1 miliar)</li>
+      <li><b class="k c8"></b>Perubahan persediaan barang jadi <em>Rp 5,0 miliar</em> (hasil hitung: HPP Rp 792,6 miliar dikurangi biaya produksi Rp 787,6 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 550,0 miliar</em> (2024: Rp 375,1 miliar). Penghasilan lain-lain bersih Rp 98,3 miliar menghasilkan laba sebelum pajak Rp 648,3 miliar, pajak Rp 75,1 miliar, laba tahun berjalan Rp 573,3 miliar</li>
+    </ul>
+    <p class="note">Cek: beban pokok 50,3% + beban usaha 14,8% + laba usaha 34,9% = 100% dari penjualan (hasil hitung dari angka LK).</p>
+
+    <h2>Laba kotor dan laba usaha <span>FY2025 dibanding FY2024</span></h2>
+    <ul class="legend">
+      <li>Laba kotor <em>Rp 783,6 miliar</em> (2024: Rp 631,4 miliar). Margin sekitar 49,7% (hasil hitung) dari sekitar 43,2%</li>
+      <li>Beban usaha <em>Rp 233,6 miliar</em> (2024: Rp 256,2 miliar), turun 8,9% (hasil hitung)</li>
+      <li>Laba usaha <em>Rp 550,0 miliar</em> (2024: Rp 375,1 miliar), margin 34,9% dari 25,7% (hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 dan 2024 (diaudit, opini wajar pada halaman opini yang dibaca), laporan laba rugi hlm. 3, catatan 30 (penjualan) hlm. 80, catatan 31 (beban pokok) hlm. 81, catatan 32 (beban usaha) hlm. 82, catatan 21, 27, 33. Nomor halaman cetak LK.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Margin usaha naik ke 34,9% (2024: 25,7%). Pinjaman Rp 869,3 miliar dan kas Rp 723,9 miliar, utang bersih Rp 145,4 miliar, rasio utang bersih terhadap ekuitas 11,84% (catatan 27). Basis sumber daya nikel 183 juta wmt.</div>
+    <div class="b"><h2>Risiko</h2>Konsentrasi pembeli: dua pelanggan 63% penjualan. Smelter berhenti sejak awal 2022. Kuota produksi (pemberitaan Kontan: kuota 2026 turun 35%). Kewajiban reklamasi dan penutupan tambang Rp 443,9 miliar (lancar dan tidak lancar). Harga nikel dan kebijakan kuota RKAB. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Laba bersih berbeda antar sumber: laba tahun berjalan Rp 573,3 miliar, laba pemilik entitas induk Rp 573,5 miliar, total penghasilan komprehensif Rp 574,4 miliar (media menulis Rp 574,39 miliar sebagai laba bersih). Porsi PT Jinsheng Mining 61,63% di LK (3,475 miliar saham) tetapi 63,79% di situs (3,597 miliar saham). Data triwulan 2026 (TW1 dan TW2 tidak diaudit) tidak dibaca dari LK; rilis situs menyebut volume penjualan TW2 2026 turun 34%.</div>
+  </div>
+  <p class="note">Belum ditemukan: kapasitas dan nilai smelter yang beroperasi, rincian beban produksi tidak langsung, kontrak dan harga jual per ton, jumlah karyawan total (LK hanya menyebut 115 karyawan penerima imbalan kerja), rincian penjualan batu kapur per pelanggan. Produksi dan volume penjualan (2,92 dan 3,03 juta ton) dari pemberitaan Petromindo, bukan dari LK. Sumber lain: central-omega.com (profil, operasi, financial highlight, pemegang saham). Bukan saran investasi.</p>
+</div>
+</body>
+</html>

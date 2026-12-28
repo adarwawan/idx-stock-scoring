@@ -1,0 +1,145 @@
+<title>Business Canvas AUTO</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}.s2{background:#7a5fa8}.s4{background:#c26a3d}.s5{background:#3d8c6e}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas AUTO</h1>
+  <p class="sub"><b>PT Astra Otoparts Tbk (IDX: AUTO)</b>, produsen dan distributor komponen otomotif roda dua dan roda empat di Grup Astra. Angka keuangan FY2025 (31 Desember 2025, satuan Rupiah) diambil dari Laporan Keuangan Konsolidasian resmi yang diaudit KAP Rintis, Jumadi, Rianto &amp; Rekan (PwC), opini wajar dalam semua hal yang material. Informasi merek, jaringan toko, dan ekspor dari sumber sekunder.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Astra International Tbk, pemegang saham utama (Catatan 29)</li>
+      <li>Mitra ventura bersama: PT GS Battery (50%), Akebono Brake Astra (50%), Kayaba Indonesia (50%), Inti Ganda Perdana (42,5%)</li>
+      <li>PT GS Battery juga pemasok terbesar: pembelian Rp2.600,4 miliar (15,7% beban pokok)</li>
+      <li>Pemasok lain pihak berelasi: Evoluzione Tyres, Tasti Anugerah Mandiri, Kayaba</li>
+      <li>Tidak ada pemasok pihak ketiga di atas 10% dari pendapatan</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Manufaktur komponen otomotif</li><li>Perdagangan dan distribusi suku cadang</li><li>Mengelola investasi di ventura bersama dan asosiasi</li><li>Ekspor komponen</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Aset tetap bersih Rp3.401,4 miliar</li><li>Investasi pada ventura bersama Rp5.048,7 miliar dan asosiasi Rp2.383,3 miliar</li><li>Kas dan setara kas Rp4.530,3 miliar</li><li>Merek Aspira (sumber sekunder)</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Komponen original equipment untuk produsen kendaraan Grup Astra dan lainnya</li>
+      <li>Suku cadang aftermarket bermerek untuk bengkel dan konsumen</li>
+      <li>Satu pemasok untuk banyak lini komponen lewat manufaktur dan ventura bersama</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Pasokan berulang ke produsen kendaraan (OEM)</li><li>Hubungan dengan toko dan bengkel (aftermarket)</li><li>Kontrak dan masa berlaku belum ditemukan di LK</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung ke produsen kendaraan</li><li>Distribusi ke toko suku cadang dan gerai ritel modern (angka belum seragam, lihat Yang perlu dicek)</li><li>Ekspor: Rp1.814,3 miliar, 9,1% pendapatan</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pihak berelasi 34,8% pendapatan: Astra Honda Motor 22,4%, Astra Daihatsu Motor 6,2%</li>
+      <li>Pihak ketiga lokal 56,1%</li>
+      <li>Pelanggan luar negeri 9,1% (ekspor)</li>
+      <li>Tidak ada pelanggan pihak ketiga di atas 10%</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok pendapatan Rp16.540,5 miliar, 83,1% pendapatan</li><li>Bahan baku terpakai Rp7.474,0 miliar</li><li>Pembelian barang jadi untuk dijual kembali (perdagangan)</li><li>Tenaga kerja pabrik Rp1.699,7 miliar</li><li>Beban penjualan Rp1.054,5 miliar dan umum-administrasi Rp1.072,3 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan bersih FY2025 Rp19.906,8 miliar (2024: Rp19.073,7 miliar, naik 4,4%), 99,6% penjualan barang</li>
+      <li>Laba tahun berjalan Rp2.347,8 miliar (2024: Rp2.182,8 miliar, naik 7,6%); porsi pemilik entitas induk Rp2.205,0 miliar</li>
+      <li>Bagian laba ventura bersama dan asosiasi Rp1.176,9 miliar, sekitar 45% dari laba sebelum pajak (hasil hitung)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per segmen <span>Rp19.906,8 miliar, pendapatan eksternal, catatan 30</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per segmen: manufaktur 53 persen, perdagangan 47 persen">
+      <i class="s1" style="width:53.1%">53%</i><i class="s3" style="width:46.9%">47%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Manufaktur komponen otomotif <em>Rp10.565,9 miliar</em> (2024: Rp10.136,1 miliar). Laba bruto segmen Rp1.134,2 miliar, margin sekitar 9,6% dari pendapatan segmen (hasil hitung)</li>
+      <li><b class="k s3"></b>Perdagangan <em>Rp9.340,8 miliar</em> (2024: Rp8.937,6 miliar). Laba bruto segmen Rp2.345,7 miliar, margin sekitar 24,0% (hasil hitung)</li>
+    </ul>
+
+    <h2>Revenue stream FY2025 per pelanggan <span>catatan 22 dan 29a</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per pelanggan: pihak ketiga lokal 56 persen, ekspor 9, Astra Honda Motor 22, Astra Daihatsu Motor 6, pihak berelasi lain 6 persen">
+      <i class="s1" style="width:56.12%">56%</i><i class="s5" style="width:9.11%">9%</i><i class="s2" style="width:22.44%">22%</i><i class="s4" style="width:6.21%">6%</i><i class="s3" style="width:6.12%">6%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak ketiga lokal <em>Rp11.171,6 miliar</em> (2024: Rp10.946,1 miliar)</li>
+      <li><b class="k s5"></b>Pihak ketiga ekspor <em>Rp1.814,3 miliar</em> (2024: Rp1.610,8 miliar, naik 12,6%, hasil hitung)</li>
+      <li><b class="k s2"></b>PT Astra Honda Motor <em>Rp4.465,9 miliar</em> (2024: Rp4.125,4 miliar)</li>
+      <li><b class="k s4"></b>PT Astra Daihatsu Motor <em>Rp1.237,0 miliar</em> (2024: Rp1.306,1 miliar)</li>
+      <li><b class="k s3"></b>Pihak berelasi lain <em>Rp1.218,0 miliar</em> (hasil hitung dari total berelasi Rp6.920,9 miliar dikurangi dua pelanggan di atas)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 83 persen, beban penjualan 5, umum dan administrasi 5, laba usaha 6 persen">
+      <i class="c1" style="width:83.1%">83%</i><i class="c2" style="width:5.3%">5%</i><i class="c3" style="width:5.4%">5%</i><i class="c5" style="width:6.2%">6%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok pendapatan <em>Rp16.540,5 miliar</em> (2024: Rp16.008,0 miliar). Laba bruto Rp3.366,2 miliar, margin 16,9% (2024: 16,1%, hasil hitung)</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp1.054,5 miliar</em> (2024: Rp992,3 miliar)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp1.072,3 miliar</em> (2024: Rp1.025,5 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha sebelum bagian laba ventura <em>Rp1.239,4 miliar</em> (hasil hitung: laba bruto dikurangi beban usaha; 2024: Rp1.047,9 miliar)</li>
+    </ul>
+    <p class="note" style="margin-top:10px">Di bawah laba usaha: bagian laba ventura bersama dan asosiasi +Rp1.176,9 miliar, penghasilan keuangan +Rp248,4 miliar, penghasilan lain-lain +Rp89,3 miliar, biaya keuangan -Rp43,5 miliar, beban lain-lain -Rp70,9 miliar, jadi laba sebelum pajak Rp2.639,5 miliar. Pajak Rp291,7 miliar (hasil hitung 11,1% dari laba sebelum pajak), laba tahun berjalan Rp2.347,8 miliar. Pos non-usaha ini tidak dimasukkan ke bar karena menambah laba.</p>
+
+    <h2>Rincian beban pokok FY2025 <span>catatan 23, total Rp16.540,5 miliar, persentase terhadap pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Beban pokok: bahan baku 37,5 persen, barang jadi dibeli 24,9, biaya produksi tidak langsung 9,6, tenaga kerja 8,5, barang dalam proses 2,3 persen">
+      <i class="c1" style="width:37.55%">38%</i><i class="c2" style="width:24.93%">25%</i><i class="c3" style="width:9.62%">10%</i><i class="c4" style="width:8.54%">9%</i><i class="c6" style="width:2.31%"></i><i class="c7" style="width:0.15%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku terpakai <em>Rp7.474,0 miliar</em> (2024: Rp7.243,4 miliar)</li>
+      <li><b class="k c2"></b>Barang jadi dibeli, bersih perubahan persediaan <em>Rp4.962,1 miliar</em> (hasil hitung: awal Rp1.273,7 + pembelian Rp5.123,5 - akhir Rp1.435,1 miliar)</li>
+      <li><b class="k c3"></b>Biaya produksi tidak langsung <em>Rp1.915,4 miliar</em>: subkontraktor Rp502,1; utilitas Rp429,1; penyusutan Rp411,9; peralatan Rp144,6; perbaikan Rp116,2; lain-lain Rp311,6 miliar</li>
+      <li><b class="k c4"></b>Biaya tenaga kerja pabrik <em>Rp1.699,7 miliar</em> (2024: Rp1.671,7 miliar)</li>
+      <li><b class="k c6"></b>Barang dalam proses, bersih <em>Rp460,0 miliar</em> (hasil hitung)</li>
+      <li><b class="k c7"></b>Penurunan nilai <em>Rp29,3 miliar</em> (2024: pemulihan Rp25,0 miliar)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 dan 2024 (diaudit KAP Rintis, Jumadi, Rianto &amp; Rekan, laporan auditor 23 Februari 2026, opini wajar dalam semua hal yang material), laba rugi hlm. 3, catatan 9 dan 10 (hlm. 48 sampai 50), catatan 22 sampai 25 (hlm. 69 sampai 71), catatan 29 (hlm. 73 sampai 74), catatan 30 segmen (hlm. 79 sampai 81). Posisi keuangan 31 Desember 2025: total aset Rp22.615,5 miliar, total liabilitas Rp5.651,1 miliar. Satuan di LK: jutaan Rupiah, ditampilkan dalam miliar Rupiah.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Basis pelanggan terdiversifikasi: tidak ada pelanggan pihak ketiga di atas 10% pendapatan. Laba ditopang ventura bersama (Rp1.176,9 miliar) dan kas Rp4.530,3 miliar. Segmen perdagangan bermargin bruto lebih tinggi daripada manufaktur.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada Grup Astra: 34,8% pendapatan dari pihak berelasi, 22,4% dari Astra Honda Motor saja. PT GS Battery memasok 15,7% beban pokok. Pasar otomotif domestik dan harga bahan baku. Pada 2025 laba usaha sebelum ventura hanya 6,2% dari pendapatan.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Jumlah toko pengecer beda antar sumber (sekitar 15.000 versus 12.000), dan 673 gerai ritel modern disebut per kuartal III 2026, periode yang tidak sama dengan LK FY2025. Total liabilitas 31 Desember 2025 di LK Rp5.651,1 miliar, sedangkan satu pemberitaan BCA Sekuritas menyebut Rp5,85 triliun. Pakai angka LK. Jumlah karyawan, pangsa pasar, dan kapasitas pabrik belum ditemukan. Hasil semester I 2026 belum dibaca. Sumber sekunder: astra-otoparts.com, Kontan, Bisnis.com.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

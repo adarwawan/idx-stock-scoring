@@ -1,0 +1,98 @@
+<title>Business Canvas MPMX</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#7a5c86}.s5{background:#8a6d3b}.s6{background:#5f7380}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#8c4a3c}.c6{background:#7a7440}.c7{background:#8b6f6f}.c8{background:#6b5b7d}.c9{background:#6f7c87}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas MPMX</h1>
+  <p class="sub"><b>PT Mitra Pinasthika Mustika Tbk (IDX: MPMX)</b>, grup otomotif di bawah Saratoga: distributor motor Honda untuk Jawa Timur dan NTT, asuransi umum, serta investasi di penyewaan kendaraan dan pembiayaan. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025. Satuan LK: Rp juta, ditampilkan dalam Rp miliar.</p>
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul><li>PT Astra Honda Motor: pemasok, pembelian Rp12.949,5 miliar (80,2% pendapatan)</li><li>PT Saratoga Investama Sedaya Tbk: pengendali</li><li>JACCS (Jepang): mitra di perusahaan pembiayaan, MPMX memegang 40%</li><li>MPMRent: asosiasi penyewaan kendaraan, 50%</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul><li>Distribusi motor dan suku cadang Honda</li><li>Ritel dan bengkel (MPMotor)</li><li>Asuransi umum (MPMInsurance)</li><li>Mengelola portofolio investasi otomotif</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul><li>Hak distribusi Honda di Jawa Timur dan NTT</li><li>Jaringan ritel MPMotor</li><li>Kas Rp1.642,8 miliar</li><li>Investasi asosiasi Rp1.680,8 miliar; aset tetap Rp834,2 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul><li>Ketersediaan motor dan suku cadang Honda di wilayahnya</li><li>Layanan otomotif lengkap: beli, servis, asuransi, sewa, pembiayaan</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul><li>Hubungan jangka panjang dengan dealer</li><li>Layanan purnajual dan suku cadang</li><li>Polis asuransi yang diperpanjang berkala</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul><li>Dealer di Jawa Timur dan NTT</li><li>Gerai MPMotor milik sendiri</li><li>Kanal asuransi dan lelang mobil (AUKSI)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul><li>Dealer motor Honda</li><li>Konsumen ritel motor</li><li>Pemegang polis asuransi umum</li><li>Tidak ada satu pelanggan di atas 10% pendapatan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul><li>Biaya pokok pendapatan Rp14.791,1 miliar (91,6%)</li><li>Hampir seluruhnya pembelian motor dan suku cadang</li><li>Beban usaha Rp938,8 miliar; terbesar karyawan Rp356,0 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul><li>Pendapatan neto Rp16.152,2 miliar (turun 1,4%)</li><li>Motor dan suku cadang 94,3%, asuransi 5,7%</li><li>Pendapatan lain dari bea balik nama kendaraan Rp177,3 miliar</li><li>Laba tahun berjalan Rp461,9 miliar (turun 19,3%)</li></ul></section>
+  </div>
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp16.152,2 miliar (catatan 22)</span></h2>
+    <div class="bar" role="img" aria-label="Revenue stream FY2025: Motor dan suku cadang 94,3 persen, Asuransi 5,7 persen"><i class="s1" style="width:94.30%">94%</i><i class="s2" style="width:5.70%">6%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Motor dan suku cadang <em>Rp15.231,1 miliar</em>, 94,3% (2024: Rp15.477,6 miliar)</li>
+      <li><b class="k s2"></b>Asuransi <em>Rp921,1 miliar</em>, 5,7% (2024: Rp907,7 miliar)</li>
+    </ul>
+    <h2>Laba bruto per segmen <span>sebelum eliminasi Rp6,7 miliar, catatan 26</span></h2>
+    <div class="bar" role="img" aria-label="Laba bruto per segmen: Distribusi, ritel, aftermarket 89,5 persen, Asuransi 10,5 persen"><i class="s1" style="width:89.50%">90%</i><i class="s2" style="width:10.50%">10%</i></div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Distribusi, ritel, aftermarket <em>Rp1.224,3 miliar</em>, 89,5% (2024: Rp1.208,7 miliar). Margin bruto 8,0%</li>
+      <li><b class="k s2"></b>Asuransi <em>Rp143,6 miliar</em>, 10,5% (2024: Rp135,5 miliar). Margin bruto 15,5%</li>
+    </ul>
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan, catatan 23 sampai 25</span></h2>
+    <div class="bar" role="img" aria-label="Cost stream FY2025: Biaya pokok barang dagangan 86,7 persen, Biaya pokok lainnya 4,9 persen, Beban usaha 5,8 persen, Laba usaha sebelum pendapatan lain 2,6 persen"><i class="c1" style="width:86.72%">87%</i><i class="c2" style="width:4.86%">5%</i><i class="c3" style="width:5.81%">6%</i><i class="c5" style="width:2.61%"></i></div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Biaya pokok barang dagangan <em>Rp14.006,8 miliar</em>, 86,7% (2024: Rp14.268,9 miliar)</li>
+      <li><b class="k c2"></b>Biaya pokok lainnya <em>Rp784,3 miliar</em>, 4,9% (2024: Rp777,9 miliar). Terkait segmen asuransi</li>
+      <li><b class="k c3"></b>Beban usaha <em>Rp938,8 miliar</em>, 5,8% (2024: Rp908,9 miliar). Karyawan 356,0, iklan 132,6, alih daya 125,5</li>
+      <li><b class="k c5"></b>Laba usaha sebelum pendapatan lain <em>Rp422,3 miliar</em>, 2,6% (2024: Rp429,6 miliar). Ditambah pendapatan lain 271,2 dan dikurangi beban lain 19,3, laba usaha resmi Rp674,2 miliar (2024: Rp690,2 miliar)</li>
+      <li>Setelah laba usaha: pendapatan keuangan neto 88,0, bagian rugi asosiasi 156,2, pajak 146,4, operasi dihentikan 2,3. Laba tahun berjalan Rp461,9 miliar (2024: Rp572,3 miliar)</li>
+    </ul>
+    <p class="note">Sumber: LK Konsolidasian 31 Desember 2025 dan 2024: laba rugi, catatan 9 (hlm. 47 dan 48), catatan 22 sampai 26 (hlm. 69 sampai 71). Persentase, pos "lainnya", dan penjumlahan antarpos adalah hasil hitung. Pembulatan ke 0,1 juta (USD) atau 0,1 miliar (Rp).</p>
+  </section>
+  <section class="flow"><h2>Operasional <span>siaran pers 1 April 2026 via Medcom dan Viva, bukan LK</span></h2><ul class="legend"><li>Distribusi 699 ribu unit motor; ritel MPMotor 187 ribu unit</li><li>MPMRent: sekitar 15.000 kendaraan, utilisasi 92%</li><li>AUKSI: 4.000 mobil terjual, naik 6%</li></ul></section>
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Posisi kas kuat: Rp1.642,8 miliar dibanding utang bank jangka pendek Rp205,1 miliar. Laba bruto naik 1,7% walau pendapatan turun.</div>
+    <div class="b"><h2>Risiko</h2><b>Kerugian perusahaan pembiayaan JACCS MPM Finance.</b> Bagian rugi MPMX Rp174,6 miliar (2024: Rp113,9 miliar), penyebab utama laba turun. Bergantung pada satu pemasok (80,2% pendapatan) dan daya beli di Jawa Timur.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Viva menulis kerugian JACCS MPM Finance "membaik 53%", tetapi bagian rugi MPMX di LK justru membesar 53,3%. Angka LK yang dipakai. Angka 2024 di LK disajikan kembali (catatan 34). Jenis opini auditor tidak dibaca.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

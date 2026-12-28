@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Canvas ANTM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#b8860b}.s2{background:#0b6e8a}.s3{background:#6b7a88}.s4{background:#0b7a55}.s5{background:#8a6d3b}.s6{background:#9a8f5c}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas ANTM</h1>
+  <p class="sub"><b>Perusahaan Perseroan (Persero) PT Aneka Tambang Tbk (IDX: ANTM)</b>, perusahaan tambang dan pengolah emas, nikel, dan bauksit. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) diambil dari Laporan Keuangan Konsolidasian, dalam jutaan Rupiah dan ditampilkan dalam Rp triliun. Informasi non-keuangan dari pemberitaan; sebagian belum diverifikasi.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok logam mulia (bahan baku emas): Stonex Apac, ABC Refinery (Australia), Ashoka Global SG (masing-masing di atas 10% dari penjualan) dan satu pihak berelasi (Catatan 29)</li>
+      <li>PT Freeport Indonesia (pasokan emas batangan, dari pemberitaan)</li>
+      <li>Inalum (proyek alumina Mempawah, dari pemberitaan)</li>
+      <li>Bank BUMN dan bank syariah (kas dan deposito, Catatan 34)</li>
+      <li>Pemberi pinjaman bank (pinjaman bank Rp 4,25 triliun per akhir 2025)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Penambangan nikel dan bauksit</li><li>Pengolahan feronikel dan alumina</li><li>Pemurnian dan pencetakan logam mulia</li><li>Eksplorasi: beban eksplorasi Rp 36,6 miliar (Catatan 30)</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Izin tambang dan cadangan nikel, bauksit, emas</li><li>Fasilitas pemurnian logam mulia (satu-satunya pemurni emas di Indonesia dengan akreditasi LBMA, dari pemberitaan)</li><li>Merek Logam Mulia ANTAM</li><li>Total aset Rp 52,53 triliun, kas dan setara kas besar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Emas batangan bersertifikat dengan merek tepercaya</li>
+      <li>Pasokan bijih nikel, feronikel, bauksit, dan alumina</li>
+      <li>Jasa pemurnian dan jasa terkait logam mulia (Rp 190,6 miliar)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Penjualan emas ritel dan korporasi</li><li>Kontrak penjualan komoditas nikel dan bauksit</li><li>Hubungan dengan entitas BUMN dan pihak berelasi</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung dan butik emas (jumlah dan sebaran belum diverifikasi)</li><li>Pasar domestik (96% penjualan) dan ekspor (4%)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Domestik pihak berelasi: Rp 14,75 triliun (17%); rinciannya belum dibaca dari Catatan 34</li>
+      <li>PT Sinar Inti Maju: Rp 9,81 triliun (12%), satu-satunya pelanggan di atas 10%</li>
+      <li>Pelanggan domestik lain, masing-masing di bawah 10%: Rp 56,54 triliun (67%)</li>
+      <li>Ekspor: Rp 3,54 triliun (4%)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Pembelian logam mulia (terbesar): Rp 60,73 triliun</li><li>Biaya produksi tambang dan pengolahan: Rp 8,29 triliun</li><li>Royalti: Rp 2,04 triliun</li><li>Beban umum dan administrasi: Rp 3,58 triliun</li><li>Penjualan dan pemasaran (logistik, asuransi): Rp 1,71 triliun</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 Rp 84,64 triliun (naik 22,3% dari Rp 69,19 triliun); laba tahun berjalan Rp 7,92 triliun (naik 105,6% dari Rp 3,85 triliun, hasil hitung)</li>
+      <li>Emas Rp 66,47 triliun (78,5%)</li>
+      <li>Bijih nikel Rp 12,75 triliun, feronikel Rp 2,10 triliun, alumina Rp 1,83 triliun, bijih bauksit Rp 1,09 triliun, perak Rp 0,18 triliun, jasa Rp 0,23 triliun</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per produk <span>Rp 84,64 triliun, Catatan 28</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per produk: emas 78,5 persen, bijih nikel 15,1, feronikel 2,5, alumina 2,2, bijih bauksit 1,3, perak dan jasa 0,5">
+      <i class="s1" style="width:78.53%">78,5%</i><i class="s2" style="width:15.07%">15,1%</i><i class="s3" style="width:2.48%"></i><i class="s4" style="width:2.16%"></i><i class="s5" style="width:1.29%"></i><i class="s6" style="width:0.48%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Emas <em>Rp 66,47 triliun</em> (2024: Rp 57,56 triliun)</li>
+      <li><b class="k s2"></b>Bijih nikel <em>Rp 12,75 triliun</em> (2024: Rp 5,37 triliun)</li>
+      <li><b class="k s3"></b>Feronikel <em>Rp 2,10 triliun</em> (2024: Rp 4,13 triliun)</li>
+      <li><b class="k s4"></b>Alumina <em>Rp 1,83 triliun</em> (2024: Rp 1,49 triliun)</li>
+      <li><b class="k s5"></b>Bijih bauksit <em>Rp 1,09 triliun</em> (2024: Rp 0,31 triliun)</li>
+      <li><b class="k s6"></b>Perak <em>Rp 0,18 triliun</em> dan jasa <em>Rp 0,23 triliun</em> (jasa logam mulia Rp 0,19 triliun, jasa lainnya Rp 0,04 triliun)</li>
+    </ul>
+
+    <h2>Revenue stream FY2025 per pelanggan <span>Rp 84,64 triliun, Catatan 28</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per pelanggan: lokal pihak ketiga lain 66,8 persen, lokal berelasi 17,4, PT Sinar Inti Maju 11,6, ekspor 4,2">
+      <i class="s2" style="width:66.8%">66,8%</i><i class="s1" style="width:17.43%">17,4%</i><i class="s4" style="width:11.59%">11,6%</i><i class="s3" style="width:4.18%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s2"></b>Lokal, pihak ketiga lain (masing-masing di bawah 10%) <em>Rp 56,54 triliun</em> (2024: Rp 44,07 triliun)</li>
+      <li><b class="k s1"></b>Lokal, pihak berelasi <em>Rp 14,75 triliun</em> (2024: Rp 8,43 triliun)</li>
+      <li><b class="k s4"></b>PT Sinar Inti Maju <em>Rp 9,81 triliun</em> (turun dari Rp 11,46 triliun)</li>
+      <li><b class="k s3"></b>Ekspor <em>Rp 3,54 triliun</em> (pihak ketiga Rp 3,52 triliun, pihak berelasi Rp 0,02 triliun; 2024: Rp 5,24 triliun)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: pembelian logam mulia 71,8 persen, beban pokok lain bersih 12,1, umum dan administrasi 4,2, penjualan dan pemasaran 2,0, laba usaha 9,9 persen">
+      <i class="c1" style="width:71.75%">71,8%</i><i class="c2" style="width:12.08%">12,1%</i><i class="c3" style="width:4.23%">4,2%</i><i class="c4" style="width:2.02%"></i><i class="c5" style="width:9.92%">9,9%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pembelian logam mulia <em>Rp 60,73 triliun</em> (2024: Rp 55,07 triliun; Catatan 29)</li>
+      <li><b class="k c2"></b>Beban pokok lainnya, bersih <em>Rp 10,23 triliun</em> (2024: Rp 7,62 triliun). Berisi biaya produksi Rp 8,29 triliun, royalti Rp 2,04 triliun, rugi penurunan nilai aset tetap Rp 1,08 triliun, biaya tenaga listrik Rp 0,42 triliun, dikurangi kenaikan persediaan Rp 1,60 triliun (hasil hitung)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp 3,58 triliun</em> (2024: Rp 2,90 triliun; Catatan 30)</li>
+      <li><b class="k c4"></b>Beban penjualan dan pemasaran <em>Rp 1,71 triliun</em> (2024: Rp 0,60 triliun)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 8,40 triliun</em> (2024: Rp 3,00 triliun). Laba kotor Rp 13,68 triliun. Setelah penghasilan keuangan, beban keuangan Rp 0,17 triliun, selisih kurs, bagian laba asosiasi Rp 0,18 triliun, penghasilan operasi lain Rp 0,79 triliun, dan pajak Rp 1,83 triliun, laba tahun berjalan Rp 7,92 triliun</li>
+    </ul>
+
+    <h2>Rincian biaya produksi FY2025 <span>Catatan 29, total Rp 8,29 triliun</span></h2>
+    <div class="bar" role="img" aria-label="Biaya produksi: transportasi dan penambangan bijih 20,9 persen, gaji 12,7, pemakaian bahan 12,1, bahan bakar dan batubara 11,9, listrik dan air 9,7, lainnya 32,7">
+      <i class="c1" style="width:20.89%">21%</i><i class="c2" style="width:12.7%">13%</i><i class="c3" style="width:12.1%">12%</i><i class="c4" style="width:11.92%">12%</i><i class="c6" style="width:9.66%">10%</i><i class="c7" style="width:32.73%">33%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Jasa transportasi dan penambangan bijih <em>Rp 1,73 triliun</em> (2024: Rp 1,34 triliun)</li>
+      <li><b class="k c2"></b>Gaji, upah, bonus, kesejahteraan karyawan <em>Rp 1,05 triliun</em> (Rp 0,90 triliun)</li>
+      <li><b class="k c3"></b>Pemakaian bahan <em>Rp 1,00 triliun</em> (Rp 1,15 triliun)</li>
+      <li><b class="k c4"></b>Bahan bakar dan batubara <em>Rp 0,99 triliun</em> (turun dari Rp 2,05 triliun)</li>
+      <li><b class="k c6"></b>Listrik dan air <em>Rp 0,80 triliun</em> (naik dari Rp 0,22 triliun)</li>
+      <li><b class="k c7"></b>Lainnya <em>Rp 2,71 triliun</em> (hasil hitung: penyusutan Rp 0,70 triliun, reklamasi Rp 0,37 triliun, amortisasi Rp 0,36 triliun, dan pos kecil lain)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian ANTAM per 31 Desember 2025 dan untuk tahun yang berakhir pada tanggal tersebut (laporan auditor independen EY, no. 00403/2.1505/AU.1/02/1833-1/1/III/2026; halaman opini tidak dibaca, jenis opini tidak disebutkan), laporan laba rugi hlm. 4, Catatan 28 hlm. 103 sampai 104, Catatan 29 hlm. 104 sampai 105, Catatan 30 hlm. 106 (halaman cetak). Persentase dan selisih tahun ke tahun adalah hasil hitung dari angka LK. Pemasok pembelian barang di atas 10% penjualan: pihak berelasi Rp 19,72 triliun, Stonex Apac Rp 16,69 triliun, ABC Refinery (Australia) Rp 8,71 triliun, Ashoka Global SG Rp 3,97 triliun.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Merek emas batangan dan fasilitas pemurnian berakreditasi (dari pemberitaan). Laba usaha naik dari Rp 3,00 triliun ke Rp 8,40 triliun, dengan kas dan setara kas yang besar.</div>
+    <div class="b"><h2>Risiko</h2>Harga emas dan komoditas, ketergantungan pada pembelian logam mulia (71,8% pendapatan), kurs USD/IDR, regulasi dan royalti. Laba usaha FY2025 dibantu pembalikan provisi kasus hukum Rp 1,38 triliun di beban umum dan administrasi (2024: tambahan Rp 0,38 triliun) serta imbalan kontinjensi Rp 0,62 triliun di penghasilan operasi lain.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Pemberitaan menyebut laba Rp 7,21 triliun (Katadata) dan Rp 7,92 triliun (Bisnis); LK mencatat laba tahun berjalan konsolidasi Rp 7,92 triliun, bagian pemilik entitas induk belum dibaca. Identitas pihak berelasi pelanggan dan pemasok terbesar belum dibaca (Catatan 34). Kapasitas, jumlah butik, dan kepemilikan MIND ID belum ditemukan. Ada LK interim 30 Juni 2026 yang lebih baru, tidak dipakai di sini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

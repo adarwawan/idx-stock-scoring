@@ -15,6 +15,12 @@ Design rules (each fixes a problem in the first version of the notebook):
 * Growth uses 3-year CAGRs instead of one noisy quarter.
 * Risk is volatility and balance-sheet strength. Liquidity is a screen input.
 * Dividend payout is judged on sustainability, so a 150% payout is a red flag.
+  It is trailing yield x PE, so dividends and earnings are both recent; the last
+  annual report would miss a special dividend paid since.
+* Dividend yield is scored on a typical year (3-year median), so a one-off payout
+  is not mistaken for recurring income. The screen still uses the trailing yield.
+* Market cap is in IDR but about a fifth of IDX companies report in USD, so cash
+  flow is converted with 'FX to IDR' before it is compared with market cap.
 """
 import numpy as np
 import pandas as pd
@@ -30,6 +36,7 @@ WEIGHTS = {
 
 UNKNOWN_SCORE = 30        # what a missing input counts as (below the neutral 50)
 MIN_GROUP = 8             # smaller sectors fall back to market-wide ranks
+MAX_PLAUSIBLE_EV_EBITDA = 1000  # above this, suspect a currency or unit mix-up
 SECTOR_COL = 'NewSectorName'
 FINANCIAL_SECTOR = 'Keuangan'
 
@@ -49,11 +56,11 @@ NUMERIC = [
     'Per', 'Pbr', 'Roe', 'ROA', 'Operating Margin', 'Net Margin', 'EV/EBITDA', 'Beta',
     'BetaOneYear', 'StdevOneYear', 'OneMonth', 'ThreeMonth', 'SixMonth', 'OneYear',
     'Dividend Yield', 'Dividend Yield Calc', 'Payout Ratio', 'Payout Ratio Calc',
-    'Dividend Years 5Y', 'Revenue Growth', 'EPS Growth', 'Revenue CAGR 3Y',
+    'Dividend Typical 3Y', 'Dividend Years 5Y', 'Revenue Growth', 'EPS Growth', 'Revenue CAGR 3Y',
     'Net Income CAGR 3Y', 'Net Income TTM', 'Net Income Years Positive', 'FCF',
     'FCF Margin', 'CFO to Net Income', 'Interest Coverage', 'Debt to Equity',
     'Debt to Equity Calc', 'Liabilities to Equity', 'Net Debt to EBITDA', 'Market Cap', 'Frequency', 'Value',
-    'Free Float Ratio', 'FreeFloatPct',
+    'Free Float Ratio', 'FreeFloatPct', 'FX to IDR',
 ]
 
 
@@ -97,8 +104,25 @@ def _factor(components):
     return blended.fillna(50), coverage.fillna(1.0)
 
 
+def _require_fx(df):
+    """Refuse data where a foreign-currency reporter has no exchange rate."""
+    foreign = df['Financial Currency'].notna() & df['Financial Currency'].ne('IDR')
+    fx = df['FX to IDR'] if 'FX to IDR' in df.columns else pd.Series(np.nan, index=df.index)
+    if (foreign & fx.isna()).any():
+        raise ValueError(f"{int((foreign & fx.isna()).sum())} stocks report in a foreign currency but have "
+                         "no 'FX to IDR' rate. This data predates currency conversion: run `make fetch`.")
+
+
+def _require_typical_dividend(df):
+    """Refuse data fetched before the typical-year dividend was stored."""
+    if 'Dividend Typical 3Y' not in df.columns:
+        raise ValueError("No 'Dividend Typical 3Y' column. This data predates it: run `make fetch`.")
+
+
 def score_universe(raw):
     """Add factor scores, Total Score, coverage and flags to every stock in `raw`."""
+    _require_fx(raw)
+    _require_typical_dividend(raw)
     df = raw.copy()
     for c in NUMERIC:
         if c in df.columns:
@@ -112,9 +136,15 @@ def score_universe(raw):
     # Derived inputs
     df['Leverage'] = df['Debt to Equity Calc'].where(non_fin, df['Liabilities to Equity'])
     df['Dividend Yield Best'] = df['Dividend Yield Calc'].fillna(df['Dividend Yield'])
-    payout = df['Payout Ratio Calc'].fillna(df['Payout Ratio'])
+    # Capped at the trailing yield, so a dividend cut counts at once.
+    typical_yield = df['Dividend Typical 3Y'] / pd.to_numeric(df['Current Price'], errors='coerce') * 100
+    df['Dividend Yield Typical'] = typical_yield.clip(upper=df['Dividend Yield Best']).fillna(df['Dividend Yield Best'])
+    # (dividend / price) x (price / earnings) = dividend / earnings, both trailing.
+    payout = (df['Dividend Yield Best'] / 100 * df['Per'].where(df['Per'] > 0)
+              ).fillna(df['Payout Ratio Calc']).fillna(df['Payout Ratio'])
+    df['Payout Used'] = payout
     df['Momentum 12-1'] = (1 + df['OneYear']) / (1 + df['OneMonth']) - 1
-    df['FCF Yield'] = df['FCF'] / df['Market Cap']
+    df['FCF Yield'] = df['FCF'] * df['FX to IDR'] / df['Market Cap']
     pos = lambda s: s.where(s > 0)  # a negative multiple is a loss, not a cheap stock
 
     quality = {
@@ -131,7 +161,7 @@ def score_universe(raw):
         'Revenue growth': (_rank(df['Revenue Growth']), yes),
     }
     income = {
-        'Dividend yield': (_rank(df['Dividend Yield Best']), yes),
+        'Dividend yield': (_rank(df['Dividend Yield Typical']), yes),
         'Payout sustainability': (_payout_sustainability(payout, df['Dividend Yield Best']), yes),
         'Dividend record': (_rank(df['Dividend Years 5Y']), yes),
     }
@@ -172,6 +202,7 @@ def _flags(df, payout):
         'payout>100%': payout > 1,
         'negative FCF': df['FCF'] < 0,
         'free float<10%': df['FreeFloatPct'] < 10,
+        'check EV/EBITDA': df['EV/EBITDA'].abs() > MAX_PLAUSIBLE_EV_EBITDA,
         'thin data': df['Data Coverage'] < 0.6,
     }
     out = pd.Series('', index=df.index)
@@ -206,7 +237,7 @@ RANK_COLUMNS = [
     'Rank', 'Universe Rank', 'Ticker', 'Sector', 'NewSubSectorName', 'NewSubIndustryName',
     'Total Score', 'Quality Score', 'Valuation Score', 'Growth Score', 'Momentum Score',
     'Risk Score', 'Income Score', 'Data Coverage', 'Flags',
-    'Current Price', 'Market Cap', 'Per', 'Pbr', 'Dividend Yield Best', 'Roe',
+    'Current Price', 'Market Cap', 'Per', 'Pbr', 'Dividend Yield Best', 'Dividend Yield Typical', 'Payout Used', 'Roe',
     'Leverage', 'Revenue CAGR 3Y', 'Net Income CAGR 3Y', 'FCF Margin',
     'Net Debt to EBITDA', 'OneMonth', 'ThreeMonth', 'SixMonth', 'OneYear',
     'BetaOneYear', 'StdevOneYear', 'Frequency', 'Payout Ratio', 'Free Float Ratio',

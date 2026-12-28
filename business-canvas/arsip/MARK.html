@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Canvas MARK</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#4a8f9f}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.c8{background:#7a5c8a}.c9{background:#a0527a}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas MARK</h1>
+  <p class="sub"><b>PT Mark Dynamics Indonesia Tbk (IDX: MARK)</b>, produsen cetakan sarung tangan (glove mould/hand former) dari porselen, berbasis di Tanjung Morawa, Deli Serdang, Sumatera Utara. Angka keuangan FY2025 (tahun yang berakhir 31 Desember 2025) diambil dari Laporan Keuangan Konsolidasian resmi, dalam Rupiah. Informasi non-keuangan dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok bahan baku: HIL (36% dari pembelian 2025) dan IM (27%); pada 2024 IM 38% dan PT ICA 26% (nama lengkap pemasok belum ditemukan)</li>
+      <li>Perusahaan pelayaran dan EMKL untuk pengiriman ekspor</li>
+      <li>Bank pemberi pinjaman (utang bank Rp66,0 miliar per akhir 2025)</li>
+      <li>Mitra minoritas di PT Megah Raya Sumatera (sanitari, 0,80%)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi cetakan sarung tangan porselen</li><li>Memproduksi peralatan rumah dan peralatan pertanian</li><li>Penjualan ekspor, terutama ke Asia</li><li>Pengembangan lini sanitari dan porselen lewat anak usaha</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Pabrik di Medan Star Industrial Estate, Tanjung Morawa</li><li>Anak usaha: PT Berjaya Dynamics Indonesia, PT Agro Dynamics Indo, PT Megah Raya Sumatera</li><li>Tenaga produksi (beban upah pabrik Rp127,4 miliar)</li><li>Kapasitas produksi: belum ditemukan angka resminya</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Cetakan sarung tangan untuk produsen sarung tangan medis dan industri</li>
+      <li>Diversifikasi ke peralatan rumah dan peralatan pertanian</li>
+      <li>Penjualan terutama dalam USD, sehingga melemahnya Rupiah menguntungkan (pemberitaan Kontan)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan langsung dengan produsen sarung tangan</li><li>Pelanggan besar terkonsentrasi: dua pelanggan di atas 10%</li><li>Detail kontrak atau pesanan berulang: belum ditemukan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung, ekspor 77,8% dan lokal 22,2%</li><li>Pengiriman laut lewat EMKL</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Produsen sarung tangan (nitril dan lateks), pasar utama Asia: 77,5% dari penjualan</li>
+      <li>HTG 19,40% dan STG Ltd. 17,83% dari penjualan 2025 (2024: 31,04% dan 19,68%)</li>
+      <li>Pasar lokal untuk peralatan rumah dan pertanian</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku (terbesar): Rp200,6 miliar</li><li>Upah, lembur, dan tunjangan pabrik: Rp127,4 miliar</li><li>Listrik, air, dan gas: Rp42,0 miliar</li><li>Penyusutan pabrik dan kantor</li><li>Beban umum dan administrasi, termasuk cadangan ECL Rp8,1 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan FY2025 Rp837,3 miliar (turun 8,0% dari Rp910,0 miliar), laba tahun berjalan Rp283,9 miliar (turun 0,9% dari Rp286,6 miliar)</li>
+      <li>Cetakan sarung tangan 86,7% dari penjualan</li>
+      <li>Peralatan pertanian 9,7%, peralatan rumah 3,6%</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per produk <span>Rp837,3 miliar, catatan 31</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per produk: cetakan sarung tangan 86,7 persen, peralatan pertanian 9,7, peralatan rumah 3,6">
+      <i class="s1" style="width:86.74%">86,7%</i><i class="s2" style="width:9.66%">9,7%</i><i class="s3" style="width:3.60%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Cetakan sarung tangan <em>Rp726,3 miliar</em> (2024: Rp785,9 miliar). Margin kotor 54,0% (hasil hitung)</li>
+      <li><b class="k s2"></b>Peralatan pertanian <em>Rp80,9 miliar</em> (2024: Rp97,5 miliar). Margin kotor 30,5% (hasil hitung)</li>
+      <li><b class="k s3"></b>Peralatan rumah <em>Rp30,1 miliar</em> (2024: Rp26,6 miliar). Margin kotor 19,4% (hasil hitung)</li>
+    </ul>
+
+    <h2>Revenue stream FY2025 per wilayah <span>catatan 23 dan 31</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per wilayah: ekspor 77,8 persen, lokal 22,2 persen">
+      <i class="s1" style="width:77.82%">77,8%</i><i class="s3" style="width:22.18%">22,2%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Ekspor <em>Rp651,6 miliar</em> (2024: Rp755,9 miliar). Asia Rp649,1 miliar, Amerika Rp2,5 miliar</li>
+      <li><b class="k s3"></b>Lokal <em>Rp185,7 miliar</em> (2024: Rp154,1 miliar, naik 20,5%, hasil hitung)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 24 persen, upah pabrik 15, listrik air gas 5, penyusutan pabrik 2, kemasan 1,5, lainnya 1,5, beban penjualan 1, umum dan administrasi 7, laba usaha 42 persen">
+      <i class="c1" style="width:23.96%">24%</i><i class="c2" style="width:15.21%">15%</i><i class="c3" style="width:5.02%">5%</i><i class="c4" style="width:2.35%"></i><i class="c6" style="width:1.48%"></i><i class="c7" style="width:1.54%"></i><i class="c8" style="width:1.22%"></i><i class="c9" style="width:7.45%">7%</i><i class="c5" style="width:41.77%">42%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pemakaian bahan baku <em>Rp200,6 miliar</em> (2024: Rp222,6 miliar)</li>
+      <li><b class="k c2"></b>Upah, lembur, dan tunjangan pabrik <em>Rp127,4 miliar</em> (2024: Rp132,9 miliar)</li>
+      <li><b class="k c3"></b>Listrik, air, dan gas <em>Rp42,0 miliar</em> (2024: Rp45,8 miliar)</li>
+      <li><b class="k c4"></b>Penyusutan aset tetap (pabrik) <em>Rp19,7 miliar</em></li>
+      <li><b class="k c6"></b>Bahan kemasan <em>Rp12,4 miliar</em></li>
+      <li><b class="k c7"></b>Beban pokok lainnya <em>Rp12,9 miliar</em> (hasil hitung: suku cadang Rp15,5 miliar, pemeliharaan Rp5,2 miliar, lain-lain Rp4,2 miliar, dikurangi kenaikan persediaan barang setengah jadi dan jadi Rp12,0 miliar)</li>
+      <li><b class="k c8"></b>Beban penjualan dan pemasaran <em>Rp10,2 miliar</em></li>
+      <li><b class="k c9"></b>Beban umum dan administrasi <em>Rp62,4 miliar</em> (2024: Rp79,1 miliar, termasuk bonus Rp18,4 miliar yang tidak ada di 2025)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp349,8 miliar</em> (margin 41,8%, hasil hitung). Setelah penghasilan lain neto Rp13,6 miliar dan pajak Rp79,4 miliar, laba tahun berjalan Rp283,9 miliar</li>
+    </ul>
+    <p class="note">Total beban pokok penjualan Rp415,0 miliar (49,6% dari penjualan, 2024: Rp468,3 miliar). Beban pokok + beban usaha Rp72,6 miliar + laba usaha Rp349,8 miliar = penjualan Rp837,3 miliar.</p>
+
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian per 31 Desember 2025 dan 2024 PT Mark Dynamics Indonesia Tbk (diaudit KAP Paul Hadiwinata, Hidajat, Arsono, Retno, Palilingan &amp; Rekan; paragraf opini menyatakan laporan disajikan secara wajar). Laporan laba rugi konsolidasian, catatan 23 (penjualan dan pelanggan di atas 10%), catatan 24 (beban pokok dan pemasok di atas 10%), catatan 25 (beban usaha), catatan 31 (informasi segmen). Angka berlabel "hasil hitung" dihitung sendiri dari angka LK.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Margin laba usaha 41,8% dan margin kotor 49,6% (hasil hitung dari LK). Utang bank kecil dibanding laba: Rp66,0 miliar. Penjualan ekspor dalam USD.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada cetakan sarung tangan (86,7% penjualan) dan pada industri sarung tangan. Konsentrasi pelanggan: dua pelanggan 37,2% penjualan (hasil hitung). Pemasok utama berganti dari tahun ke tahun (HIL dan IM di 2025, IM dan PT ICA di 2024). Penjualan turun 8,0% di 2025. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Nama lengkap pelanggan HTG, STG Ltd. dan pemasok HIL, IM tidak dijelaskan di LK. Kapasitas produksi, jumlah pelanggan, dan pangsa pasar global belum ditemukan dari sumber resmi (sumber pemberitaan menyebut pangsa pasar 42%, belum diverifikasi). Sudah ada LK kuartal I dan semester I 2026, tidak dipakai di halaman ini. Pemberitaan Kontan (8 Mei 2026): target laba bersih 2026 Rp340 miliar dan ekspor di atas 80% penjualan, tidak cocok persis dengan LK FY2025 (ekspor 77,8%), kemungkinan beda periode atau basis.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

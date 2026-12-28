@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Canvas TOTL</title>
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas TOTL</h1>
+  <p class="sub"><b>PT Total Bangun Persada Tbk (IDX: TOTL)</b>, kontraktor utama bangunan gedung di Indonesia. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) diambil dari Laporan Keuangan Konsolidasi resmi, dalam Rupiah. Kontrak baru dan target dari pemberitaan Kontan; uraian bisnis dari LK dan situs perusahaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Mitra KSO proyek: Shimizu dan Takenaka (laba proyek ventura bersama Rp 37,0 miliar di 2025)</li>
+      <li>Subkontraktor dan pemasok material (uang muka subkontraktor tercatat di neraca; daftar pemasok di atas 10% belum ditemukan)</li>
+      <li>Bank, termasuk pengaturan pembiayaan pemasok</li>
+      <li>Pemilik proyek yang berulang, mis. pengembang dan operator pusat data</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memenangkan tender dan kontrak</li><li>Membangun gedung sebagai kontraktor utama atau design and build</li><li>Value engineering dan target cost</li><li>Mengelola subkontraktor, K3, dan mutu</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Rekam jejak sejak berdiri 1970</li><li>474 karyawan per 31 Des 2025 (2024: 503)</li><li>Kas dan setara kas Rp 1.099,7 miliar</li><li>Peralatan proyek dan sistem TI (capex 2026 sekitar Rp 10 miliar, target perusahaan)</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Penyelesaian gedung kompleks: pusat data, industri, hotel, perkantoran, rumah sakit</li>
+      <li>Efisiensi biaya lewat value engineering dan model target cost</li>
+      <li>Mutu, K3, dan konstruksi hijau (klaim situs perusahaan)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak proyek per proyek, pelanggan berulang</li><li>Tim proyek khusus per pemilik</li><li>Sebagian proyek lewat tender</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Tender dan penawaran langsung ke pemilik proyek</li><li>Hubungan jangka panjang dengan pengembang swasta</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pusat data: PT STT GDC Indonesia 20,6% dari pendapatan 2025 (2024: 4,8%)</li>
+      <li>Pengembang properti dan kawasan: PT Pembangunan Property Nusantara 5,6%, PT Batamindo Investment Cakrawala 2,9%</li>
+      <li>Industri, hospitality, utilitas, sekolah, rumah sakit (dari pemberitaan dan situs, tanpa angka resmi per segmen)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban kontrak konstruksi (subkontraktor, material, tenaga kerja proyek): 80,7% dari pendapatan</li>
+      <li>Beban umum dan administrasi, terbesar gaji dan tunjangan</li>
+      <li>Pajak final atas jasa konstruksi</li>
+      <li>Penyisihan penurunan nilai piutang dan aset kontrak</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 Rp 3.901,5 miliar (naik 26,4% dari Rp 3.087,7 miliar). Laba tahun berjalan Rp 414,5 miliar (naik 56,1% dari Rp 265,5 miliar)</li>
+      <li>Jasa konstruksi Rp 3.884,5 miliar (99,6%)</li>
+      <li>Sewa properti dan peralatan serta jasa manajemen Rp 16,9 miliar (0,4%)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp 3.901,5 miliar, per pelanggan (catatan 30)</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: PT STT GDC Indonesia 20,6 persen, PPN 5,6, Batamindo 2,9, D&C Engineering 1,7, pelanggan lain 68,9, sewa dan lainnya 0,4 persen">
+      <i class="s1" style="width:20.55%">21%</i><i class="c1" style="width:5.61%">6%</i><i class="c2" style="width:2.88%"></i><i class="c4" style="width:1.68%"></i><i class="s3" style="width:68.85%">69%</i><i class="c5" style="width:0.43%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>PT STT GDC Indonesia <em>Rp 801,7 miliar</em> (2024: Rp 147,2 miliar)</li>
+      <li><b class="k c1"></b>PT Pembangunan Property Nusantara <em>Rp 218,9 miliar</em> (2024: Rp 713,2 miliar, 23,1% penjualan)</li>
+      <li><b class="k c2"></b>PT Batamindo Investment Cakrawala <em>Rp 112,2 miliar</em> (2024: Rp 510,5 miliar)</li>
+      <li><b class="k c4"></b>PT D&amp;C Engineering Company <em>Rp 65,7 miliar</em> (2024: Rp 310,8 miliar)</li>
+      <li><b class="k s3"></b>Pelanggan lain-lain (jasa konstruksi) <em>Rp 2.686,0 miliar</em> (2024: Rp 1.384,5 miliar)</li>
+      <li><b class="k c5"></b>Pendapatan lainnya: sewa properti Rp 13,5 miliar, sewa peralatan Rp 2,9 miliar, jasa manajemen Rp 0,5 miliar <em>Rp 16,9 miliar</em></li>
+      <li>Pelanggan di atas 10% dari pendapatan: hanya PT STT GDC Indonesia (20,55%). Lima pelanggan utama yang disebut LK berjumlah 30,7% (2024: 54,5%), jadi konsentrasi turun tetapi kini bergeser ke satu pelanggan.</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan (hasil hitung dari LK)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 80,7 persen, umum dan administrasi 7,2, pajak 2,7, laba tahun berjalan 10,6 persen">
+      <i class="c1" style="width:80.75%">81%</i><i class="c2" style="width:7.22%">7%</i><i class="c3" style="width:2.69%"></i><i class="c5" style="width:10.62%">11%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok pendapatan <em>Rp 3.150,3 miliar</em> (2024: Rp 2.540,7 miliar, 82,3% pendapatan; naik 24,0%). Isinya hampir seluruhnya beban kontrak konstruksi Rp 3.124,1 miliar</li>
+      <li><b class="k c2"></b>Beban umum dan administrasi <em>Rp 281,7 miliar</em> (2024: Rp 225,5 miliar, naik 24,9%). Gaji dan tunjangan Rp 236,8 miliar</li>
+      <li><b class="k c3"></b>Pajak: pajak final Rp 102,1 miliar (2,6%) dan pajak penghasilan kini Rp 2,6 miliar (0,1%)</li>
+      <li><b class="k c5"></b>Laba tahun berjalan <em>Rp 414,5 miliar</em> (2024: Rp 265,5 miliar, 8,6% pendapatan). Laba kotor Rp 751,2 miliar, margin 19,3% (2024: 17,7%)</li>
+      <li>Persentase di atas berjumlah 101,3% karena ditambah dua pos di luar usaha inti: laba proyek ventura bersama Rp 37,0 miliar (0,9%) dan pendapatan lain-lain Rp 164,3 miliar dikurangi beban lain-lain Rp 151,6 miliar, neto Rp 12,7 miliar (0,3%). Pendapatan lain-lain 2025 memuat pemulihan penyisihan Rp 56,6 miliar, bunga Rp 48,2 miliar, hasil obligasi Rp 38,8 miliar. Beban lain-lain memuat penyisihan penurunan nilai piutang dan aset kontrak Rp 101,4 miliar (2024: Rp 54,3 miliar).</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasi 31 Desember 2025 dan 2024, TOTL FY 2025 (disajikan 12 Maret 2026), laba rugi hlm. 5, catatan 1 (hlm. 10 dan 11), catatan 30 (hlm. 85), catatan 31 dan 32 (hlm. 86), catatan 33 dan 34 (hlm. 87), catatan 35. Nomor halaman adalah halaman cetak. Satuan LK ribuan Rupiah, ditampilkan dalam miliar Rupiah. Halaman laporan auditor tidak dibaca, jadi opini auditor tidak disebut. Persentase dan margin adalah hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Pendapatan naik 26,4% dan laba naik 56,1% di 2025. Margin laba kotor naik ke 19,3%. Kas dan setara kas Rp 1.099,7 miliar. Kontrak baru 2025 sekitar Rp 6,87 triliun, di atas target awal Rp 5 triliun (Kontan, 16 Maret 2026).</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan bergantung pada proyek yang berganti-ganti: pelanggan terbesar 2024 turun dari 23,1% ke 5,6% dalam setahun, sementara satu pelanggan pusat data kini 20,6%. Penyisihan penurunan nilai piutang dan aset kontrak naik hampir dua kali lipat ke Rp 101,4 miliar. Beban pokok dan beban umum naik sekitar 24 sampai 25%. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Backlog atau order book belum ditemukan di sumber yang dibaca. Pemasok material di atas 10% belum ditemukan. Rincian pendapatan per sektor (pusat data, hotel, industri, dll.) tidak ada di LK, hanya per pelanggan. Judul artikel Kontan menyebut target pendapatan Rp 3,8 triliun untuk 2028, isinya untuk 2026; target 2026 berubah antar artikel (Rp 3,8 triliun pada Des 2025, Rp 3,9 triliun pada Juni 2026). Laporan lebih baru (kuartal 2026) ada tetapi belum dipakai di halaman ini.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

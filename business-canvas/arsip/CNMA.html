@@ -1,0 +1,145 @@
+<title>Business Canvas CNMA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas CNMA</h1>
+  <p class="sub"><b>PT Nusantara Sejahtera Raya Tbk (IDX: CNMA)</b>, operator bioskop Cinema XXI, The Premiere, dan IMAX di Indonesia. Angka keuangan FY2025 (rupiah, dalam jutaan di LK, ditampilkan dalam Rp miliar) dari Laporan Keuangan Konsolidasian tahun yang berakhir 31 Desember 2025. Jumlah layar, penonton, dan harga tiket dari rilis kinerja perusahaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemilik dan importir film dengan bagi hasil 50% dari penjualan tiket setelah pajak hiburan (catatan 22): Kharisma Starvision Plus, MD Entertainment, Falcon Pictures, Rapi Film, Akal Andal Aksara, Dee Sukses Indonesia, Omega Film</li>
+      <li>Pemasok peralatan bioskop: PT Megatech Engineering (catatan 22)</li>
+      <li>Pemilik gedung dan mal (sewa), termasuk pihak berelasi</li>
+      <li>Pemasok makanan dan minuman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memutar film dan mengoperasikan bioskop</li><li>Menjual makanan dan minuman</li><li>Menjual iklan layar dan platform digital (aplikasi m.tix)</li><li>Membuka bioskop dan layar baru</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>1.388 layar di 267 bioskop per 31 Des 2025 (rilis perusahaan)</li><li>Merek Cinema XXI, The Premiere, IMAX</li><li>Dolby Atmos di 86 layar</li><li>Aplikasi m.tix dan data pelanggan</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pengalaman menonton film dengan jaringan terluas di Indonesia</li>
+      <li>Format premium (The Premiere, IMAX, Dolby Atmos)</li>
+      <li>Paket tiket plus makanan dan minuman lewat m.tix</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Transaksi mandiri lewat aplikasi dan loket</li><li>Bundling tiket dan F&amp;B di m.tix (2025)</li><li>Layanan di tempat</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Aplikasi m.tix</li><li>Loket di bioskop</li><li>56 kota dan 30 kabupaten (rilis perusahaan)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Penonton umum, 85 juta penonton pada 2025 (rilis perusahaan)</li>
+      <li>Tidak ada pelanggan di atas 10% dari pendapatan (catatan 15)</li>
+      <li>Pengiklan dan merek (pendapatan iklan Rp122,9 miliar)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban penayangan film (bagi hasil)</li><li>Beban operasional: karyawan, perbaikan, utilitas, sewa</li><li>Penyusutan aset tetap</li><li>Beban makanan dan minuman</li><li>Beban keuangan neto Rp72,9 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan FY2025 Rp5.860,4 miliar (2024: Rp5.711,8 miliar, naik 2,6%), laba tahun berjalan Rp776,2 miliar (2024: Rp802,5 miliar), laba pemilik entitas induk Rp704,8 miliar</li>
+      <li>Tiket Rp3.564,5 miliar dan makanan dan minuman Rp1.997,9 miliar</li>
+      <li>Iklan, platform digital, acara dan lainnya</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp5.860,4 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: tiket 61 persen, makanan dan minuman 34, iklan 2, digital 2, acara dan lainnya 1 persen">
+      <i class="s1" style="width:60.82%">61%</i><i class="s3" style="width:34.09%">34%</i><i class="c6" style="width:2.1%"></i><i class="c7" style="width:2.46%"></i><i class="c4" style="width:0.53%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Tiket <em>Rp3.564,5 miliar</em> (2024: Rp3.543,7 miliar)</li>
+      <li><b class="k s3"></b>Makanan dan minuman <em>Rp1.997,9 miliar</em> (2024: Rp1.933,1 miliar)</li>
+      <li><b class="k c6"></b>Iklan <em>Rp122,9 miliar</em> (2024: Rp93,9 miliar)</li>
+      <li><b class="k c7"></b>Digital platform <em>Rp143,9 miliar</em> (2024: Rp107,3 miliar)</li>
+      <li><b class="k c4"></b>Acara dan pendapatan lainnya <em>Rp31,2 miliar</em> (2024: Rp33,8 miliar)</li>
+    </ul>
+
+    <h2>Pendapatan per wilayah FY2025 <span>catatan 21, total yang dapat diatribusikan Rp5.571,0 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Wilayah: Jabodetabek 41 persen, Jawa di luar Jabodetabek 23, luar Jawa 36 persen">
+      <i class="s1" style="width:41.42%">41%</i><i class="s3" style="width:22.62%">23%</i><i class="c2" style="width:35.96%">36%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Jabodetabek <em>Rp2.307,5 miliar</em> (2024: Rp2.182,7 miliar)</li>
+      <li><b class="k s3"></b>Jawa kecuali Jabodetabek <em>Rp1.260,1 miliar</em> (2024: Rp1.232,2 miliar)</li>
+      <li><b class="k c2"></b>Luar Jawa <em>Rp2.003,3 miliar</em> (2024: Rp2.069,1 miliar). Persentase hasil hitung dari total yang dapat diatribusikan</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan (hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: film 30 persen, operasional 29, penyusutan 14, makanan dan minuman 9, lainnya 1, laba usaha 18 persen">
+      <i class="c1" style="width:30.41%">30%</i><i class="c2" style="width:29.05%">29%</i><i class="c3" style="width:13.51%">14%</i><i class="c4" style="width:8.91%">9%</i><i class="c6" style="width:0.59%"></i><i class="c5" style="width:17.53%">18%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban penayangan film <em>Rp1.782,2 miliar</em> (2024: Rp1.771,9 miliar)</li>
+      <li><b class="k c2"></b>Beban operasional di luar penyusutan <em>Rp1.702,4 miliar</em> (naik 5,6% dari Rp1.612,1 miliar)</li>
+      <li><b class="k c3"></b>Penyusutan aset tetap <em>Rp792,0 miliar</em> (2024: Rp757,5 miliar)</li>
+      <li><b class="k c4"></b>Beban makanan dan minuman <em>Rp522,4 miliar</em> (2024: Rp506,3 miliar)</li>
+      <li><b class="k c6"></b>Beban penyediaan digital Rp31,5 miliar dan lainnya Rp2,7 miliar (digabung, 0,6%)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp1.050,6 miliar</em> (2024: Rp1.055,9 miliar), sudah termasuk pendapatan lainnya neto Rp23,3 miliar (dilipat ke segmen ini, bar menampilkan 17,5% sebelum pos itu). Setelah beban keuangan neto Rp72,9 miliar dan pajak Rp201,4 miliar, laba Rp776,2 miliar</li>
+    </ul>
+
+    <h2>Rincian beban operasional FY2025 <span>catatan 16, total Rp1.702,4 miliar (persen dari beban operasional, hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Beban operasional: karyawan 39 persen, perbaikan 19, utilitas 15, sewa 9, pajak 7, lainnya 10 persen">
+      <i class="c1" style="width:39.35%">39%</i><i class="c2" style="width:19.42%">19%</i><i class="c3" style="width:15.21%">15%</i><i class="c4" style="width:8.94%">9%</i><i class="c6" style="width:6.58%">7%</i><i class="c7" style="width:10.5%">10%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Kompensasi karyawan <em>Rp670,0 miliar</em> (2024: Rp628,4 miliar)</li>
+      <li><b class="k c2"></b>Perbaikan dan pemeliharaan <em>Rp330,5 miliar</em> (2024: Rp275,1 miliar)</li>
+      <li><b class="k c3"></b>Utilitas <em>Rp259,0 miliar</em> (2024: Rp264,9 miliar)</li>
+      <li><b class="k c4"></b>Sewa <em>Rp152,2 miliar</em> (2024: Rp145,4 miliar)</li>
+      <li><b class="k c6"></b>Perpajakan <em>Rp112,1 miliar</em> (2024: Rp113,5 miliar)</li>
+      <li><b class="k c7"></b>Lainnya <em>Rp178,7 miliar</em> (hasil hitung: kantor, transportasi, asuransi, jasa manajemen dan profesional, komunikasi, promosi, amortisasi, lain-lain)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Nusantara Sejahtera Raya Tbk dan Entitas Anak, 31 Desember 2025 dan 2024 (file CNMA_Q4_2025.pdf; status audit dan opini auditor tidak dibaca), laba rugi hlm. 3 dan 4, catatan 15 dan 16 hlm. 37, catatan 21 hlm. 46, catatan 22. EBITDA Rp1.846,1 miliar dan EPS Rp8,53 dari LK (catatan 19 dan 18). Layar, bioskop, penonton, harga tiket rata-rata Rp46.057 (naik 3,0%), dan belanja F&amp;B per penonton Rp25.814 dari rilis kinerja Cinema XXI (cinema21.co.id), bukan dari LK.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Jaringan 1.388 layar di 267 bioskop. Pendapatan tidak terkonsentrasi: tidak ada pelanggan di atas 10%. Laba usaha tetap Rp1.050,6 miliar meski pendapatan naik 2,6%.</div>
+    <div class="b"><h2>Risiko</h2>Bagi hasil film 50% dari tiket membuat beban film (Rp1.782,2 miliar) bergantung pada jadwal dan kualitas film. Beban operasional naik 5,6% lebih cepat dari pendapatan. Penyusutan Rp792,0 miliar (13,5% pendapatan).</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Laba Rp776,2 miliar (total) dan Rp704,8 miliar (pemilik induk) sama-sama benar; berita menyebut keduanya. Rilis perusahaan menyebut 56 kota dan 30 kabupaten, bagian profil situs menyebut 55 kota per 18 Des 2025. Jumlah karyawan dan pemegang saham pengendali belum ditemukan.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

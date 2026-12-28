@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Business Canvas SIDO</title>
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas SIDO</h1>
+  <p class="sub"><b>PT Industri Jamu dan Farmasi Sido Muncul Tbk (IDX: SIDO)</b>, produsen jamu, suplemen, makanan dan minuman, serta farmasi, berkantor pusat di Semarang. Angka keuangan FY2025 (tahun berakhir 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi, auditor KAP Purwanto Susanti dan Surja (EY), opini wajar dalam semua hal yang material. Satuan Rp juta. Info pasar dan ekspor dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Distributor afiliasi (pihak berelasi): PT Muncul Anugerah Sakti, PT Bina Abadi Sentosa, PT Sama Samo Mekar, PT Surya Sinar Berlian, PT Mas Asih, PT Bintang Mega Mandiri, dan lainnya (catatan 31)</li>
+      <li>PT Muncul Putra Offset: pemasok kemasan, pembelian Rp232.940 juta (hasil LK catatan 31)</li>
+      <li>PT Muncul Armada Raya: angkutan (Rp19.003 juta)</li>
+      <li>Pemasok bahan baku: tidak ada pemasok di atas 10% dari penjualan (catatan 23)</li>
+      <li>PT Hotel Candi Baru: pemegang saham pengendali 77,59%</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi jamu, suplemen, makanan dan minuman, dan farmasi</li><li>Beriklan dan promosi merek</li><li>Mengelola distribusi nasional dan ekspor</li><li>Pengembangan produk baru</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Merek: Tolak Angin, Kuku Bima (disebut di pemberitaan ekspor)</li><li>Pabrik di Kabupaten Semarang (Bergas), utilisasi sekitar 60% menurut pemberitaan</li><li>Aset tetap dan persediaan (persediaan akhir bahan baku Rp303.224 juta)</li><li>Kas dan investasi dari arus kas internal</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Produk herbal dan jamu bermerek yang dikenal luas</li>
+      <li>Rangkaian produk: jamu dan suplemen, makanan dan minuman, farmasi</li>
+      <li>Margin kotor tinggi: 58,0% (hasil hitung)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan jangka panjang dengan distributor</li><li>Pembangunan merek lewat iklan dan promosi (Rp426.073 juta)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Distributor afiliasi: 48,8% dari penjualan (hasil hitung dari catatan 22 dan 31)</li><li>Distributor dan pelanggan pihak ketiga: sisanya, tidak ada pelanggan individual di atas 10%</li><li>Ekspor ke sekitar 30 negara (pemberitaan)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Konsumen umum di Indonesia melalui distributor dan ritel (rincian konsumen akhir belum ditemukan)</li>
+      <li>Pasar ekspor: kontribusi 9,7% dari penjualan sembilan bulan 2025, target 15 sampai 17% dalam 3 sampai 5 tahun (pemberitaan, bukan LK)</li>
+      <li>Malaysia, Filipina, Nigeria, rencana Indochina dan Afrika</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp1.714.566 juta (42,0% penjualan), terutama bahan baku</li><li>Iklan dan promosi Rp426.073 juta (10,4% penjualan)</li><li>Gaji dan tunjangan (pabrik, penjualan, administrasi)</li><li>Penyusutan dan pemeliharaan mesin</li><li>Pajak penghasilan Rp345.216 juta</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan FY2025 Rp4.079.659 juta (naik 4,1% dari Rp3.919.084 juta, hasil hitung)</li>
+      <li>Laba tahun berjalan Rp1.229.202 juta (naik 5,0% dari Rp1.171.026 juta, hasil hitung), laba per saham Rp41,36</li>
+      <li>Jamu dan suplemen, makanan dan minuman, farmasi</li>
+      <li>Dividen interim 2025 Rp22 per saham (Rp647.574 juta), catatan 20</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per lini produk <span>Rp4.079.659 juta, catatan 22</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: jamu herbal dan suplemen 61,2 persen, makanan dan minuman 35,7 persen, farmasi 3,1 persen">
+      <i class="s1" style="width:61.2%">61%</i><i class="s2" style="width:35.7%">36%</i><i class="s3" style="width:3.1%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Jamu herbal dan suplemen <em>Rp2.495.367 juta</em> (2024: Rp2.488.082 juta)</li>
+      <li><b class="k s2"></b>Makanan dan minuman <em>Rp1.456.020 juta</em> (2024: Rp1.303.545 juta, naik 11,7%, hasil hitung). Sumber utama pertumbuhan penjualan</li>
+      <li><b class="k s3"></b>Farmasi <em>Rp128.272 juta</em> (2024: Rp127.457 juta)</li>
+    </ul>
+
+    <h2>Revenue stream FY2025 per jenis pelanggan <span>catatan 22 dan 31</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: pihak berelasi 48,8 persen, pihak ketiga 51,2 persen">
+      <i class="s1" style="width:48.8%">48,8%</i><i class="s3" style="width:51.2%">51,2%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Pihak berelasi (distributor afiliasi) <em>Rp1.991.763 juta</em> (2024: Rp1.972.548 juta, 50,3%)</li>
+      <li><b class="k s3"></b>Pihak ketiga <em>Rp2.087.896 juta</em> (hasil hitung: penjualan dikurangi pihak berelasi)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 42,0 persen, penjualan dan pemasaran 15,0, umum dan administrasi 5,7, laba usaha 37,3 persen">
+      <i class="c1" style="width:42%">42%</i><i class="c2" style="width:15%">15%</i><i class="c3" style="width:5.7%">6%</i><i class="c5" style="width:37.3%">37%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp1.714.566 juta</em> (2024: Rp1.618.095 juta). Laba bruto Rp2.365.093 juta</li>
+      <li><b class="k c2"></b>Beban penjualan dan pemasaran <em>Rp610.767 juta</em> (2024: Rp626.215 juta, turun 2,5%, hasil hitung)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp230.977 juta</em> (2024: Rp200.674 juta, naik 15,1%, hasil hitung)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp1.544.117 juta</em> (37,8% penjualan). Bar menampilkan Rp1.523.349 juta (37,3%), karena pendapatan lain-lain bersih Rp20.768 juta (Rp22.526 juta dikurangi beban lain-lain Rp1.758 juta) dilipat dan tidak digambar</li>
+      <li>Di bawah laba usaha: penghasilan keuangan Rp30.995 juta, biaya keuangan Rp694 juta, laba sebelum pajak Rp1.574.418 juta, pajak Rp345.216 juta, laba bersih Rp1.229.202 juta</li>
+    </ul>
+
+    <h2>Komposisi biaya produksi FY2025 <span>catatan 23 dan 24, total Rp1.752.406 juta</span></h2>
+    <div class="bar" role="img" aria-label="Biaya produksi: bahan baku 75,8 persen, upah langsung 10,3, overhead 13,9 persen">
+      <i class="c1" style="width:75.8%">76%</i><i class="c2" style="width:10.3%">10%</i><i class="c3" style="width:13.9%">14%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku digunakan <em>Rp1.328.769 juta</em> (2024: Rp1.226.317 juta). Pembelian Rp1.324.024 juta</li>
+      <li><b class="k c2"></b>Upah langsung <em>Rp179.896 juta</em> (2024: Rp168.843 juta)</li>
+      <li><b class="k c3"></b>Beban produksi tidak langsung <em>Rp243.741 juta</em>: penyusutan Rp97.814 juta, gaji Rp48.474 juta, utilitas dan bahan bakar Rp38.787 juta, pemeliharaan mesin Rp18.860 juta</li>
+      <li>Total beban pokok Rp1.714.566 juta setelah perubahan persediaan barang dalam proses dan barang jadi (hasil hitung dari catatan 23)</li>
+    </ul>
+
+    <h2>Beban penjualan dan pemasaran FY2025 <span>catatan 25, total Rp610.767 juta</span></h2>
+    <div class="bar" role="img" aria-label="Beban penjualan: iklan dan promosi 69,8 persen, gaji 13,5, ongkos angkut 7,7, lain-lain 9,1 persen">
+      <i class="c1" style="width:69.8%">70%</i><i class="c2" style="width:13.5%">14%</i><i class="c3" style="width:7.7%">8%</i><i class="c4" style="width:9%">9%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Iklan dan promosi <em>Rp426.073 juta</em> (2024: Rp456.881 juta, turun 6,7%, hasil hitung)</li>
+      <li><b class="k c2"></b>Gaji dan tunjangan <em>Rp82.181 juta</em></li>
+      <li><b class="k c3"></b>Ongkos angkut <em>Rp47.099 juta</em></li>
+      <li><b class="k c4"></b>Lain-lain <em>Rp55.414 juta</em> (sewa, perjalanan dinas, penyusutan, lain-lain; hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Industri Jamu dan Farmasi Sido Muncul Tbk dan entitas anaknya, 31 Desember 2025 (diaudit EY, opini wajar halaman i laporan auditor), laba rugi hlm. 3 dan catatan 22 (penjualan, hlm. 71), 23 dan 24 (hlm. 72), 25 (hlm. 73), 31 (pihak berelasi, hlm. 75 sampai 76), 18 sampai 20 (ekuitas dan dividen, hlm. 66 sampai 71). Persentase dan selisih tahunan adalah hasil hitung. Diunduh dari investor.sidomuncul.co.id.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Margin kotor 58,0% dan margin usaha 37,8% (hasil hitung). Neraca kuat: liabilitas Rp561.441 juta terhadap ekuitas Rp3.120.434 juta. Laba naik meski penjualan tumbuh tipis, dengan beban pemasaran turun.</div>
+    <div class="b"><h2>Risiko</h2>Hampir separuh penjualan ke distributor afiliasi (48,8%), jadi ketergantungan pada satu jaringan terkait. Bahan baku 76% dari biaya produksi. Beban umum dan administrasi naik 15,1%. Pertumbuhan jamu dan suplemen nyaris datar (0,3%, hasil hitung).</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kontribusi ekspor 9,7% (sembilan bulan 2025) berasal dari pemberitaan, bukan LK. Kapasitas pabrik, jumlah karyawan, jumlah distributor dan gerai belum ditemukan. Liputan pers menyebut pabrik di Semarang, sedangkan kop LK mencantumkan Bergas, Kabupaten Semarang. Sumber: Bisnis.com, Kontan, BCA Sekuritas. Bukan saran investasi.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>

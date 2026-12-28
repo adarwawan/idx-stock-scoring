@@ -1,0 +1,131 @@
+<title>Business Canvas GJTL</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas GJTL</h1>
+  <p class="sub"><b>PT Gajah Tunggal Tbk (IDX: GJTL)</b>, produsen ban terintegrasi (merek GT Radial, Giti, GT Bias, IRC, Zeneos). Angka keuangan dari ringkasan Laporan Keuangan Konsolidasian resmi <b>semester I 2026 (30 Juni 2026)</b> dan FY2025, dalam Rp juta. Informasi non-keuangan dari situs perusahaan dan pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Pemasok bahan baku ban (karet alam dan sintetis, carbon black, kord; harga bahan baku naik dua digit pada 2026 menurut pemberitaan)</li>
+      <li>Pihak berelasi: piutang usaha pihak berelasi Rp 3.471,4 miliar per 30 Jun 2026 (catatan 7 dan 36), identitas rinci belum ditemukan</li>
+      <li>Pabrikan kendaraan (OEM) dan dealer</li><li>Pemberi pinjaman bank</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi ban kendaraan penumpang, truk, dan sepeda motor</li><li>Riset dan pengembangan produk baru</li><li>Distribusi dan penjualan domestik dan ekspor</li><li>Pengelolaan persediaan dan bahan baku</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Aset tetap bersih Rp 11,28 triliun (30 Jun 2026)</li><li>Persediaan bersih Rp 2,91 triliun</li><li>Merek GT Radial, Giti, IRC, Zeneos, GT Bias</li><li>Kapasitas pabrik: belum ditemukan</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Rangkaian ban lengkap dari ban harian sampai ultra high performance dan rugged terrain (Giti Xcursion RT)</li>
+      <li>Merek lokal dengan jangkauan ekspor ke lebih dari 100 negara (klaim perusahaan)</li>
+      <li>Harga bersaing; kenaikan bahan baku tidak sepenuhnya dibebankan ke konsumen</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Jaminan penyalur (dealers' guarantee) Rp 985,7 miliar: hubungan berbasis dealer</li><li>Promosi dan pameran otomotif (GIIAS, Jakarta Fair)</li><li>Penjualan ke OEM: porsi belum ditemukan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Jaringan penyalur dan dealer ban</li><li>Penjualan langsung ke OEM dan ekspor</li><li>Pameran dan kanal merek</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pasar penggantian (replacement) dan pabrikan kendaraan</li>
+      <li>Pelanggan domestik dan ekspor</li>
+      <li>Porsi OEM vs replacement, domestik vs ekspor, dan pelanggan di atas 10%: belum ditemukan (ringkasan LK tidak memuat catatan penjualan)</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan 78,9% dari penjualan (terbesar)</li><li>Beban penjualan 5,4% dan umum administrasi 4,3%</li><li>Beban keuangan Rp 194,5 miliar (turun dari Rp 241,5 miliar)</li><li>Pajak penghasilan Rp 217,2 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto 6M 2026 Rp 8.999,3 miliar (naik 5,6% dari Rp 8.520,9 miliar)</li>
+      <li>Laba bersih 6M 2026 Rp 796,4 miliar (naik 76,8% dari Rp 450,5 miliar); EPS Rp 229 vs Rp 129</li>
+      <li>FY2025: penjualan Rp 17.664,2 miliar, laba bersih Rp 1.243,2 miliar</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream <span>Rp 8.999,3 miliar, 6M 2026</span></h2>
+    <ul class="legend">
+      <li>Rincian penjualan per segmen, geografi, atau pelanggan <b>belum ditemukan</b>: dokumen resmi yang tersedia hanya 3 halaman (posisi keuangan dan laba rugi), tanpa catatan 28 (penjualan). Bar revenue tidak dibuat karena tidak ada angka resmi.</li>
+      <li>Penjualan neto 6M 2026 <em>Rp 8.999.302 juta</em> (6M 2025: Rp 8.520.902 juta). FY2025 <em>Rp 17.664.196 juta</em> (FY2024: Rp 18.029.150 juta, turun 2,0% hasil hitung)</li>
+      <li>Piutang usaha pihak berelasi Rp 3.471.426 juta dari total Rp 5.231.647 juta (66%, hasil hitung) per 30 Jun 2026</li>
+    </ul>
+
+    <h2>Cost stream 6M 2026 <span>sebagai bagian dari penjualan (hasil hitung dari LK)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 78,9 persen, penjualan 5,4, umum dan administrasi 4,3, pajak 2,4, beban keuangan bersih 0,2, laba bersih 8,8 persen">
+      <i class="c1" style="width:78.87%">78,9%</i><i class="c2" style="width:5.37%">5%</i><i class="c3" style="width:4.33%"></i><i class="c4" style="width:0.17%"></i><i class="c6" style="width:2.41%"></i><i class="c5" style="width:8.85%">8,8%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp 7.097.250 juta</em> (6M 2025: Rp 6.931.744 juta). Laba kotor Rp 1.902.052 juta, margin 21,1% vs 18,7%</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp 483.367 juta</em> (Rp 478.812 juta)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp 390.117 juta</em> (Rp 376.096 juta)</li>
+      <li><b class="k c4"></b>Beban keuangan dikurangi pendapatan non-operasional lain <em>Rp 15.035 juta</em> (hasil hitung: beban keuangan Rp 194.450 juta dikurangi kurs Rp 115.334 juta, asosiasi Rp 20.905 juta, bunga Rp 8.410 juta, lain-lain Rp 34.766 juta)</li>
+      <li><b class="k c6"></b>Beban pajak <em>Rp 217.168 juta</em> (laba sebelum pajak Rp 1.013.533 juta)</li>
+      <li><b class="k c5"></b>Laba bersih <em>Rp 796.365 juta</em> (6M 2025: Rp 450.503 juta). Lonjakan ditopang margin kotor lebih tinggi, beban keuangan lebih rendah, dan keuntungan kurs Rp 115,3 miliar (vs Rp 36,9 miliar)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>pembanding tahunan, Rp 17.664.196 juta</span></h2>
+    <div class="bar" role="img" aria-label="FY2025: beban pokok 79,9 persen, penjualan 5,6, umum 4,4, beban keuangan bersih 0,9, pajak 2,2, laba bersih 7,0 persen">
+      <i class="c1" style="width:79.89%">79,9%</i><i class="c2" style="width:5.57%">6%</i><i class="c3" style="width:4.39%"></i><i class="c4" style="width:0.94%"></i><i class="c6" style="width:2.17%"></i><i class="c5" style="width:7.04%">7,0%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok <em>Rp 14.111.546 juta</em> (2024: Rp 14.150.111 juta); laba kotor Rp 3.552.650 juta</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp 983.789 juta</em>; <b class="k c3"></b>umum dan administrasi <em>Rp 775.818 juta</em></li>
+      <li><b class="k c4"></b>Beban keuangan bersih dari pos lain <em>Rp 165.948 juta</em> (hasil hitung: beban keuangan Rp 453.799 juta dikurangi kurs 96.030, asosiasi -13.249, bunga 20.789, lain-lain 184.281)</li>
+      <li><b class="k c6"></b>Pajak <em>Rp 383.872 juta</em>; <b class="k c5"></b>laba bersih <em>Rp 1.243.223 juta</em> (2024: Rp 1.186.922 juta)</li>
+    </ul>
+
+    <h2>Neraca 30 Juni 2026 <span>Rp juta, dari laporan posisi keuangan</span></h2>
+    <ul class="legend">
+      <li>Total aset <em>Rp 23.591.378</em> (31 Des 2025: Rp 21.670.885); ekuitas <em>Rp 11.007.883</em>; liabilitas <em>Rp 12.583.495</em></li>
+      <li>Utang bank: jangka pendek 1.136.253 + bagian lancar jangka panjang 692.488 + jangka panjang 3.977.045 = <em>Rp 5.805.786</em> (hasil hitung); kas Rp 859.070</li>
+      <li>Utang bank jangka pendek naik dari Rp 574.790 (akhir 2025); obligasi sebesar Rp 2.890.492 per akhir 2024 sudah tidak ada di akhir 2025</li>
+    </ul>
+    <p class="note">Sumber: ringkasan Laporan Keuangan Konsolidasian PT Gajah Tunggal Tbk dan Entitas Anak, 30 Juni 2026 (hlm. 1 sampai 3, catatan 28 sampai 36) dan 31 Desember 2025 (hlm. 1 sampai 3, catatan 29 sampai 40), keduanya dari gt-tires.com. Status audit atau reviu tidak diperiksa karena halaman opini tidak dibaca. Angka dalam Rp juta persis dari LK; persentase dan penjumlahan adalah hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Merek portofolio luas dan jangkauan ekspor. Margin kotor naik ke 21,1% (6M 2026) dari 18,7%. Beban keuangan turun 19,5% (hasil hitung).</div>
+    <div class="b"><h2>Risiko</h2>Harga karet dan bahan baku turunan minyak, kurs USD/IDR, utang bank Rp 5,8 triliun, konsentrasi piutang ke pihak berelasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Tidak ditemukan: kapasitas pabrik, porsi ekspor/OEM, pelanggan di atas 10%, pemasok utama, rincian pihak berelasi. Laba bersih 6M 2026 sebagian dari keuntungan kurs. Cek ke LK lengkap dan laporan tahunan FY2025. Bukan saran investasi.</div>
+  </div>
+  <p class="note">Sumber non-keuangan: gt-tires.com (merek, berita investor 1Q26), pemberitaan Jawa Pos, Otodriver, Oto.com. Bukan saran investasi.</p>
+</div>

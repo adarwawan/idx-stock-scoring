@@ -1,0 +1,130 @@
+<title>Business Canvas SMSM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#3b8fa8}.s3{background:#6b7a88}.s4{background:#8fa3b0}.s5{background:#a9b6c0}.s6{background:#c3ccd3}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas SMSM</h1>
+  <p class="sub"><b>PT Selamat Sempurna Tbk (IDX: SMSM)</b>, produsen filter (oli, bahan bakar, udara), radiator dan komponen pendingin, serta karoseri untuk otomotif dan alat berat. Angka keuangan FY2025 (31 Des 2025) berasal dari <b>kutipan pemberitaan atas laporan keuangan konsolidasian</b>, bukan dari PDF resmi (tidak berhasil diunduh). Satuan: Rp triliun, kecuali disebut lain.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Induk: PT Adrindo Intiperkasa (ADR Group)</li><li>Anak usaha dan JV: Panata Jaya Mandiri (filter, SMSM 70%), Hydraxle Perkasa, Selamat Sempana Perkasa, Prapat Tunggal Cipta, Bradke Synergies (Malaysia)</li>
+      <li>Pemasok baja, kertas filter, karet</li><li>Pabrikan otomotif dan alat berat (OEM)</li><li>Distributor aftermarket</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Manufaktur filter dan radiator</li><li>Pembuatan karoseri</li><li>Distribusi suku cadang</li><li>Ekspor dan pengembangan pasar luar negeri</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Pabrik dan lini produksi di Indonesia</li><li>Merek Sakura (filter), lebih dari 7.000 nomor part (sumber sekunder)</li><li>Jaringan distribusi ke sekitar 120 negara (sumber sekunder)</li><li>Kapasitas produksi: belum ditemukan</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Komponen filter dan pendingin berstandar OEM untuk pabrikan kendaraan</li>
+      <li>Lini lengkap untuk pasar pengganti (aftermarket)</li>
+      <li>Satu pemasok untuk filter, radiator, dan karoseri</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Pasokan berkelanjutan ke pabrikan (OEM/OES)</li><li>Distributor dan agen aftermarket</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung ke OEM</li><li>Distribusi aftermarket domestik dan ekspor</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pasar ekspor: Rp3,44 triliun (hasil hitung dari penjualan neto dikurangi domestik), sekitar 65% penjualan</li>
+      <li>Domestik: Rp1,89 triliun, sekitar 35%</li>
+      <li>OEM (contoh dari profil 2019: Astra Honda Motor, Hino, Isuzu, Mitsubishi Motors, Mercedes-Benz) dan aftermarket. Pelanggan di atas 10%: belum ditemukan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp3,36 triliun (terbesar)</li><li>Beban penjualan Rp304,6 miliar</li><li>Beban umum dan administrasi Rp237,2 miliar</li><li>Beban operasi lain Rp18,1 miliar</li><li>Rincian beban pokok (bahan baku, tenaga kerja): belum ditemukan</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto FY2025 Rp5,33 triliun (2024: Rp5,16 triliun, naik 3,36%)</li>
+      <li>Laba bersih entitas induk Rp1,12 triliun (2024: Rp1,02 triliun, naik 9,81%), EPS Rp195</li>
+      <li>Segmen: filter, distribusi, radiator, karoseri, lain-lain</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per pasar <span>Rp5,33 triliun</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan per pasar: domestik 35,5 persen, Asia 28,5, Amerika 17,1, Eropa 9,7, Australia 7,1, Afrika 2,1">
+      <i class="s1" style="width:35.5%">35,5%</i><i class="s2" style="width:28.5%">28,5%</i><i class="s3" style="width:17.1%">17,1%</i><i class="s4" style="width:9.7%">9,7%</i><i class="s5" style="width:7.1%">7,1%</i><i class="s6" style="width:2.1%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Domestik <em>Rp1,89 triliun</em></li>
+      <li><b class="k s2"></b>Asia <em>Rp1,52 triliun</em></li>
+      <li><b class="k s3"></b>Amerika <em>Rp909,2 miliar</em></li>
+      <li><b class="k s4"></b>Eropa <em>Rp519,4 miliar</em></li>
+      <li><b class="k s5"></b>Australia <em>Rp379,6 miliar</em></li>
+      <li><b class="k s6"></b>Afrika <em>Rp113,6 miliar</em></li>
+    </ul>
+
+    <h2>Penjualan per segmen FY2025 <span>sebelum eliminasi antarsegmen</span></h2>
+    <ul class="legend">
+      <li><b class="k s1"></b>Filter <em>Rp4,05 triliun</em></li>
+      <li><b class="k s2"></b>Distribusi <em>Rp1,65 triliun</em></li>
+      <li><b class="k s3"></b>Radiator <em>Rp591,9 miliar</em></li>
+      <li><b class="k s4"></b>Karoseri <em>Rp143,8 miliar</em></li>
+      <li><b class="k s5"></b>Lain-lain <em>Rp212,3 miliar</em></li>
+      <li><b class="k s6"></b>Eliminasi <em>minus Rp1,32 triliun</em>. Total segmen setelah eliminasi sama dengan penjualan neto Rp5,33 triliun, jadi tidak dibuat bar persen</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan neto (hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 63,0 persen, beban penjualan 5,7, umum dan administrasi 4,5, laba usaha 26,8 persen">
+      <i class="c1" style="width:63.0%">63,0%</i><i class="c2" style="width:5.7%">5,7%</i><i class="c3" style="width:4.5%"></i><i class="c5" style="width:26.8%">26,8%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp3,36 triliun</em> (2024: Rp3,25 triliun)</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp304,6 miliar</em> (2024: Rp294,7 miliar)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp237,2 miliar</em> (2024: Rp251,9 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha sebelum pos operasi lain <em>sekitar Rp1,43 triliun</em> (hasil hitung). Pendapatan operasi lain Rp84,0 miliar dikurangi beban operasi lain Rp18,1 miliar (2024: Rp76,3 miliar) menambah sekitar 1,2%, sehingga laba usaha resmi Rp1,50 triliun (2024: Rp1,37 triliun). Laba bersih entitas induk Rp1,12 triliun</li>
+      <li>Laba kotor Rp1,97 triliun (2024: Rp1,91 triliun), laba sebelum pajak Rp1,53 triliun</li>
+    </ul>
+    <p class="note">Sumber: angka FY2025 dikutip dari pemberitaan atas laporan keuangan konsolidasian 31 Desember 2025 (Warta Ekonomi, BCA Sekuritas, Kontan). Halaman dan nomor catatan LK serta status audit: belum diverifikasi karena PDF resmi tidak terbaca. Persentase adalah hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Porsi ekspor sekitar 65% menyebar ke lima wilayah. Margin laba kotor sekitar 37% (hasil hitung) dan laba usaha naik dari Rp1,37 ke Rp1,50 triliun. Liabilitas turun ke Rp856,4 miliar dari Rp1,03 triliun, total aset Rp5,16 triliun.</div>
+    <div class="b"><h2>Risiko</h2>Ketergantungan pada industri otomotif dan alat berat, kurs dan bea ekspor, harga bahan baku logam. Pangsa komponen kendaraan listrik disebut belum signifikan oleh pemberitaan Kontan (2023).</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Laba bersih dilaporkan Rp1,12 triliun (Bisnis, BCA Sekuritas) dan Rp1,13 triliun (Kontan, IDX Channel); penjualan Rp5,33 atau Rp5,34 triliun. Kemungkinan pembulatan. Cek PDF LK resmi. Data semester I 2026 hanya penjualan Rp2,65 triliun (naik 3,65%); LK lengkapnya belum dipakai.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

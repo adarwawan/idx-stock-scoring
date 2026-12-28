@@ -1,0 +1,132 @@
+<title>Business Canvas AKRA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#2a8fa8}.s3{background:#6b7a88}.s4{background:#8a6d3b}.s5{background:#0b7a55}.s6{background:#7a5c9a}.s7{background:#a85a00}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas AKRA</h1>
+  <p class="sub"><b>PT AKR Corporindo Tbk (IDX: AKRA)</b>, distributor BBM dan bahan kimia dasar, operator logistik dan tangki, serta pengembang kawasan industri dan pelabuhan JIIPE (Gresik). Angka keuangan FY2025 (tahun buku 31 Desember 2025) dari Laporan Keuangan Konsolidasian resmi, dalam Rupiah (LK: ribuan Rp, ditampilkan Rp miliar). Informasi jaringan dan kapasitas dari pemberitaan, bukan LK.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Pertamina (Persero): AKRA ditunjuk BPH Migas sebagai pendamping distribusi solar 181.000 kiloliter untuk 2026 (Sumatera, Jakarta, Banten, Jawa, Kalimantan; catatan LK)</li>
+      <li>BP: usaha patungan SPBU BP-AKR (pemberitaan)</li>
+      <li>Pemasok BBM dan kimia dasar</li>
+      <li>BJTI (pemegang 60% BMS, pelabuhan JIIPE; AKRA 40%)</li>
+      <li>Bank pemberi pinjaman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Distribusi BBM dan bahan kimia dasar</li><li>Logistik: pelabuhan, penyimpanan, transportasi</li><li>Pengembangan dan penjualan lahan JIIPE</li><li>Penyediaan listrik dan utilitas kawasan</li><li>Manufaktur adhesive</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Terminal tangki dan dermaga di berbagai lokasi (kapasitas tangki: belum ditemukan di LK; pemberitaan menyebut 820.400 sampai 904.400 kl)</li><li>Lahan dan infrastruktur JIIPE, termasuk pelabuhan laut dalam 400 ha (BMS)</li><li>Kapal dan truk tangki</li><li>Total aset Rp 36.562,3 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Pasokan BBM dan kimia dasar terintegrasi untuk industri, lengkap dengan logistik dan penyimpanan</li>
+      <li>Kawasan industri bersama pelabuhan, listrik, dan utilitas dalam satu lokasi</li>
+      <li>BBM nonsubsidi ritel lewat jaringan SPBU</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Pasokan dan kontrak ke pelanggan industri (rincian kontrak: belum ditemukan)</li><li>Penjualan lahan dan layanan utilitas ke tenant JIIPE</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung B2B</li><li>Jaringan SPBU AKR dan BP-AKR (jumlah bervariasi antar artikel, 70 sampai 182)</li><li>Armada kapal dan truk tangki</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Industri pengguna BBM dan kimia dasar (pertambangan, manufaktur)</li>
+      <li>Konsumen ritel lewat SPBU</li>
+      <li>Perusahaan tenant kawasan industri JIIPE</li>
+      <li>Pelanggan di atas 10% penjualan: belum ditemukan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp 41.920,5 miliar (91,1% pendapatan), terbesar BBM dan kimia dasar Rp 37.550,8 miliar</li><li>Beban umum dan administrasi Rp 961,2 miliar, gaji dan kesejahteraan Rp 596,6 miliar</li><li>Penyusutan, pengiriman dan bongkar-muat</li><li>Beban keuangan Rp 73,8 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Total pendapatan FY2025 Rp 46.018,5 miliar (2024: Rp 38.729,5 miliar, naik 18,8% hasil hitung)</li>
+      <li>Laba neto tahun berjalan Rp 2.823,4 miliar (2024: Rp 2.399,5 miliar), dengan laba pemilik entitas induk Rp 2.472,6 miliar (2024: Rp 2.225,1 miliar)</li>
+      <li>BBM 73,9% pendapatan; penjualan tanah kawasan industri naik dua kali lipat lebih</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp 46.018,5 miliar, per produk dan jasa (catatan 23)</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: BBM 73,9 persen, kimia dasar 15,9, tanah kawasan 4,0, logistik 3,1, listrik dan utilitas 1,6, adhesive 1,0, sewa 0,6">
+      <i class="s1" style="width:73.91%">73,9%</i><i class="s2" style="width:15.87%">15,9%</i><i class="s5" style="width:3.96%"></i><i class="s4" style="width:3.06%"></i><i class="s6" style="width:1.58%"></i><i class="s3" style="width:1.01%"></i><i class="s7" style="width:0.62%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>BBM <em>Rp 34.013,3 miliar</em> (2024: Rp 28.934,2 miliar)</li>
+      <li><b class="k s2"></b>Kimia dasar dan lainnya <em>Rp 7.301,1 miliar</em> (2024: Rp 6.598,1 miliar)</li>
+      <li><b class="k s5"></b>Penjualan tanah kawasan industri <em>Rp 1.820,3 miliar</em> (2024: Rp 877,3 miliar)</li>
+      <li><b class="k s4"></b>Jasa logistik <em>Rp 1.406,4 miliar</em> (2024: Rp 1.077,7 miliar)</li>
+      <li><b class="k s6"></b>Listrik dan utilitas lainnya <em>Rp 727,0 miliar</em> (2024: Rp 318,1 miliar)</li>
+      <li><b class="k s3"></b>Adhesive (pabrikan) <em>Rp 464,4 miliar</em> (2024: Rp 651,7 miliar)</li>
+      <li><b class="k s7"></b>Pendapatan sewa <em>Rp 285,9 miliar</em> (2024: Rp 272,4 miliar)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok perdagangan dan distribusi 83,2 persen, tanah kawasan 4,1, logistik 3,1, beban usaha neto 2,2, pabrikan 0,6, laba usaha 6,7 persen">
+      <i class="c1" style="width:83.25%">83,2%</i><i class="c2" style="width:4.14%"></i><i class="c3" style="width:3.15%"></i><i class="c4" style="width:2.20%"></i><i class="c6" style="width:0.56%"></i><i class="c5" style="width:6.70%">6,7%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Pokok penjualan perdagangan dan distribusi <em>Rp 38.309,9 miliar</em> (2024: Rp 32.903,2 miliar)</li>
+      <li><b class="k c2"></b>Pokok pendapatan tanah kawasan industri dan lainnya <em>Rp 1.905,0 miliar</em> (2024: Rp 783,3 miliar)</li>
+      <li><b class="k c3"></b>Pokok jasa logistik <em>Rp 1.449,2 miliar</em> (2024: Rp 1.178,0 miliar)</li>
+      <li><b class="k c4"></b>Beban usaha neto <em>Rp 1.014,2 miliar</em> (hasil hitung: beban umum dan administrasi Rp 961,2 miliar, penjualan Rp 98,1 miliar, dikurangi pendapatan usaha lainnya neto Rp 45,1 miliar)</li>
+      <li><b class="k c6"></b>Pokok penjualan pabrikan <em>Rp 256,3 miliar</em> (2024: Rp 356,0 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 3.083,8 miliar</em> (2024: Rp 2.578,5 miliar). Setelah penghasilan keuangan Rp 290,8 miliar, beban keuangan Rp 73,8 miliar, pajak final terkait Rp 45,5 miliar, bagian laba asosiasi Rp 52,2 miliar, pajak final Rp 25,5 miliar, dan pajak penghasilan Rp 458,6 miliar, laba neto Rp 2.823,4 miliar</li>
+    </ul>
+
+    <h2>Laba kotor per segmen <span>hasil hitung dari catatan 23 dan 24 (belum dialokasikan: pendapatan sewa)</span></h2>
+    <ul class="legend">
+      <li><b class="k s1"></b>Perdagangan dan distribusi <em>Rp 3.004,5 miliar</em> (margin 7,3% dari Rp 41.314,4 miliar)</li>
+      <li><b class="k s5"></b>Tanah kawasan industri dan lainnya <em>Rp 642,3 miliar</em> (margin 25,2% dari Rp 2.547,3 miliar)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian AKRA per 31 Desember 2025 dengan laporan auditor independen KAP Purwanto Susanti dan Surja (halaman opini dibaca, wajar dalam semua hal yang material). Laba rugi hlm. 4, catatan 23 hlm. 93, catatan 24 hlm. 94, catatan 25 hlm. 95. Persentase dan margin: hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Basis pendapatan beragam: BBM, kimia, logistik, dan kawasan industri. Laba usaha naik dari Rp 2.578,5 miliar ke Rp 3.083,8 miliar, ditopang penjualan tanah dan utilitas JIIPE.</div>
+    <div class="b"><h2>Risiko</h2>Margin laba kotor distribusi tipis (7,3% hasil hitung), jadi sensitif ke harga BBM dan kurs. Penjualan tanah JIIPE bersifat tidak merata antar tahun. Pendapatan 73,9% bergantung pada BBM.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Kapasitas tangki berbeda antar artikel (820.400, 860.400, 904.400 kl) dan jumlah SPBU (70 sampai 182). Laporan 9 bulan 2026 diberitakan (laba Rp 2,21 triliun) tetapi PDF resminya tidak ditemukan, jadi tidak dipakai. Cek ke laporan tahunan 2025 dan keterbukaan BEI.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

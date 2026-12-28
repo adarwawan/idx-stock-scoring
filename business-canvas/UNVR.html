@@ -1,0 +1,146 @@
+<title>Business Canvas UNVR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s3{background:#6b7a88}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas UNVR</h1>
+  <p class="sub"><b>PT Unilever Indonesia Tbk (IDX: UNVR)</b>, produsen dan penjual barang konsumsi: kebutuhan rumah tangga dan perawatan tubuh, serta makanan dan minuman. Angka keuangan dari Laporan Keuangan Interim 9 bulan yang berakhir 30 September 2026 (<b>tidak diaudit</b>), dalam jutaan Rupiah. Operasi es krim dilepas 8 Desember 2025 dan disajikan sebagai operasi dihentikan, jadi angka di sini hanya operasi yang dilanjutkan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Grup Unilever: pemberi lisensi merek dan teknologi serta layanan terpusat (biaya merek, teknologi, dan jasa Rp1.820,5 miliar dalam beban umum dan administrasi)</li>
+      <li>Pihak berelasi pemasok: PT Unilever Enterprises Indonesia dan lainnya, 7,59% dari pembelian bahan baku dan barang jadi</li>
+      <li>Tidak ada pemasok di atas 10% dari pembelian</li>
+      <li>PT The Magnum Ice Cream Indonesia: pembeli unit es krim, Unilever masih memberi layanan pemasaran dan distribusi selama masa transisi</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi barang konsumsi</li><li>Pemasaran dan iklan merek</li><li>Distribusi ke ritel</li><li>Ekspor ke afiliasi Unilever</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Merek dan teknologi berlisensi dari grup Unilever</li>
+      <li>Pabrik dan jaringan distribusi</li>
+      <li>Karyawan 2.788 (30 Sep 2025: 4.061)</li>
+      <li>Kas dan setara kas: belum diambil dari LK</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Merek rumah tangga dan perawatan tubuh yang dipakai sehari-hari</li>
+      <li>Produk makanan dan minuman</li>
+      <li>Jangkauan distribusi nasional: 97,1% penjualan di dalam negeri</li>
+      <li>Nama merek spesifik belum diverifikasi di sumber, tidak dicantumkan</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Hubungan dengan pedagang dan distributor lewat program promosi (beban promosi Rp1.013,6 miliar)</li><li>Iklan massal ke konsumen akhir</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan dalam negeri Rp25.000 miliar (97,1%)</li>
+      <li>Ekspor Rp752 miliar (2,9%), sebagian ke afiliasi Unilever</li>
+      <li>Rincian saluran ritel (toko, modern, e-commerce) belum ditemukan di LK</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Konsumen Indonesia lewat pedagang dan peritel</li>
+      <li>Tidak ada pelanggan di atas 10% dari penjualan bersih</li>
+      <li>Afiliasi Unilever di luar negeri (ekspor): Unilever Asia Private Limited Rp324,5 miliar, Malaysia Rp75,1 miliar, Kamboja Rp67,4 miliar</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku (terbesar): Rp10.403,7 miliar terpakai</li>
+      <li>Pemasaran dan penjualan: Rp5.253,2 miliar</li>
+      <li>Biaya merek, teknologi, dan jasa grup: Rp1.820,5 miliar</li>
+      <li>Distribusi Rp1.250,2 miliar, iklan dan riset pasar Rp1.591,1 miliar</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan bersih 9M 2026 Rp25.751,5 miliar, naik 7,2% dari Rp24.030,4 miliar (disajikan kembali)</li>
+      <li>Laba usaha Rp4.087,6 miliar (naik 2,2%), laba dari operasi dilanjutkan Rp3.313,2 miliar</li>
+      <li>Laba total Rp4.201,1 miliar, termasuk Rp870,3 miliar laba penjualan operasi dihentikan (bersifat sekali)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream 9M 2026 <span>per segmen, Rp25.751,5 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: rumah tangga dan perawatan tubuh 74 persen, makanan dan minuman 26 persen">
+      <i class="s1" style="width:73.68%">74%</i><i class="s3" style="width:26.32%">26%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Kebutuhan Rumah Tangga dan Perawatan Tubuh <em>Rp18.973,1 miliar</em> (9M 2025: Rp17.529,6 miliar, naik 8,2%)</li>
+      <li><b class="k s3"></b>Makanan dan Minuman <em>Rp6.778,4 miliar</em> (9M 2025: Rp6.500,9 miliar, naik 4,3%)</li>
+    </ul>
+
+    <h2 style="margin-top:22px">Revenue stream 9M 2026 <span>per wilayah</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: dalam negeri 97 persen, ekspor 3 persen">
+      <i class="s1" style="width:97.08%">97%</i><i class="s3" style="width:2.92%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Dalam negeri <em>Rp24.999,6 miliar</em> (9M 2025: Rp23.325,8 miliar)</li>
+      <li><b class="k s3"></b>Ekspor <em>Rp752,0 miliar</em> (9M 2025: Rp704,7 miliar). Rp745,2 miliar di antaranya ke pihak berelasi (2,89% dari penjualan)</li>
+    </ul>
+
+    <h2>Cost stream 9M 2026 <span>sebagai bagian dari penjualan bersih</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 40 persen, produksi lain 7, barang jadi dan persediaan 8, pemasaran 20, umum dan administrasi 9, laba usaha 16 persen">
+      <i class="c1" style="width:40.4%">40%</i><i class="c4" style="width:6.7%">7%</i><i class="c3" style="width:7.76%">8%</i><i class="c2" style="width:20.4%">20%</i><i class="c6" style="width:8.86%">9%</i><i class="c5" style="width:15.87%">16%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku terpakai <em>Rp10.403,7 miliar</em> (catatan 24; 9M 2025: Rp9.140,5 miliar)</li>
+      <li><b class="k c4"></b>Tenaga kerja langsung, penyusutan pabrik, dan overhead pabrikasi <em>Rp1.726,6 miliar</em> (hasil hitung dari catatan 24: 281,9 + 327,2 + 1.117,5)</li>
+      <li><b class="k c3"></b>Pembelian barang jadi dan selisih persediaan <em>Rp1.999,5 miliar</em> (hasil hitung dari catatan 24; pembelian barang jadi Rp2.105,8 miliar vs Rp1.518,2 miliar tahun lalu)</li>
+      <li><b class="k c2"></b>Beban pemasaran dan penjualan <em>Rp5.253,2 miliar</em> (turun dari Rp5.567,1 miliar; iklan turun ke Rp1.591,1 miliar dari Rp2.077,4 miliar, distribusi naik ke Rp1.250,2 miliar dari Rp925,5 miliar)</li>
+      <li><b class="k c6"></b>Beban umum dan administrasi neto penghasilan lain <em>Rp2.281,1 miliar</em> (hasil hitung: beban Rp2.439,6 miliar dikurangi penghasilan lain neto Rp158,5 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp4.087,6 miliar</em> (margin 15,9%; 9M 2025: Rp3.999,3 miliar, 16,6%). Setelah penghasilan keuangan Rp100,2 miliar, biaya keuangan Rp23,1 miliar, dan pajak Rp851,4 miliar, laba operasi dilanjutkan Rp3.313,2 miliar</li>
+    </ul>
+
+    <h2>Margin bruto <span>harga pokok penjualan Rp14.129,7 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Harga pokok penjualan 55 persen, laba bruto 45 persen">
+      <i class="c1" style="width:54.87%">55%</i><i class="c5" style="width:45.13%">45%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Harga pokok penjualan <em>Rp14.129,7 miliar</em> (9M 2025: Rp12.288,5 miliar, naik 15,0%, lebih cepat dari penjualan 7,2%)</li>
+      <li><b class="k c5"></b>Laba bruto <em>Rp11.621,8 miliar</em>, margin 45,1% (9M 2025: 48,9%, hasil hitung)</li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Interim PT Unilever Indonesia Tbk, 30 September 2026 dan 31 Desember 2025, periode sembilan bulan (tidak diaudit), laba rugi hlm. 2, catatan 23 sampai 26 (hlm. 5/60 sampai 5/64), catatan 29 segmen (hlm. 5/68 sampai 5/70), catatan 7 pihak berelasi. Angka 2025 disajikan kembali (catatan 37) karena operasi es krim dihentikan. Persentase adalah hasil hitung.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Basis penjualan luas tanpa ketergantungan pelanggan: tidak ada pelanggan atau pemasok di atas 10%. Laba usaha naik 2,2% walau margin bruto turun. Biaya keuangan turun ke Rp23,1 miliar dari Rp98,7 miliar.</div>
+    <div class="b"><h2>Risiko</h2>Harga pokok naik 15,0% lebih cepat dari penjualan 7,2%, margin bruto turun dari 48,9% ke 45,1%. Ketergantungan pada lisensi merek dan teknologi grup (royalti merek 3% dan teknologi 2% menurut catatan 7). Divestasi es krim memperkecil skala dan laba total mengandung keuntungan sekali Rp870,3 miliar. Jumlah karyawan turun ke 2.788.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>LK ini tidak diaudit dan hanya 9 bulan, jadi bukan angka tahunan. LK tahunan FY2025 yang diaudit belum ditemukan di tautan IR. Pemberitaan menyebut laba 2025 Rp7,64 triliun (naik 126%) sementara laba operasi dilanjutkan disebut Rp3,53 triliun, selisih diduga dari operasi dihentikan, belum dicek ke LK. Catatan 25b menampilkan beban umum dan administrasi 9M 2025 Rp2.119,7 miliar, laba rugi menampilkan Rp2.172,6 miliar. Nama merek, saluran ritel, dan kas tidak diambil. Bukan saran investasi.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

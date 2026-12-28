@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Canvas DMAS</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:70ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#2f8f9d}.s3{background:#6b7a88}.s4{background:#5a6fa8}.s5{background:#8a6d3b}.s6{background:#9a8f5c}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:90ch}
+.calc{color:var(--muted);font-size:12px}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas DMAS</h1>
+  <p class="sub"><b>PT Puradelta Lestari Tbk (IDX: DMAS)</b>, pengembang kawasan industri Kota Deltamas di Cikarang Pusat (kelompok Sinar Mas Land dan Sojitz). Angka keuangan dari Laporan Keuangan Konsolidasian <b>30 September 2026 (sembilan bulan, tidak diaudit)</b> dengan pembanding sembilan bulan 2025. Satuan: Rp juta kecuali disebut lain. LK tahunan FY2025 yang diaudit tidak berhasil dibuka (lihat "Yang perlu dicek"). Data operasional dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Sinar Mas Land (pemegang saham pengendali, 57,28% lewat PT Sumber Arusmulia, per pemberitaan) dan Sojitz Corporation (Jepang), mitra pengembangan</li>
+      <li>SML dan Sojitz juga agen pemasaran: komisi penjualan 2% sampai 2,5% dan biaya manajemen 0,5% sampai 1% dari nilai transaksi (catatan 42f)</li>
+      <li>Kontraktor pembangunan infrastruktur dan bangunan</li>
+      <li>Bank penyimpan kas dan deposito (OCBC NISP, Mandiri, BCA, dll.)</li>
+      <li>Pengelola kawasan dan air bersih (anak usaha PT Pembangunan Deltamas)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Mengembangkan dan menjual lahan industri</li><li>Membangun infrastruktur kawasan</li><li>Penjualan komersial dan perumahan</li><li>Pengelolaan kawasan: air bersih, keamanan, lingkungan</li><li>Menyewakan properti dan hotel</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Bank lahan: persediaan Rp 4.043.016 juta (lancar) dan Rp 1.188.851 juta (tidak lancar) per 30 Sep 2026</li>
+      <li>Kawasan sekitar 3.200 hektare (pemberitaan)</li>
+      <li>Kas dan setara kas Rp 1.808.153 juta; tanpa pinjaman bank di neraca</li>
+      <li>394 karyawan berhak imbalan kerja (catatan 36)</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Lahan industri siap bangun di koridor Jakarta-Cikampek dengan akses tol (alamat kantor di Km 37)</li>
+      <li>Kawasan terkelola: air bersih, keamanan, pemeliharaan lingkungan</li>
+      <li>Permintaan 2026 didorong pusat data, per pemberitaan</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Penjualan lahan per transaksi (pelanggan besar bernilai ratusan miliar)</li>
+      <li>Layanan pengelolaan kawasan berkelanjutan setelah serah terima</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Tim pemasaran Kota Deltamas</li><li>Agen SML dan Sojitz (berbasis komisi)</li><li>Promosi penjualan Rp 9,4 miliar (9M 2026)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Industri: 95,9% pendapatan 9M 2026</li>
+      <li>Empat pembeli di atas 10% penjualan: Microsoft Operations Indonesia, Digital Gayana Ekagratta, Princeton Digital Group, Indoedge Real Estate and Data Center (85,35% dari penjualan)</li>
+      <li>Komersial, perumahan, sewa, hotel: masing-masing di bawah 2%</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok pendapatan (terutama lahan industri): Rp 1.025.937 juta</li>
+      <li>Penjualan: komisi Rp 89.785 juta, biaya manajemen Rp 11.113 juta</li>
+      <li>Umum dan administrasi: gaji Rp 58.091 juta</li>
+      <li>Pajak final Rp 67.588 juta</li>
+      <li>Beban pengelolaan kawasan Rp 138.221 juta (dinetkan di penghasilan lain)</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan usaha 9M 2026 Rp 2.647.702 juta (9M 2025: Rp 779.583 juta), laba periode berjalan Rp 1.492.124 juta (9M 2025: Rp 525.638 juta)</li>
+      <li>Penjualan lahan industri, komersial, perumahan, komponen bunga</li>
+      <li>Sewa dan hotel; pengelolaan air dan kawasan sebagai penghasilan lain-lain (Rp 306.054 juta bruto)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream 9M 2026 <span>Rp 2.647.702 juta, catatan 31</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan: industri 95,9 persen, komersial 1,6, perumahan 1,0, komponen bunga 0,5, sewa 0,6, hotel 0,5">
+      <i class="s1" style="width:95.94%">96%</i><i class="s2" style="width:1.59%"></i><i class="s3" style="width:.96%"></i><i class="s4" style="width:.46%"></i><i class="s5" style="width:.57%"></i><i class="s6" style="width:.48%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Industri <em>Rp 2.540.199 juta</em> (9M 2025: Rp 669.824 juta)</li>
+      <li><b class="k s2"></b>Komersial <em>Rp 42.055 juta</em> (9M 2025: Rp 16.496 juta)</li>
+      <li><b class="k s3"></b>Perumahan <em>Rp 25.526 juta</em> (9M 2025: Rp 48.727 juta)</li>
+      <li><b class="k s4"></b>Komponen bunga <em>Rp 12.082 juta</em> (9M 2025: Rp 20.336 juta)</li>
+      <li><b class="k s5"></b>Sewa <em>Rp 15.018 juta</em> (9M 2025: Rp 12.467 juta)</li>
+      <li><b class="k s6"></b>Hotel <em>Rp 12.822 juta</em> (9M 2025: Rp 11.733 juta)</li>
+    </ul>
+
+    <h2>Revenue stream menurut pembeli <span>pembeli di atas 10% penjualan, catatan 31</span></h2>
+    <div class="bar" role="img" aria-label="Pembeli: Microsoft 30,1 persen, Digital Gayana Ekagratta 28,0, Princeton Digital Group 16,9, Indoedge 10,4, lainnya 14,7">
+      <i class="s1" style="width:30.06%">30%</i><i class="s2" style="width:28.01%">28%</i><i class="s4" style="width:16.85%">17%</i><i class="s5" style="width:10.43%">10%</i><i class="s3" style="width:14.65%">15%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>PT Microsoft Operations Indonesia <em>Rp 795.959 juta</em> (30,06%)</li>
+      <li><b class="k s2"></b>PT Digital Gayana Ekagratta <em>Rp 741.502 juta</em> (28,01%)</li>
+      <li><b class="k s4"></b>PT Princeton Digital Group <em>Rp 446.124 juta</em> (16,85%)</li>
+      <li><b class="k s5"></b>PT Indoedge Real Estate and Data Center <em>Rp 276.062 juta</em> (10,43%)</li>
+      <li><b class="k s3"></b>Pembeli lain <em>Rp 388.055 juta</em> (14,65%) <span class="calc">hasil hitung: penjualan neto dikurangi empat pembeli di atas</span></li>
+      <li>Pembanding 9M 2025: PT STT GDC Indonesia 27,22%, PT Templemore Real Estate and Data Center 22,33%, PT Kawanishi Warehouse Indonesia 11,50% (total 61,05%). Pembeli besar berganti tiap periode.</li>
+    </ul>
+
+    <h2>Cost stream 9M 2026 <span>sebagai bagian dari pendapatan</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 38,7 persen, penjualan 4,2, umum dan administrasi 4,1, pajak final 2,6, laba usaha 50,5 persen">
+      <i class="c1" style="width:38.75%">39%</i><i class="c2" style="width:4.18%">4%</i><i class="c3" style="width:4.06%">4%</i><i class="c4" style="width:2.55%"></i><i class="c5" style="width:50.46%">50%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok pendapatan <em>Rp 1.025.937 juta</em> (9M 2025: Rp 234.154 juta)</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp 110.619 juta</em> (9M 2025: Rp 30.593 juta). Komisi penjualan Rp 89.785 juta, naik dari Rp 16.436 juta</li>
+      <li><b class="k c3"></b>Umum dan administrasi <em>Rp 107.587 juta</em> (9M 2025: Rp 107.614 juta, hampir datar)</li>
+      <li><b class="k c4"></b>Pajak final <em>Rp 67.588 juta</em> (9M 2025: Rp 20.228 juta)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 1.335.971 juta</em> (9M 2025: Rp 386.994 juta). Ditambah penghasilan lain bersih Rp 191.626 juta (bunga Rp 40.021 juta, pengelolaan kawasan bersih Rp 167.832 juta, ekuitas ventura bersama Rp 1.310 juta, dikurangi beban bunga Rp 20.256 juta), laba sebelum pajak Rp 1.527.597 juta, pajak penghasilan kini Rp 35.472 juta, laba periode berjalan Rp 1.492.124 juta. EPS dasar Rp 30,93 (9M 2025: Rp 10,90)</li>
+    </ul>
+
+    <h2>Rincian beban pokok 9M 2026 <span>catatan 32, total Rp 1.025.937 juta (persen dari beban pokok, hasil hitung)</span></h2>
+    <div class="bar" role="img" aria-label="Beban pokok: industri 97,2 persen, komersial 1,1, perumahan 1,1, sewa 0,6, hotel 0,1">
+      <i class="c1" style="width:97.17%">97%</i><i class="c2" style="width:1.08%"></i><i class="c3" style="width:1.05%"></i><i class="c4" style="width:.58%"></i><i class="c7" style="width:.12%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Industri <em>Rp 996.860 juta</em> (9M 2025: Rp 197.848 juta). Margin kotor segmen industri 60,8% (hasil hitung dari catatan 31 dan 32)</li>
+      <li><b class="k c2"></b>Komersial <em>Rp 11.083 juta</em> (9M 2025: Rp 4.384 juta)</li>
+      <li><b class="k c3"></b>Perumahan <em>Rp 10.801 juta</em> (9M 2025: Rp 25.135 juta)</li>
+      <li><b class="k c4"></b>Beban langsung sewa <em>Rp 5.929 juta</em></li>
+      <li><b class="k c7"></b>Beban langsung hotel <em>Rp 1.265 juta</em></li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Puradelta Lestari Tbk dan Entitas Anak, 30 September 2026 dan 31 Desember 2025, sembilan bulan 2026 dan 2025, <b>tidak diaudit</b>. Neraca hlm. 1 sampai 2, laba rugi hlm. 3, catatan 31 dan 32 hlm. 61, catatan 33 sampai 35 hlm. 62, catatan 36 hlm. 63, catatan 42f hlm. 73 (nomor halaman cetak; halaman PDF lebih tinggi 3). Persentase dan selisih adalah hasil hitung dari angka tersebut. Pemeriksaan: beban pokok + beban usaha + laba usaha = pendapatan usaha Rp 2.647.702 juta.</p>
+  </section>
+
+  <section class="flow">
+    <h2>Posisi keuangan <span>30 September 2026 (31 Desember 2025)</span></h2>
+    <ul class="legend">
+      <li>Total aset <em>Rp 8.442.976 juta</em> (Rp 7.121.948 juta)</li>
+      <li>Kas dan setara kas <em>Rp 1.808.153 juta</em> (Rp 376.998 juta), termasuk deposito Rp 1.721.997 juta</li>
+      <li>Total liabilitas <em>Rp 1.133.607 juta</em> (Rp 508.540 juta); tidak ada pos utang bank di neraca</li>
+      <li>Liabilitas kontrak (uang muka pelanggan) <em>Rp 724.802 juta</em> jangka pendek dan <em>Rp 115.034 juta</em> jangka panjang (31 Des 2025: Rp 83.986 juta dan Rp 36.695 juta)</li>
+      <li>Total ekuitas <em>Rp 7.309.369 juta</em> (Rp 6.613.408 juta)</li>
+    </ul>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Bank lahan besar dan kas Rp 1,8 triliun tanpa utang bank. Margin usaha 50,5% di 9M 2026. Dukungan pemasaran dan pemegang saham dari Sinar Mas Land dan Sojitz.</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan sangat bergantung pada penjualan lahan per transaksi dan segelintir pembeli (empat pembeli 85,35% penjualan). Naik-turun pendapatan tajam antarperiode (FY2025 turun sekitar 36% dari FY2024 menurut pemberitaan). Permintaan terkonsentrasi di pusat data. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>LK tahunan FY2025 yang diaudit tidak ditemukan di halaman IR (entri "Q4 2025" menaut ke file 30 Sep 2025). Angka FY2025 dari pemberitaan: pendapatan sekitar Rp 1,31 triliun, laba Rp 800,3 miliar (turun 40%); satu media menulis penurunan laba 66,6%, bertentangan dengan yang lain. Prapenjualan per September 2026 dilaporkan Rp 2,61 triliun (target direvisi ke Rp 2,95 triliun), tetapi permintaan lahan disebut 85 ha di satu sumber dan 75 ha di sumber lain. Prapenjualan bukan pendapatan LK. Jumlah pelanggan dan kapasitas lahan tersisa belum ditemukan.</div>
+  </div>
+  <p class="note">Sumber lain: <a href="https://deltamas.id/en/investor-relations/financial-statement/">deltamas.id (IR)</a>, <a href="https://market.bisnis.com/read/20260302/192/1957032/laba-puradelta-lestari-dmas-pada-2025-susut-40-jadi-rp800-miliar">Bisnis.com (FY2025)</a>, <a href="https://market.bisnis.com/read/20261018/192/2013558/puradelta-dmas-naikkan-target-prapenjualan-2026-jadi-rp295-triliun">Bisnis.com (target prapenjualan 2026)</a>, <a href="https://investasi.kontan.co.id/news/puradelta-lestari-dmas-raih-prapenjualan-rp-261-triliun-per-september-2026">Kontan (prapenjualan Sep 2026)</a>. Bukan saran investasi.</p>
+</div>
+</body>
+</html>

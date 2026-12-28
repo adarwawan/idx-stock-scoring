@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Business Canvas CPIN</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#0b7a55}.s3{background:#6b7a88}.s4{background:#8a6d3b}.s5{background:#9a8f5c}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.c6{background:#9a8f5c}.c7{background:#b5a0a0}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas CPIN</h1>
+  <p class="sub"><b>PT Charoen Pokphand Indonesia Tbk (IDX: CPIN)</b>, perusahaan peternakan unggas terintegrasi: pakan, bibit ayam (DOC), ayam pedaging, dan ayam olahan. Angka keuangan FY2025 (1 Jan sampai 31 Des 2025) dari Laporan Keuangan Konsolidasian resmi, dalam jutaan Rupiah (dibulatkan ke Rp 0,1 miliar atau triliun di tampilan). Jumlah fasilitas dari pemberitaan, bukan LK.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Peternak plasma (lebih dari 12.500, sumber: Investor Trust, Maret 2025)</li>
+      <li>Pemasok jagung dan bungkil kacang kedelai (komoditas, tidak ada pemasok di atas 10%)</li>
+      <li>Entitas satu kendali (Grup CP): penjualan pakan, pembelian barang jadi (CP Meiji Thailand), royalti (Nugen Bioscience Pte. Ltd.)</li>
+      <li>Pemberi pinjaman</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Memproduksi pakan ternak</li><li>Pembibitan (GP, PS) dan penetasan DOC</li><li>Budidaya ayam pedaging</li><li>Pengolahan dan distribusi ayam olahan</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>10 pabrik pakan, 140 peternakan GP dan PS, 56 hatchery, 30 fasilitas pengolahan makanan (Investor Trust, Maret 2025)</li>
+      <li>Aset biologis (laba perubahan nilai wajar Rp 469,4 miliar)</li>
+      <li>Merek dan lisensi Grup CP</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Rantai terintegrasi dari pakan sampai produk jadi</li>
+      <li>Pakan, DOC, dan ayam pedaging untuk peternak dan pedagang</li>
+      <li>Produk olahan bermerek untuk konsumen dan food service</li>
+      <li>Formula pakan fleksibel: bahan baku bisa disubstitusi dan kenaikan harga diteruskan ke pelanggan (catatan 38, hlm. 107)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kemitraan plasma</li><li>Penjualan berulang pakan dan DOC</li><li>Tidak ada pelanggan di atas 10% penjualan</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Penjualan langsung dan distributor</li><li>Jaringan toko (2.482 toko, Investor Trust)</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Peternak dan pedagang ayam (pakan, DOC, ayam pedaging)</li>
+      <li>Konsumen ritel dan food service (ayam olahan)</li>
+      <li>Entitas Grup CP (sebagian penjualan pakan)</li>
+      <li>Rincian pelanggan per nama belum ditemukan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Bahan baku (jagung, bungkil kedelai), terbesar</li><li>Biaya pabrikasi dan deplesi</li><li>Gaji karyawan</li><li>Royalti Rp 715,0 miliar</li><li>Promosi, pengangkutan</li><li>Beban keuangan</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan neto FY2025 Rp 70,70 triliun (naik 4,8% dari Rp 67,48 triliun), laba tahun berjalan Rp 5,64 triliun (naik 52% dari Rp 3,71 triliun)</li>
+      <li>Ayam pedaging 48%, pakan 30%, ayam olahan 15%, DOC 5%, lain-lain 2%</li>
+      <li>Penghasilan operasi lain: penjualan ayam afkir, penjualan lain, klaim asuransi (Rp 373,4 miliar)</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>Rp 70.704,99 miliar (penjualan neto), per segmen usaha</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan: ayam pedaging 48 persen, pakan 30, ayam olahan 15, DOC 5, lain-lain 2 persen">
+      <i class="s1" style="width:48.1%">48%</i><i class="s2" style="width:29.7%">30%</i><i class="s3" style="width:15.5%">15%</i><i class="s4" style="width:4.9%">5%</i><i class="s5" style="width:1.8%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Ayam pedaging <em>Rp 34.027,5 miliar</em> (2024: Rp 35.319,8 miliar, turun 3,7% hasil hitung)</li>
+      <li><b class="k s2"></b>Pakan <em>Rp 20.988,0 miliar</em> (2024: Rp 16.445,1 miliar, naik 27,6% hasil hitung)</li>
+      <li><b class="k s3"></b>Ayam olahan <em>Rp 10.934,6 miliar</em> (2024: Rp 11.944,9 miliar, turun 8,5% hasil hitung)</li>
+      <li><b class="k s4"></b>Anak ayam usia sehari (DOC) <em>Rp 3.455,4 miliar</em> (2024: Rp 2.502,5 miliar, naik 38,1% hasil hitung)</li>
+      <li><b class="k s5"></b>Lain-lain <em>Rp 1.299,5 miliar</em> (2024: Rp 1.265,7 miliar)</li>
+    </ul>
+    <p class="note">Angka penjualan eksternal per segmen (catatan 23). Persentase adalah hasil hitung. Catatan 36 juga memuat penjualan antar segmen yang dieliminasi (pakan Rp 31.162,2 miliar, ayam pedaging Rp 6.473,6 miliar, DOC Rp 6.066,3 miliar, lain-lain Rp 7.043,9 miliar), menandakan tingginya integrasi internal. Hasil segmen (catatan 36): pakan Rp 3.838,4 miliar, ayam pedaging Rp 3.349,8 miliar, ayam olahan Rp 862,1 miliar, DOC Rp 648,6 miliar, lain-lain rugi Rp 121,3 miliar, total Rp 8.577,6 miliar sebelum beban umum tak teralokasi.</p>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan neto</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: bahan baku 68 persen, pabrikasi 12, beban penjualan 4, umum dan operasi lain neto 2,5, lainnya 2, laba usaha 11,5 persen">
+      <i class="c1" style="width:68.2%">68%</i><i class="c2" style="width:11.9%">12%</i><i class="c3" style="width:1.1%"></i><i class="c4" style="width:1.2%"></i><i class="c6" style="width:3.6%"></i><i class="c7" style="width:2.5%"></i><i class="c5" style="width:11.5%">11,5%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Bahan baku yang digunakan <em>Rp 48.226,0 miliar</em> (2024: Rp 46.626,1 miliar), catatan 24</li>
+      <li><b class="k c2"></b>Biaya pabrikasi dan deplesi <em>Rp 8.436,5 miliar</em> (2024: Rp 7.702,4 miliar)</li>
+      <li><b class="k c3"></b>Upah buruh langsung <em>Rp 784,0 miliar</em> (2024: Rp 764,5 miliar)</li>
+      <li><b class="k c4"></b>Selisih persediaan dalam proses dan barang jadi, plus pembelian barang jadi <em>Rp 838,0 miliar</em> (hasil hitung: beban pokok Rp 58.284,5 miliar dikurangi total biaya produksi Rp 57.446,6 miliar)</li>
+      <li><b class="k c6"></b>Beban penjualan <em>Rp 2.534,8 miliar</em> (2024: Rp 2.491,8 miliar), catatan 25. Termasuk promosi dan iklan Rp 505,7 miliar (naik dari Rp 278,3 miliar)</li>
+      <li><b class="k c7"></b>Beban umum dan administrasi dikurangi pos operasi lain neto <em>Rp 1.752,6 miliar</em> (hasil hitung: beban umum Rp 2.311,5 miliar dikurangi laba nilai wajar aset biologis Rp 469,4 miliar dan penghasilan operasi lain Rp 373,4 miliar, ditambah beban operasi lain Rp 283,8 miliar). Beban umum termasuk royalti Rp 715,0 miliar (2024: Rp 697,1 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 8.133,1 miliar</em> (2024: Rp 5.987,4 miliar). Setelah beban keuangan Rp 559,8 miliar (2024: Rp 731,7 miliar), selisih kurs, penghasilan keuangan Rp 116,7 miliar, dan pajak Rp 2.069,2 miliar, laba tahun berjalan Rp 5.643,6 miliar</li>
+    </ul>
+    <p class="note">Verifikasi: beban pokok 82,4% + beban penjualan 3,6% + beban umum dan operasi lain neto 2,5% + laba usaha 11,5% = 100%. Laba bruto Rp 12.420,5 miliar (margin 17,6%, hasil hitung) naik dari Rp 10.420,2 miliar (15,4%). Rincian bahan baku per jenis (jagung, bungkil kedelai) belum ditemukan di LK.</p>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian 31 Desember 2025 (Ernst &amp; Young, opini menyatakan menyajikan secara wajar), laba rugi hlm. 3, catatan 23 dan 24 hlm. 76 sampai 77, catatan 25 dan 26 hlm. 78, catatan 36 (segmen) sekitar hlm. 99.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Integrasi hulu ke hilir (penjualan antar segmen puluhan triliun Rupiah dieliminasi). Tidak ada pelanggan atau pemasok di atas 10%. Laba usaha naik 35,8% (hasil hitung) lebih cepat dari penjualan.</div>
+    <div class="b"><h2>Risiko</h2>Harga jagung dan bungkil kedelai (LK catatan 38), harga jual ayam pedaging (penjualan segmen turun 3,7%), ketergantungan pada Grup CP untuk royalti Rp 715,0 miliar per tahun.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Jumlah fasilitas (10 pabrik pakan, 140 peternakan, 56 hatchery, 30 fasilitas pengolahan, 2.482 toko, 12.500 plasma) dari artikel Investor Trust 18 Maret 2025, tanpa tanggal data, jadi belum tentu posisi akhir 2025. Kapasitas produksi terbaru belum ditemukan. Cek Laporan Tahunan 2025.</div>
+  </div>
+  <p class="note">Bukan saran investasi. Sumber lain: <a href="https://cp.co.id/wp-content/uploads/2026/03/CPIN-251231IE.pdf">LK 31 Des 2025 (cp.co.id)</a>, <a href="https://investortrust.id/market/60141/charoen-cpin-torehkan-lonjakan-laba-60-ini-menjadi-faktor-pendorong">Investor Trust</a>, <a href="https://investasi.kontan.co.id/news/simak-prospek-charoen-pokphand-cpin-usai-laba-bersih-melonjak-52-pada-2025">Kontan</a>.</p>
+</div>
+</body>
+</html>

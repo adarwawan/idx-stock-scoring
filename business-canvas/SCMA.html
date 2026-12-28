@@ -1,0 +1,153 @@
+<title>Business Canvas SCMA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic 5-column Business Model Canvas, collapses to one column on phones */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#7a5ea8}.s3{background:#6b7a88}.s4{background:#b5733a}
+.c6{background:#9a8f5c}.c8{background:#a05a7a}.c7{background:#b5a0a0}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c4{background:#7d8b97}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<div class="wrap">
+  <h1>Business Model Canvas SCMA</h1>
+  <p class="sub"><b>PT Surya Citra Media Tbk (IDX: SCMA)</b>, grup televisi free-to-air dan platform digital di bawah Emtek. Angka keuangan FY2025 dari Laporan Keuangan Konsolidasian resmi 31 Desember 2025 (auditor KAP Purwanto Susanti dan Surja, member EY; laporan bertanggal 25 Maret 2026). Satuan di LK: ribuan Rupiah, ditampilkan di sini dalam Rp miliar. Informasi non-keuangan dari sumber sekunder.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>Biro iklan dan pengiklan: PT Wira Pamungkas Pariwara 17,6% dari pendapatan neto (catatan 25)</li>
+      <li>Rumah produksi dan pemasok konten program</li>
+      <li>Penyedia jasa satelit dan penyiaran (catatan 26)</li>
+      <li>Grup Emtek (induk) dan pihak berelasi (catatan 32)</li>
+      <li>Bank pemberi fasilitas kredit (catatan 18)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Menayangkan program televisi dan platform multimedia</li><li>Produksi dan pengadaan konten</li><li>Menjual slot iklan</li><li>Mengoperasikan platform digital</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>Jaringan televisi (SCTV, Indosiar, Moji, Mentari TV per sumber sekunder)</li><li>Pustaka konten program (persediaan konten program, catatan 6)</li><li>Aset tetap neto Rp 1.869,8 miliar</li><li>Aset takberwujud neto Rp 989,8 miliar, termasuk goodwill Rp 614,4 miliar (hal audit utama)</li><li>Kas dan setara kas Rp 1.225,3 miliar</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Jangkauan audiens massal lewat televisi free-to-air bagi pengiklan</li>
+      <li>Hiburan gratis untuk pemirsa: sinetron, acara hiburan, olahraga, berita</li>
+      <li>Paket iklan lintas televisi dan digital</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Kontrak dan negosiasi iklan lewat biro iklan dan pengiklan langsung</li><li>Potongan penjualan Rp 1.041,9 miliar (catatan 25)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Siaran televisi free-to-air</li><li>Platform digital (segmen Digital, mis. Vidio per sumber sekunder)</li><li>Tim penjualan iklan dan layanan pemasaran</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Pengiklan dan biro iklan (sumber utama pendapatan)</li>
+      <li>Pemirsa televisi dan pengguna platform digital (audiens yang dijual ke pengiklan)</li>
+      <li>Pelanggan jasa pembuatan konten dan jasa pemasaran</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban program dan siaran Rp 4.266,9 miliar (62% pendapatan), 94% di antaranya biaya program dan amortisasi konten</li><li>Beban usaha Rp 1.746,3 miliar, terbesar gaji dan kesejahteraan karyawan</li><li>Promosi, penyusutan, honorarium tenaga ahli</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Pendapatan neto FY2025 Rp 6.888,0 miliar (turun 2,4% dari Rp 7.057,8 miliar, hasil hitung)</li>
+      <li>Pendapatan iklan Rp 5.900,0 miliar, pendapatan lain-lain Rp 2.029,9 miliar, dikurangi potongan penjualan Rp 1.041,9 miliar</li>
+      <li>Laba tahun berjalan Rp 729,3 miliar (2024: Rp 485,1 miliar); laba untuk pemilik entitas induk Rp 771,0 miliar</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 per segmen <span>pendapatan eksternal, total Rp 6.888,0 miliar (catatan 28)</span></h2>
+    <div class="bar" role="img" aria-label="Pendapatan per segmen: televisi dan multimedia 65 persen, digital 24, jasa pemasaran 8, pembuatan konten 3">
+      <i class="s1" style="width:65.14%">65%</i><i class="s2" style="width:24%">24%</i><i class="s4" style="width:7.64%">8%</i><i class="s3" style="width:3.21%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Televisi dan platform multimedia lainnya <em>Rp 4.487,0 miliar</em></li>
+      <li><b class="k s2"></b>Digital <em>Rp 1.653,4 miliar</em></li>
+      <li><b class="k s4"></b>Jasa pemasaran dan pendukung <em>Rp 526,4 miliar</em></li>
+      <li><b class="k s3"></b>Pembuatan konten dan pendukung produksi <em>Rp 221,2 miliar</em></li>
+      <li>Persentase hasil hitung dari angka LK. Laba (rugi) segmen: televisi Rp 988,2 miliar, digital rugi Rp 401,8 miliar, konten Rp 174,9 miliar, pemasaran Rp 65,3 miliar, eliminasi Rp 67,2 miliar; total laba usaha Rp 893,9 miliar. Perbandingan segmen 2024 belum dibaca.</li>
+    </ul>
+
+    <h2>Komposisi pendapatan FY2025 <span>catatan 25, sebelum potongan</span></h2>
+    <ul class="legend">
+      <li>Pendapatan iklan <em>Rp 5.900,0 miliar</em> (2024: Rp 6.640,2 miliar)</li>
+      <li>Pendapatan lain-lain <em>Rp 2.029,9 miliar</em> (2024: Rp 1.594,9 miliar)</li>
+      <li>Potongan penjualan <em>(Rp 1.041,9 miliar)</em> (2024: Rp 1.177,3 miliar)</li>
+      <li>Pendapatan neto <em>Rp 6.888,0 miliar</em> (2024: Rp 7.057,8 miliar). Pelanggan iklan di atas 10%: PT Wira Pamungkas Pariwara Rp 1.210,8 miliar (17,58%; 2024: 18,19%)</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari pendapatan neto</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: program dan siaran 62 persen, beban usaha 25, laba usaha 13 persen">
+      <i class="c1" style="width:61.95%">62%</i><i class="c2" style="width:25.35%">25%</i><i class="c5" style="width:12.97%">13%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban program dan siaran <em>Rp 4.266,9 miliar</em> (2024: Rp 4.530,5 miliar)</li>
+      <li><b class="k c2"></b>Beban usaha <em>Rp 1.746,3 miliar</em> (2024: Rp 1.816,8 miliar)</li>
+      <li><b class="k c5"></b>Laba usaha <em>Rp 893,9 miliar</em> (2024: Rp 654,5 miliar, naik 36,5% hasil hitung)</li>
+      <li>Tidak digambar: pendapatan operasi lainnya Rp 82,5 miliar dikurangi beban operasi lainnya Rp 63,4 miliar (neto pendapatan Rp 19,1 miliar, 0,3%), sehingga bar berjumlah sekitar 100,3%. Di bawah laba usaha: pendapatan keuangan neto Rp 106,2 miliar, rugi entitas asosiasi Rp 3,3 miliar, beban keuangan Rp 12,2 miliar, laba sebelum pajak Rp 984,5 miliar, pajak Rp 255,2 miliar, laba tahun berjalan Rp 729,3 miliar.</li>
+    </ul>
+
+    <h2>Rincian beban usaha FY2025 <span>catatan 27, total Rp 1.746,3 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Beban usaha: gaji 53 persen, promosi 13, penyusutan 11, honorarium 9, amortisasi 4, lainnya 10">
+      <i class="c1" style="width:52.54%">53%</i><i class="c2" style="width:13.46%">13%</i><i class="c3" style="width:11.33%">11%</i><i class="c8" style="width:8.61%">9%</i><i class="c4" style="width:3.71%"></i><i class="c6" style="width:10.34%">10%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Gaji dan kesejahteraan karyawan <em>Rp 917,5 miliar</em> (2024: Rp 936,5 miliar)</li>
+      <li><b class="k c2"></b>Promosi <em>Rp 235,0 miliar</em> (2024: Rp 235,1 miliar)</li>
+      <li><b class="k c3"></b>Penyusutan <em>Rp 197,9 miliar</em></li>
+      <li><b class="k c8"></b>Honorarium manajemen dan tenaga ahli <em>Rp 150,4 miliar</em></li>
+      <li><b class="k c4"></b>Amortisasi <em>Rp 64,8 miliar</em></li>
+      <li><b class="k c6"></b>Lainnya <em>Rp 180,6 miliar</em> (hasil hitung: langganan 26,0; perbaikan dan pemeliharaan 25,5; asuransi 23,1; perjalanan dinas 15,7; lain-lain 90,4)</li>
+    </ul>
+
+    <h2>Rincian beban program dan siaran FY2025 <span>catatan 26, total Rp 4.266,9 miliar</span></h2>
+    <div class="bar" role="img" aria-label="Beban program dan siaran: biaya program dan amortisasi konten 94 persen, lain-lain 4, satelit 1, penyiaran 1">
+      <i class="c1" style="width:94.38%">94%</i><i class="c8" style="width:3.92%"></i><i class="c3" style="width:0.86%"></i><i class="c4" style="width:0.84%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Biaya program dan amortisasi persediaan konten <em>Rp 4.027,3 miliar</em> (2024: Rp 4.302,2 miliar)</li>
+      <li><b class="k c8"></b>Lain-lain <em>Rp 167,3 miliar</em></li>
+      <li><b class="k c3"></b>Jasa satelit <em>Rp 36,8 miliar</em></li>
+      <li><b class="k c4"></b>Beban penyiaran <em>Rp 35,6 miliar</em></li>
+    </ul>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian PT Surya Citra Media Tbk dan entitas anaknya, 31 Desember 2025 (laporan auditor EY bertanggal 25 Maret 2026; halaman opini tidak dibaca, jenis opini tidak disebut), unduhan dari scm.co.id. Laba rugi hlm. cetak 4; catatan 25 sampai 27 hlm. 114 sampai 115; segmen operasi (catatan 28) hlm. 115. Catatan 26 menyebut tidak ada pemasok di atas 10% dari pendapatan neto. Persentase dan selisih tahunan adalah hasil hitung. Verifikasi: Rp 6.888,0 - 4.266,9 - 1.746,3 + 82,5 - 63,4 = Rp 893,9 miliar laba usaha.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Laba usaha naik 36,5% walau pendapatan neto turun 2,4% (hasil hitung), karena beban program dan siaran serta beban usaha turun. Segmen televisi menyumbang laba segmen Rp 988,2 miliar. Kas dan setara kas Rp 1.225,3 miliar dengan utang bank jangka pendek hanya Rp 18,2 miliar.</div>
+    <div class="b"><h2>Risiko</h2>Pendapatan bergantung pada iklan (Rp 5.900,0 miliar, turun dari Rp 6.640,2 miliar). Segmen Digital rugi Rp 401,8 miliar. Satu pelanggan iklan 17,6% pendapatan neto. Goodwill Rp 614,4 miliar adalah hal audit utama. Biaya konten 94% dari beban program. Bukan saran investasi.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Belum ditemukan: rating dan pangsa audiens atau iklan, jumlah pengguna platform digital, kepemilikan Emtek saat ini (profil lama menyebut sekitar 61%), dan daftar kanal terkini (sumber sekunder menyebut SCTV, Indosiar, Moji, Mentari TV, tetapi sebagian sumber berbeda). Cek ke laporan tahunan 2025 dan situs scm.co.id. Sumber sekunder: Wikipedia, emtek.co.id, Bisnis.com.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>

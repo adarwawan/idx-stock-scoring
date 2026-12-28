@@ -181,4 +181,6 @@ def save_report(figures, path='reports/idx_report.html', title='IDX stock scorin
 <style>body{{margin:0;background:{SURFACE};color:{TEXT_PRIMARY};font-family:{FONT["family"]}}}
 main{{max-width:960px;margin:0 auto;padding:24px 16px}}h1{{font-size:22px;margin:0 0 16px}}
 section{{margin-bottom:32px}}</style></head><body><main><h1>{title}</h1>{body}</main></body></html>''')
+    from . import watchlist_sensitivity
+    watchlist_sensitivity.inject(out)  # append the watch-list sensitivity table
     return out

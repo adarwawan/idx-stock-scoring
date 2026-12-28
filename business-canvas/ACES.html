@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Canvas ACES</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --fg:#14202b; --muted:#566573; --line:#d5dce3;
+  --accent:#0b6e8a; --accent-soft:#e2f1f5; --warn:#a85a00;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --fg:#e6edf3; --muted:#9fb0bf; --line:#2a3947;
+  --accent:#4cc3df; --accent-soft:#12303a; --warn:#f0a95a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;margin:0;
+  padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 20px;max-width:65ch}
+.sub b{color:var(--fg)}
+.canvas{display:grid;gap:10px;grid-template-columns:repeat(10,1fr);
+  grid-template-areas:
+   "kp kp ka ka vp vp cr cr cs cs"
+   "kp kp kr kr vp vp ch ch cs cs"
+   "co co co co co rv rv rv rv rv"}
+.b{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;min-width:0}
+.b h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.b ul{margin:0;padding-left:16px}
+.b li{margin-bottom:4px}
+.vp{background:var(--accent-soft);border-color:var(--accent)}
+.kp{grid-area:kp}.ka{grid-area:ka}.kr{grid-area:kr}.vp{grid-area:vp}
+.cr{grid-area:cr}.ch{grid-area:ch}.cs{grid-area:cs}.co{grid-area:co}.rv{grid-area:rv}
+.risk{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.risk .b h2{color:var(--warn)}
+.flow{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px}
+.flow h2{font-family:var(--font-head);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.flow h2 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
+.flow h2:not(:first-child){margin-top:22px}
+.bar{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:600;color:#fff;min-width:0;font-variant-numeric:tabular-nums}
+.legend{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.legend em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.s1{background:#0b6e8a}.s2{background:#6b7a88}.s3{background:#9a8f5c}
+.c1{background:#a85a00}.c2{background:#8a6d3b}.c3{background:#5f7380}.c5{background:#0b7a55}
+.note{color:var(--muted);font-size:12px;margin-top:16px;max-width:80ch}
+@media (max-width:860px){
+  .canvas{grid-template-columns:1fr;grid-template-areas:"cs" "vp" "ch" "cr" "rv" "kr" "ka" "kp" "co"}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<div class="wrap">
+  <h1>Business Model Canvas ACES</h1>
+  <p class="sub"><b>PT Aspirasi Hidup Indonesia Tbk (IDX: ACES)</b>, d/h PT Ace Hardware Indonesia Tbk, ritel perlengkapan rumah dan gaya hidup. Angka keuangan FY2025 (Rupiah) dari Laporan Keuangan Konsolidasian tahunan per 31 Desember 2025. Jumlah gerai dan rebranding dari pemberitaan.</p>
+
+  <div class="canvas">
+    <section class="b kp"><h2>Key Partners</h2><ul>
+      <li>PT Kawan Lama Sejahtera, pemegang saham mayoritas; induk akhir PT Kawan Lama Internusa (catatan 1)</li>
+      <li>Pemasok barang dagang, 86,24% pembelian berupa impor; tidak ada pemasok di atas 10% pembelian (catatan 29)</li>
+      <li>Pihak berelasi: 9,22% dari pembelian (catatan 29, 34)</li>
+      <li>Bank penerbit kartu kredit dan debit (perjanjian merchant, catatan 37)</li>
+      <li>Ace Hardware Corporation: lisensi merek berakhir 31 Des 2024, beban royalti 2025 nihil (catatan 37)</li></ul></section>
+    <section class="b ka"><h2>Key Activities</h2><ul>
+      <li>Ritel barang kebutuhan rumah tangga dan gaya hidup</li><li>Pengadaan dan impor barang dagang</li><li>Pengelolaan persediaan dan gudang</li><li>Membuka gerai baru dan rebranding ke AZKO</li></ul></section>
+    <section class="b kr"><h2>Key Resources</h2><ul>
+      <li>265 gerai ritel di Jawa, Bali, Nusa Tenggara, Sumatera, Kalimantan, Sulawesi, Maluku, Papua (31 Des 2025, catatan 1)</li>
+      <li>Persediaan Rp 3.172,1 miliar</li><li>Merek AZKO dan jaringan Kawan Lama</li><li>Karyawan gerai dan kantor pusat</li></ul></section>
+    <section class="b vp"><h2>Value Proposition</h2><ul>
+      <li>Satu tempat untuk produk perbaikan rumah, gaya hidup, dan mainan</li>
+      <li>Jaringan gerai nasional</li>
+      <li>Program keanggotaan (pendapatan kartu member Rp 12,8 miliar)</li></ul></section>
+    <section class="b cr"><h2>Customer Relationships</h2><ul>
+      <li>Layanan gerai langsung</li><li>Keanggotaan (member)</li><li>Promosi dan iklan (Rp 148,4 miliar di 2025, naik dari Rp 92,4 miliar)</li></ul></section>
+    <section class="b ch"><h2>Channels</h2><ul>
+      <li>Gerai fisik (265 gerai)</li><li>Penjualan konsinyasi (Rp 514,5 miliar bruto, catatan 28)</li><li>Kanal online: belum ditemukan angkanya</li></ul></section>
+    <section class="b cs"><h2>Customer Segments</h2><ul>
+      <li>Konsumen ritel umum; tidak ada pelanggan di atas 10% penjualan (catatan 27)</li>
+      <li>Penjualan ke pihak berelasi Rp 90,0 miliar (0,99% dari penjualan)</li>
+      <li>Profil demografi pelanggan: belum ditemukan</li></ul></section>
+    <section class="b co"><h2>Cost Structure</h2><ul>
+      <li>Beban pokok penjualan Rp 4.523,5 miliar (52,4% penjualan)</li>
+      <li>Gaji dan tunjangan (penjualan Rp 1.156,1 miliar plus umum Rp 428,3 miliar)</li>
+      <li>Penyusutan aset hak guna sewa gerai Rp 373,9 miliar (penjualan) plus Rp 50,7 miliar (umum)</li>
+      <li>Bunga liabilitas sewa Rp 83,3 miliar</li><li>Pemeliharaan, jasa profesional, iklan</li></ul></section>
+    <section class="b rv"><h2>Revenue Streams</h2><ul>
+      <li>Penjualan bersih FY2025 Rp 8.638,7 miliar (2024: Rp 8.582,5 miliar, naik 0,65%)</li>
+      <li>Laba tahun berjalan Rp 662,5 miliar (2024: Rp 884,7 miliar); laba induk Rp 668,7 miliar, turun 25,0%</li>
+      <li>Pendapatan lain: sewa dan pemeliharaan Rp 40,7 miliar, komisi pembelian Rp 33,4 miliar, sponsor Rp 19,1 miliar</li></ul></section>
+  </div>
+
+  <section class="flow">
+    <h2>Revenue stream FY2025 <span>per segmen, Rp 8.638,7 miliar (catatan 38)</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan bersih per segmen: perbaikan rumah 52 persen, gaya hidup 43 persen, mainan 5 persen">
+      <i class="s1" style="width:52.44%">52%</i><i class="s2" style="width:43.04%">43%</i><i class="s3" style="width:4.52%">5%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Produk perbaikan rumah <em>Rp 4.530,2 miliar</em> (2024: Rp 4.472,2 miliar)</li>
+      <li><b class="k s2"></b>Produk gaya hidup <em>Rp 3.718,4 miliar</em> (2024: Rp 3.723,4 miliar)</li>
+      <li><b class="k s3"></b>Produk mainan <em>Rp 390,1 miliar</em> (2024: Rp 386,9 miliar)</li>
+    </ul>
+
+    <h2>Penjualan vs konsinyasi FY2025 <span>catatan 27 dan 28</span></h2>
+    <div class="bar" role="img" aria-label="Penjualan 98 persen, konsinyasi bersih 2 persen">
+      <i class="s1" style="width:98.36%">98%</i><i class="s3" style="width:1.64%"></i>
+    </div>
+    <ul class="legend">
+      <li><b class="k s1"></b>Penjualan <em>Rp 8.496,7 miliar</em> (2024: Rp 8.426,6 miliar). Rinciannya: perbaikan rumah Rp 4.464,0 miliar, gaya hidup Rp 3.712,0 miliar, mainan Rp 320,7 miliar</li>
+      <li><b class="k s3"></b>Penjualan konsinyasi bersih <em>Rp 142,0 miliar</em> (2024: Rp 155,9 miliar), yaitu Rp 514,5 miliar dikurangi biaya konsinyasi Rp 372,5 miliar</li>
+    </ul>
+
+    <h2>Cost stream FY2025 <span>sebagai bagian dari penjualan bersih</span></h2>
+    <div class="bar" role="img" aria-label="Biaya: beban pokok 52 persen, beban penjualan 30, beban umum 11, laba usaha sebelum pos lain 7 persen">
+      <i class="c1" style="width:52.36%">52%</i><i class="c2" style="width:29.60%">30%</i><i class="c3" style="width:10.79%">11%</i><i class="c5" style="width:7.24%">7%</i>
+    </div>
+    <ul class="legend">
+      <li><b class="k c1"></b>Beban pokok penjualan <em>Rp 4.523,5 miliar</em> (naik 2,8% dari Rp 4.399,7 miliar)</li>
+      <li><b class="k c2"></b>Beban penjualan <em>Rp 2.557,1 miliar</em> (2024: Rp 2.326,9 miliar)</li>
+      <li><b class="k c3"></b>Beban umum dan administrasi <em>Rp 932,5 miliar</em> (2024: Rp 832,3 miliar)</li>
+      <li><b class="k c5"></b>Sisa setelah beban di atas <em>Rp 625,6 miliar</em> (hasil hitung). Ditambah pendapatan lain-lain Rp 254,9 miliar dan dikurangi beban lain-lain Rp 5,9 miliar (bersih Rp 249,1 miliar), jadi laba usaha Rp 874,7 miliar (10,1% penjualan; 2024: Rp 1.167,0 miliar)</li>
+      <li>Di bawah laba usaha: beban keuangan bersih Rp 67,4 miliar (bunga sewa Rp 83,3 miliar, administrasi bank Rp 58,1 miliar, dikurangi bunga diterima Rp 74,0 miliar), pajak penghasilan Rp 138,0 miliar, laba tahun berjalan Rp 662,5 miliar</li>
+    </ul>
+    <p class="note">Verifikasi: beban pokok 4.523,5 + beban usaha 3.489,5 + beban lain-lain 5,9 - pendapatan lain-lain 254,9 + laba usaha 874,7 = penjualan bersih 8.638,7 (hasil hitung, selisih nol). Beban usaha naik 10,5% dari Rp 3.159,1 miliar, sedangkan laba kotor turun 1,6% ke Rp 4.115,1 miliar. Kenaikan terbesar: gaji penjualan (+Rp 96,8 miliar), penyusutan hak guna (+Rp 44,0 miliar), iklan dan promosi (+Rp 56,1 miliar), jasa profesional penjualan (+Rp 36,9 miliar), semuanya hasil hitung dari catatan 30.</p>
+    <p class="note">Sumber: Laporan Keuangan Konsolidasian tahunan 31 Desember 2025 dan 2024, laba rugi hlm. 3; catatan 1 (gerai); 27 dan 28 (hlm. 68); 29 (hlm. 69); 30 (hlm. 69 sampai 70); 31 dan 32; 37; 38 (hlm. 81). Halaman laporan auditor tidak dibaca, jadi jenis opini tidak disebut. Nomor halaman cetak mengikuti catatan di LK.</p>
+  </section>
+
+  <div class="risk">
+    <div class="b"><h2>Keunggulan</h2>Jaringan 265 gerai nasional tanpa pelanggan atau pemasok di atas 10%. Tidak ada pinjaman berbunga berarti (bunga pinjaman Rp 4,6 juta). Pendapatan lain-lain naik ke Rp 254,9 miliar.</div>
+    <div class="b"><h2>Risiko</h2>Beban usaha naik lebih cepat dari penjualan sehingga laba usaha turun 25,0%. 86% pembelian impor (risiko kurs dan harga). Biaya sewa gerai besar (penyusutan hak guna dan bunga sewa). Transisi merek dari Ace ke AZKO sejak 2025.</div>
+    <div class="b"><h2>Yang perlu dicek</h2>Jumlah gerai: LK mencatat 265 di akhir 2025, sedangkan berita menyebut 254 di awal 2025, 259 pada September 2025, dan 27 gerai baru sepanjang 2025; selisihnya (penutupan atau cara hitung) belum dijelaskan. Rincian merek lain, jumlah anggota, porsi online, dan profil pelanggan belum ditemukan. Sumber sekunder: Kontan, Bisnis.com, Bareksa.</div>
+  </div>
+  <p class="note">Bukan saran investasi.</p>
+</div>
+</body>
+</html>
